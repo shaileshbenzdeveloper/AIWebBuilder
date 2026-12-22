@@ -1,0 +1,2443 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbers Club Wakefield | Disciplined Barbering in Wakefield</title>
+  <meta name="description" content="Barbers Club Wakefield offers precision haircuts, clean fades, scissor tailoring, and beard shaping at 27 Placeholder Lane, Wakefield.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --obsidian: #0B0B0D;
+      --obsidian-elevated: #121216;
+      --lime: #B8F229;
+      --lime-hover: #C9FA4D;
+      --fog: #E5E7EB;
+      --fog-muted: #A1A6B0;
+      --offwhite: #FAFAFA;
+      --offwhite-elevated: #F0F1F3;
+      --ink: #0B0B0D;
+      --ink-muted: #4B5059;
+      --line-dark: rgba(229, 231, 235, 0.16);
+      --line-dark-strong: rgba(229, 231, 235, 0.28);
+      --line-light: rgba(11, 11, 13, 0.14);
+      --line-light-strong: rgba(11, 11, 13, 0.28);
+      --font-display: 'Bricolage Grotesque', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --radius-sharp: 2px;
+      --radius-subtle: 4px;
+      --radius-hero: 16px;
+      --max-w: 1440px;
+      --header-h: 68px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--obsidian);
+      color: var(--fog);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      background-color: var(--obsidian);
+      color: var(--fog);
+      overflow-x: hidden;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 3px;
+    }
+
+    .band-light button:focus-visible,
+    .band-light a:focus-visible {
+      outline-color: var(--obsidian);
+    }
+
+    /* Swiss Architectural Shell */
+    .shell {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      border-inline: 1px solid transparent;
+    }
+
+    @media (min-width: 1442px) {
+      .band-dark .shell {
+        border-inline-color: var(--line-dark);
+      }
+      .band-light .shell {
+        border-inline-color: var(--line-light);
+      }
+    }
+
+    .band-dark {
+      background-color: var(--obsidian);
+      color: var(--fog);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .band-light {
+      background-color: var(--offwhite);
+      color: var(--ink);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    /* Micro Labels & Swiss Indices */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--fog-muted);
+    }
+
+    .band-light .kicker {
+      color: var(--ink-muted);
+    }
+
+    .kicker-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 1px;
+      background-color: var(--lime);
+      flex-shrink: 0;
+    }
+
+    .band-light .kicker-dot {
+      background-color: var(--obsidian);
+    }
+
+    .index-tag {
+      font-family: var(--font-display);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-variant-numeric: tabular-nums;
+      color: var(--lime);
+    }
+
+    .band-light .index-tag {
+      color: var(--ink);
+      background-color: var(--lime);
+      padding: 0.15rem 0.45rem;
+      border-radius: var(--radius-sharp);
+    }
+
+    /* Buttons (Sharp 0px-4px Editorial) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.9rem 1.45rem;
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: var(--radius-sharp);
+      border: 1px solid transparent;
+      transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out), border-color 0.25s var(--ease-out), transform 0.2s var(--ease-out);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-lime {
+      background-color: var(--lime);
+      color: var(--obsidian);
+      border-color: var(--lime);
+    }
+
+    .btn-lime:hover {
+      background-color: var(--lime-hover);
+      border-color: var(--lime-hover);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--fog);
+      border-color: var(--line-dark-strong);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .btn-solid-ink {
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+      border-color: var(--obsidian);
+    }
+
+    .btn-solid-ink:hover {
+      background-color: var(--lime);
+      color: var(--obsidian);
+      border-color: var(--obsidian);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--line-light-strong);
+    }
+
+    .btn-outline-light:hover {
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+      border-color: var(--obsidian);
+    }
+
+    /* Sticky Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      height: var(--header-h);
+      background-color: rgba(11, 11, 13, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-inline: clamp(1rem, 3vw, 2.5rem);
+      max-width: var(--max-w);
+      margin-inline: auto;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-mark {
+      width: 11px;
+      height: 11px;
+      background-color: var(--lime);
+      border-radius: 1px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--offwhite);
+      line-height: 1;
+    }
+
+    .header-meta {
+      display: none;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--fog-muted);
+      border-left: 1px solid var(--line-dark);
+      padding-left: 1.15rem;
+      margin-left: 0.4rem;
+    }
+
+    @media (min-width: 768px) {
+      .header-meta {
+        display: inline-block;
+      }
+      .brand-name {
+        font-size: 1.05rem;
+      }
+    }
+
+    .menu-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.55rem 0.95rem;
+      border: 1px solid var(--line-dark-strong);
+      border-radius: var(--radius-sharp);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--offwhite);
+      transition: border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+    }
+
+    .menu-trigger:hover {
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .menu-trigger[aria-expanded="true"] {
+      background-color: var(--lime);
+      border-color: var(--lime);
+      color: var(--obsidian);
+    }
+
+    .menu-bars {
+      width: 18px;
+      height: 10px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .menu-bars span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 1.5px;
+      background-color: currentColor;
+      transition: transform 0.28s var(--ease-out), top 0.28s var(--ease-out);
+    }
+
+    .menu-bars span:first-child {
+      top: 1px;
+    }
+
+    .menu-bars span:last-child {
+      top: 7px;
+    }
+
+    .menu-trigger[aria-expanded="true"] .menu-bars span:first-child {
+      top: 4px;
+      transform: rotate(45deg);
+    }
+
+    .menu-trigger[aria-expanded="true"] .menu-bars span:last-child {
+      top: 4px;
+      transform: rotate(-45deg);
+    }
+
+    /* Full-Screen Overlay Menu */
+    .overlay-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background-color: var(--obsidian);
+      padding-top: var(--header-h);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.35s var(--ease-out), visibility 0.35s var(--ease-out);
+    }
+
+    .overlay-menu.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .overlay-grid {
+      flex: 1;
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      overflow-y: auto;
+    }
+
+    @media (min-width: 960px) {
+      .overlay-grid {
+        grid-template-columns: 1.45fr 0.85fr;
+        border-inline: 1px solid var(--line-dark);
+      }
+    }
+
+    .overlay-nav {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(1.5rem, 4vw, 3.5rem);
+    }
+
+    .overlay-nav-list {
+      list-style: none;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .overlay-nav-item {
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .overlay-nav-link {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: clamp(0.95rem, 2.2vh, 1.55rem);
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 4.8vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      color: var(--offwhite);
+      transition: color 0.22s var(--ease-out), padding-left 0.28s var(--ease-out);
+    }
+
+    .overlay-nav-link:hover {
+      color: var(--lime);
+      padding-left: 0.75rem;
+    }
+
+    .overlay-nav-num {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--fog-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .overlay-nav-link:hover .overlay-nav-num {
+      color: var(--lime);
+    }
+
+    .overlay-aside {
+      border-top: 1px solid var(--line-dark);
+      padding: clamp(1.5rem, 4vw, 3.5rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+      background-color: var(--obsidian-elevated);
+    }
+
+    @media (min-width: 960px) {
+      .overlay-aside {
+        border-top: none;
+        border-left: 1px solid var(--line-dark);
+      }
+    }
+
+    .overlay-aside-block + .overlay-aside-block {
+      border-top: 1px solid var(--line-dark);
+      padding-top: 1.5rem;
+    }
+
+    .overlay-aside-title {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 0.65rem;
+    }
+
+    .overlay-aside-text {
+      font-size: 0.95rem;
+      color: var(--fog);
+      line-height: 1.65;
+    }
+
+    /* Hero Composition: Monumental Centred Headline Above Rounded Panoramic Image Inset Inside Generous Padding */
+    .hero-section {
+      background-color: var(--obsidian);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero-top {
+      padding: clamp(3rem, 7vw, 6.2rem) clamp(1.25rem, 4vw, 3rem) clamp(2.25rem, 4.5vw, 3.75rem);
+      text-align: center;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero-eyebrow {
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-headline {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.75rem, 8.2vw, 7.6rem);
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      color: var(--offwhite);
+      max-width: 15ch;
+      margin-inline: auto;
+    }
+
+    .hero-headline .accent-word {
+      color: var(--lime);
+    }
+
+    .hero-lead {
+      max-width: 56ch;
+      margin: 1.75rem auto 0;
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      color: var(--fog);
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      margin-top: 2.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .hero-showcase-pad {
+      padding: clamp(1.25rem, 4vw, 3.75rem);
+    }
+
+    .hero-showcase-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-hero);
+      overflow: hidden;
+      border: 1px solid var(--line-dark-strong);
+      background-color: var(--obsidian-elevated);
+    }
+
+    @media (min-width: 768px) {
+      .hero-showcase-frame {
+        aspect-ratio: 21 / 9;
+      }
+    }
+
+    .hero-showcase-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 32%;
+      transition: transform 0.75s var(--ease-out);
+    }
+
+    .hero-showcase-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    .hero-caption-bar {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    @media (min-width: 768px) {
+      .hero-caption-bar {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .hero-caption-cell {
+      padding: 1rem clamp(1.25rem, 3vw, 2.5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--fog-muted);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero-caption-cell:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero-caption-cell {
+        border-bottom: none;
+        border-right: 1px solid var(--line-dark);
+      }
+      .hero-caption-cell:last-child {
+        border-right: none;
+      }
+    }
+
+    .hero-caption-val {
+      color: var(--offwhite);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Swiss Editorial Asymmetric 2-Column Blocks */
+    .asymmetric-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 960px) {
+      .asymmetric-grid {
+        grid-template-columns: 5fr 7fr;
+      }
+    }
+
+    .col-pad {
+      padding: clamp(2.25rem, 5vw, 4.5rem) clamp(1.25rem, 3.5vw, 3rem);
+    }
+
+    .asymmetric-left {
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .band-light .asymmetric-left {
+      border-bottom-color: var(--line-light);
+    }
+
+    @media (min-width: 960px) {
+      .asymmetric-left {
+        border-bottom: none;
+        border-right: 1px solid var(--line-dark);
+      }
+      .band-light .asymmetric-left {
+        border-right-color: var(--line-light);
+      }
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.2rem, 5vw, 4.25rem);
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
+      margin-top: 1.15rem;
+    }
+
+    .section-subcopy {
+      margin-top: 1.5rem;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--fog-muted);
+      max-width: 44ch;
+    }
+
+    .band-light .section-subcopy {
+      color: var(--ink-muted);
+    }
+
+    /* Tightly Framed Editorial Photography */
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-sharp);
+      border: 1px solid var(--line-dark-strong);
+      background-color: var(--obsidian-elevated);
+    }
+
+    .band-light .photo-frame {
+      border-color: var(--line-light-strong);
+      background-color: var(--offwhite-elevated);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s var(--ease-out);
+    }
+
+    .photo-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    .ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .ratio-3-4 {
+      aspect-ratio: 3 / 4;
+    }
+
+    .ratio-16-10 {
+      aspect-ratio: 16 / 10;
+    }
+
+    .photo-caption {
+      margin-top: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--fog-muted);
+    }
+
+    .band-light .photo-caption {
+      color: var(--ink-muted);
+    }
+
+    /* Section 01: Ethos */
+    .ethos-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .ethos-body {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+    }
+
+    .editorial-text {
+      font-size: 1rem;
+      line-height: 1.72;
+      color: var(--fog);
+    }
+
+    .editorial-text + .editorial-text {
+      margin-top: 1.15rem;
+    }
+
+    .fact-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    @media (min-width: 768px) {
+      .fact-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .fact-cell {
+      padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 3rem);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .fact-cell:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 768px) {
+      .fact-cell {
+        border-bottom: none;
+        border-right: 1px solid var(--line-dark);
+      }
+      .fact-cell:last-child {
+        border-right: none;
+      }
+    }
+
+    .fact-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--fog-muted);
+      margin-bottom: 0.55rem;
+    }
+
+    .fact-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--offwhite);
+    }
+
+    .fact-value-accent {
+      color: var(--lime);
+    }
+
+    /* Section 02: Off-White Contrast Band & Interactive Discipline Tabs */
+    .section-header-bar {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    @media (min-width: 960px) {
+      .section-header-bar {
+        grid-template-columns: 7fr 5fr;
+        align-items: end;
+      }
+    }
+
+    .section-header-aside {
+      padding: 0 clamp(1.25rem, 3.5vw, 3rem) clamp(2rem, 4vw, 3.5rem);
+      font-size: 0.95rem;
+      line-height: 1.68;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 960px) {
+      .section-header-aside {
+        padding: clamp(2.25rem, 5vw, 4.5rem) clamp(1.25rem, 3.5vw, 3rem);
+        border-left: 1px solid var(--line-light);
+      }
+    }
+
+    .tab-bar {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-bottom: 1px solid var(--line-light);
+      background-color: var(--offwhite);
+    }
+
+    @media (min-width: 820px) {
+      .tab-bar {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .tab-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.35rem;
+      padding: 1.25rem clamp(1rem, 2.5vw, 2rem);
+      text-align: left;
+      border-right: 1px solid var(--line-light);
+      border-bottom: 1px solid var(--line-light);
+      background-color: var(--offwhite);
+      color: var(--ink-muted);
+      transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+    }
+
+    .tab-btn:nth-child(2n) {
+      border-right: none;
+    }
+
+    @media (min-width: 820px) {
+      .tab-btn {
+        border-bottom: none;
+        border-right: 1px solid var(--line-light);
+      }
+      .tab-btn:nth-child(2n) {
+        border-right: 1px solid var(--line-light);
+      }
+      .tab-btn:last-child {
+        border-right: none;
+      }
+    }
+
+    .tab-btn:hover {
+      background-color: var(--offwhite-elevated);
+      color: var(--ink);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+    }
+
+    .tab-num {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+    }
+
+    .tab-btn[aria-selected="true"] .tab-num {
+      color: var(--lime);
+    }
+
+    .tab-title {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.is-active {
+      display: grid;
+      grid-template-columns: 1fr;
+      animation: panelFade 0.35s var(--ease-out);
+    }
+
+    @media (min-width: 960px) {
+      .tab-panel.is-active {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    @keyframes panelFade {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .tab-panel-content {
+      padding: clamp(2rem, 4.5vw, 4rem) clamp(1.25rem, 3.5vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    @media (min-width: 960px) {
+      .tab-panel-content {
+        border-bottom: none;
+        border-right: 1px solid var(--line-light);
+      }
+    }
+
+    .tab-panel-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.6vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.04;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .tab-panel-desc {
+      margin-top: 1.15rem;
+      font-size: 1.02rem;
+      line-height: 1.7;
+      color: var(--ink-muted);
+      max-width: 56ch;
+    }
+
+    .spec-list {
+      list-style: none;
+      border-top: 1px solid var(--line-light);
+      margin-top: 1.75rem;
+    }
+
+    .spec-item {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 1rem;
+      padding-block: 0.9rem;
+      border-bottom: 1px solid var(--line-light);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 479px) {
+      .spec-item {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+    }
+
+    .spec-key {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding-top: 0.15rem;
+    }
+
+    .spec-val {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .tab-panel-media {
+      padding: clamp(1.5rem, 3.5vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background-color: var(--offwhite-elevated);
+    }
+
+    /* Section 03: Process & Craft Diptych */
+    .process-list {
+      list-style: none;
+    }
+
+    .process-row {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 1.25rem;
+      padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 3rem);
+      border-bottom: 1px solid var(--line-dark);
+      transition: background-color 0.25s var(--ease-out);
+    }
+
+    .process-row:last-child {
+      border-bottom: none;
+    }
+
+    .process-row:hover {
+      background-color: var(--obsidian-elevated);
+    }
+
+    .process-step-num {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--lime);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+    }
+
+    .process-step-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--offwhite);
+    }
+
+    .process-step-text {
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+      line-height: 1.68;
+      color: var(--fog-muted);
+      max-width: 54ch;
+    }
+
+    .diptych-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    @media (min-width: 768px) {
+      .diptych-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    .diptych-cell {
+      padding: clamp(1.5rem, 3.5vw, 3rem);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .diptych-cell:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 768px) {
+      .diptych-cell {
+        border-bottom: none;
+        border-right: 1px solid var(--line-dark);
+      }
+      .diptych-cell:last-child {
+        border-right: none;
+      }
+    }
+
+    /* Section 04: Interactive Chair Brief Builder + Accordion (Off-White Contrast Band) */
+    .brief-group {
+      margin-top: 1.6rem;
+    }
+
+    .brief-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .brief-pill {
+      padding: 0.58rem 0.95rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      border-radius: var(--radius-sharp);
+      border: 1px solid var(--line-light-strong);
+      background-color: var(--offwhite);
+      color: var(--ink);
+      transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+    }
+
+    .brief-pill:hover {
+      border-color: var(--obsidian);
+      background-color: var(--offwhite-elevated);
+    }
+
+    .brief-pill[aria-pressed="true"] {
+      background-color: var(--obsidian);
+      color: var(--lime);
+      border-color: var(--obsidian);
+    }
+
+    .brief-output {
+      margin-top: 2rem;
+      padding: 1.35rem;
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+      border-radius: var(--radius-sharp);
+      border: 1px solid var(--obsidian);
+    }
+
+    .brief-output-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line-dark);
+      margin-bottom: 0.95rem;
+    }
+
+    .brief-output-tag {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+    }
+
+    .brief-output-text {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--fog);
+    }
+
+    .brief-output-actions {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .copy-feedback {
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lime);
+      min-height: 1.2em;
+    }
+
+    /* Editorial Accordion */
+    .accordion-list {
+      margin-top: 1.75rem;
+      border-top: 1px solid var(--line-light);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      padding-block: 1.3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 1.8vw, 1.28rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .accordion-trigger:hover {
+      color: var(--ink-muted);
+    }
+
+    .accordion-icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      border: 1px solid var(--line-light-strong);
+      border-radius: var(--radius-sharp);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1;
+      transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      background-color: var(--obsidian);
+      color: var(--lime);
+      border-color: var(--obsidian);
+      transform: rotate(45deg);
+    }
+
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s var(--ease-out);
+    }
+
+    .accordion-panel.is-open {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-panel-inner {
+      overflow: hidden;
+    }
+
+    .accordion-body {
+      padding-bottom: 1.4rem;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--ink-muted);
+      max-width: 56ch;
+    }
+
+    /* Section 05: Visit Us Location Band */
+    .location-address {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3.4vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--offwhite);
+      font-style: normal;
+      margin-top: 1.15rem;
+    }
+
+    .location-note {
+      margin-top: 1.25rem;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--fog-muted);
+      max-width: 50ch;
+    }
+
+    .location-actions {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .location-meta-grid {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--line-dark);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 560px) {
+      .location-meta-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .location-meta-cell {
+      padding-top: 1.25rem;
+      padding-right: 1.25rem;
+    }
+
+    .location-meta-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 0.35rem;
+    }
+
+    .location-meta-val {
+      font-size: 0.92rem;
+      color: var(--fog);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--obsidian);
+      color: var(--fog);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    @media (min-width: 820px) {
+      .footer-top {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    .footer-brand-col {
+      padding: clamp(2rem, 4vw, 3.25rem) clamp(1.25rem, 3.5vw, 3rem);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    @media (min-width: 820px) {
+      .footer-brand-col {
+        border-bottom: none;
+        border-right: 1px solid var(--line-dark);
+      }
+    }
+
+    .footer-wordmark {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3.4vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--offwhite);
+      line-height: 1;
+    }
+
+    .footer-tagline {
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+      color: var(--fog-muted);
+      max-width: 42ch;
+    }
+
+    .footer-links-col {
+      padding: clamp(2rem, 4vw, 3.25rem) clamp(1.25rem, 3.5vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+
+    .footer-nav a {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--fog);
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .footer-nav a:hover {
+      color: var(--lime);
+    }
+
+    .footer-statutory {
+      padding: 1.35rem clamp(1.25rem, 3.5vw, 3rem);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem 2rem;
+      font-size: 0.74rem;
+      color: var(--fog-muted);
+      line-height: 1.6;
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      .hero-showcase-frame:hover img,
+      .photo-frame:hover img {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Sticky Top Bar -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div style="display: flex; align-items: center;">
+        <a href="#top" class="brand-link" aria-label="Barbers Club Wakefield Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Barbers Club Wakefield</span>
+        </a>
+        <span class="header-meta">Wakefield, West Yorkshire</span>
+      </div>
+
+      <button
+        type="button"
+        class="menu-trigger"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="overlayMenu"
+        aria-label="Open navigation menu"
+      >
+        <span id="menuLabel">Menu</span>
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Overlay Menu -->
+  <div class="overlay-menu" id="overlayMenu" aria-hidden="true">
+    <div class="overlay-grid">
+      <nav class="overlay-nav" aria-label="Primary Navigation">
+        <ul class="overlay-nav-list">
+          <li class="overlay-nav-item">
+            <a href="#the-chair" class="overlay-nav-link">
+              <span>The Chair</span>
+              <span class="overlay-nav-num">01</span>
+            </a>
+          </li>
+          <li class="overlay-nav-item">
+            <a href="#disciplines" class="overlay-nav-link">
+              <span>Disciplines</span>
+              <span class="overlay-nav-num">02</span>
+            </a>
+          </li>
+          <li class="overlay-nav-item">
+            <a href="#process" class="overlay-nav-link">
+              <span>The Process</span>
+              <span class="overlay-nav-num">03</span>
+            </a>
+          </li>
+          <li class="overlay-nav-item">
+            <a href="#chair-brief" class="overlay-nav-link">
+              <span>Chair Brief</span>
+              <span class="overlay-nav-num">04</span>
+            </a>
+          </li>
+          <li class="overlay-nav-item">
+            <a href="#visit" class="overlay-nav-link">
+              <span>Visit Us</span>
+              <span class="overlay-nav-num">05</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <aside class="overlay-aside">
+        <div>
+          <div class="overlay-aside-block">
+            <p class="overlay-aside-title">Shop Location</p>
+            <p class="overlay-aside-text">
+              27 Placeholder Lane<br>
+              Wakefield<br>
+              ZZ2 7CD
+            </p>
+          </div>
+          <div class="overlay-aside-block">
+            <p class="overlay-aside-title">House Standard</p>
+            <p class="overlay-aside-text">
+              Independent barbering established in Wakefield in June 2018. Consultation-led haircuts, clean graduation, and composed beard shaping.
+            </p>
+          </div>
+        </div>
+        <div class="overlay-aside-block">
+          <p class="overlay-aside-title">Direct Action</p>
+          <a href="#chair-brief" class="btn btn-lime" style="width: 100%;" id="overlayBriefCta">Prepare Your Cut Brief</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- Hero: Monumental Centred Headline Above Rounded Panoramic Showcase Image -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="hero-top">
+          <p class="kicker hero-eyebrow">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span>Wakefield, West Yorkshire / Established 2018</span>
+          </p>
+          <h1 class="hero-headline" id="hero-title">
+            Disciplined <span class="accent-word">Barbering</span> For Wakefield.
+          </h1>
+          <p class="hero-lead">
+            Tailored scissor work, seamless fades, and crisp beard architecture. Thoughtful, unhurried men's grooming on 27 Placeholder Lane.
+          </p>
+          <div class="hero-actions">
+            <a href="#disciplines" class="btn btn-lime">Explore Disciplines</a>
+            <a href="#visit" class="btn btn-outline-dark">Find The Shop</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase-pad">
+          <figure class="hero-showcase-frame">
+            <img
+              src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?auto=format&fit=crop&w=2000&q=80"
+              alt="Barber carefully blending a short haircut with precision tools inside a barbershop"
+              width="2000"
+              height="900"
+              fetchpriority="high"
+            >
+          </figure>
+        </div>
+
+        <div class="hero-caption-bar">
+          <div class="hero-caption-cell">
+            <span>Address</span>
+            <span class="hero-caption-val">27 Placeholder Lane, Wakefield</span>
+          </div>
+          <div class="hero-caption-cell">
+            <span>Craft Focus</span>
+            <span class="hero-caption-val">Scissor Cuts, Fades, Beard Work</span>
+          </div>
+          <div class="hero-caption-cell">
+            <span>Founded</span>
+            <span class="hero-caption-val">June 2018</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Asymmetric Editorial Ethos (Rich Obsidian) -->
+    <section id="the-chair" class="band-dark" aria-labelledby="ethos-title">
+      <div class="shell">
+        <div class="asymmetric-grid">
+          <div class="asymmetric-left col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">01</span>
+              <span class="kicker">The Chair</span>
+            </div>
+            <h2 class="section-heading" id="ethos-title">
+              Cut To Grow Out Cleanly.
+            </h2>
+            <p class="section-subcopy">
+              A sharp haircut should look composed on day one and still hold its proportion three weeks later. Every chair session begins by reading head shape, natural growth direction, and crown balance before a blade moves.
+            </p>
+          </div>
+
+          <div class="col-pad reveal">
+            <div class="ethos-body">
+              <div>
+                <p class="editorial-text">
+                  Barbers Club Wakefield was established in 2018 with a straightforward view of men's grooming: measured technique over gimmicks. Under director Harry Mockford, the focus remains firmly on clean sectioning, controlled blending, and finishes that fit how you actually wear your hair day to day.
+                </p>
+                <p class="editorial-text">
+                  Whether you prefer a tight skin fade, a classic short back and sides, longer scissor texture, or disciplined beard maintenance, each cut is approached as practical tailoring rather than a conveyor-belt routine.
+                </p>
+              </div>
+              <div>
+                <div class="photo-frame ratio-3-4">
+                  <img
+                    src="https://images.unsplash.com/photo-1619233543640-af09c173763b?auto=format&fit=crop&w=1200&q=80"
+                    alt="Side profile showing a neatly blended modern textured fade haircut"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                  >
+                </div>
+                <div class="photo-caption">
+                  <span>Profile Geometry</span>
+                  <span>Natural Texture / Clean Taper</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fact-strip reveal">
+          <div class="fact-cell">
+            <p class="fact-label">Incorporated</p>
+            <p class="fact-value fact-value-accent">25 June 2018</p>
+          </div>
+          <div class="fact-cell">
+            <p class="fact-label">Wakefield Base</p>
+            <p class="fact-value">27 Placeholder Lane</p>
+          </div>
+          <div class="fact-cell">
+            <p class="fact-label">Direction</p>
+            <p class="fact-value">Harry Mockford</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Off-White Contrast Band — Interactive Disciplines Tabs -->
+    <section id="disciplines" class="band-light" aria-labelledby="disciplines-title">
+      <div class="shell">
+        <div class="section-header-bar">
+          <div class="col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">02</span>
+              <span class="kicker">Disciplines</span>
+            </div>
+            <h2 class="section-heading" id="disciplines-title">
+              Core Barbering Disciplines.
+            </h2>
+          </div>
+          <div class="section-header-aside reveal">
+            <p>
+              Every appointment is tailored at the chair following a clear consultation. Select a discipline below to inspect how we approach structure, transition, and daily upkeep.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tab List -->
+        <div class="tab-bar" role="tablist" aria-label="Barbering disciplines">
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-scissor"
+            aria-selected="true"
+            aria-controls="panel-scissor"
+            tabindex="0"
+          >
+            <span class="tab-num">01</span>
+            <span class="tab-title">Scissor &amp; Crop Work</span>
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-fades"
+            aria-selected="false"
+            aria-controls="panel-fades"
+            tabindex="-1"
+          >
+            <span class="tab-num">02</span>
+            <span class="tab-title">Fades &amp; Tapers</span>
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-beard"
+            aria-selected="false"
+            aria-controls="panel-beard"
+            tabindex="-1"
+          >
+            <span class="tab-num">03</span>
+            <span class="tab-title">Beard Architecture</span>
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-finish"
+            aria-selected="false"
+            aria-controls="panel-finish"
+            tabindex="-1"
+          >
+            <span class="tab-num">04</span>
+            <span class="tab-title">Consultation &amp; Finish</span>
+          </button>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="tab-panel is-active" role="tabpanel" id="panel-scissor" aria-labelledby="tab-scissor">
+          <div class="tab-panel-content">
+            <div>
+              <h3 class="tab-panel-title">Scissor Tailoring &amp; Textured Crops</h3>
+              <p class="tab-panel-desc">
+                Built with scissor-over-comb control and balanced layering so weight sits cleanly where it belongs. Ideal for classic side parts, textured French crops, and longer silhouettes that rely on natural movement rather than heavy product.
+              </p>
+              <ul class="spec-list">
+                <li class="spec-item">
+                  <span class="spec-key">Technique</span>
+                  <span class="spec-val">Scissor-over-comb graduation, point-cutting, and controlled weight removal.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Suitability</span>
+                  <span class="spec-val">Straight, wavy, thick, or medium-to-long hair needing controlled shape.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Grow-Out</span>
+                  <span class="spec-val">Soft perimeter balance designed to settle neatly between visits.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="#chair-brief" class="btn btn-solid-ink">Add To Your Chair Brief</a>
+            </div>
+          </div>
+          <div class="tab-panel-media">
+            <div class="photo-frame ratio-4-3">
+              <img
+                src="https://images.unsplash.com/photo-1656921350183-7935040cf7fb?auto=format&fit=crop&w=1200&q=80"
+                alt="Precision stainless steel barber scissors and combs laid out neatly"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>Instrument Discipline</span>
+              <span>Shears &amp; Comb Control</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-fades" aria-labelledby="tab-fades">
+          <div class="tab-panel-content">
+            <div>
+              <h3 class="tab-panel-title">Seamless Fades &amp; Classic Tapers</h3>
+              <p class="tab-panel-desc">
+                Low, mid, high, and skin fades executed without harsh lines or uneven weight bands. Graduation height is placed to flatter your bone structure and parietal ridge, giving a crisp silhouette from every angle.
+              </p>
+              <ul class="spec-list">
+                <li class="spec-item">
+                  <span class="spec-key">Technique</span>
+                  <span class="spec-val">Fine clipper graduation, foil refinement where requested, and clean nape tapering.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Suitability</span>
+                  <span class="spec-val">Short crops, buzz cuts, pompadours, and high-contrast modern styles.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Detailing</span>
+                  <span class="spec-val">Crisp ear outlines, temple alignment, and balanced neckline finishing.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="#chair-brief" class="btn btn-solid-ink">Add To Your Chair Brief</a>
+            </div>
+          </div>
+          <div class="tab-panel-media">
+            <div class="photo-frame ratio-4-3">
+              <img
+                src="https://images.unsplash.com/photo-1668596029671-69efaaae388e?auto=format&fit=crop&w=1200&q=80"
+                alt="Barber executing a sharp fade transition in a dimly lit studio"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>Clean Transition</span>
+              <span>Low, Mid, Or Skin Fade</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-beard" aria-labelledby="tab-beard">
+          <div class="tab-panel-content">
+            <div>
+              <h3 class="tab-panel-title">Beard Architecture &amp; Line-Ups</h3>
+              <p class="tab-panel-desc">
+                A beard should frame the jaw rather than overwhelm it. We balance bulk through the cheeks and chin, blend sideburns seamlessly into your haircut, and establish sharp, natural cheek and neck contours.
+              </p>
+              <ul class="spec-list">
+                <li class="spec-item">
+                  <span class="spec-key">Technique</span>
+                  <span class="spec-val">Freehand clipper sculpting, scissor detailing, and precise edge alignment.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Suitability</span>
+                  <span class="spec-val">Short boxed stubble through to fuller, structured beards.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Integration</span>
+                  <span class="spec-val">Seamless temple fade linking hair and facial hair cleanly.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="#chair-brief" class="btn btn-solid-ink">Add To Your Chair Brief</a>
+            </div>
+          </div>
+          <div class="tab-panel-media">
+            <div class="photo-frame ratio-4-3">
+              <img
+                src="https://images.unsplash.com/photo-1682693299902-9a749e6cc55b?auto=format&fit=crop&w=1200&q=80"
+                alt="Monochrome editorial view of a barber focused on close grooming work"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>Facial Proportion</span>
+              <span>Cheek &amp; Jawline Balance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-finish" aria-labelledby="tab-finish">
+          <div class="tab-panel-content">
+            <div>
+              <h3 class="tab-panel-title">Consultation &amp; Honest Styling</h3>
+              <p class="tab-panel-desc">
+                Good barbering does not end when the cape comes off. We talk through drying direction, realistic styling effort, and matte or classic product weight so you can reproduce the look in two minutes at home.
+              </p>
+              <ul class="spec-list">
+                <li class="spec-item">
+                  <span class="spec-key">Assessment</span>
+                  <span class="spec-val">Straightforward discussion around growth whorls, density, and daily routine.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Reference</span>
+                  <span class="spec-val">Bring photos if you like; we adapt them honestly to your hair type.</span>
+                </li>
+                <li class="spec-item">
+                  <span class="spec-key">Upkeep</span>
+                  <span class="spec-val">Practical guidance on combing, blow-drying, and wash habits.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="#chair-brief" class="btn btn-solid-ink">Add To Your Chair Brief</a>
+            </div>
+          </div>
+          <div class="tab-panel-media">
+            <div class="photo-frame ratio-4-3">
+              <img
+                src="https://images.unsplash.com/photo-1758887260983-c171388cf56f?auto=format&fit=crop&w=1200&q=80"
+                alt="Organised barbershop station with hair styling tools, brushes, and spray bottle"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>Station Readiness</span>
+              <span>Clean Tools, Clear Advice</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Process & Craft Diptych (Rich Obsidian) -->
+    <section id="process" class="band-dark" aria-labelledby="process-title">
+      <div class="shell">
+        <div class="asymmetric-grid">
+          <div class="asymmetric-left col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">03</span>
+              <span class="kicker">The Process</span>
+            </div>
+            <h2 class="section-heading" id="process-title">
+              From First Look To Final Brush.
+            </h2>
+            <p class="section-subcopy">
+              Consistency comes from method. Every visit follows four clear stages so nothing is left to guesswork.
+            </p>
+          </div>
+
+          <div class="reveal">
+            <ol class="process-list">
+              <li class="process-row">
+                <span class="process-step-num">01</span>
+                <div>
+                  <h3 class="process-step-title">Hair &amp; Shape Read</h3>
+                  <p class="process-step-text">
+                    Before cutting begins, we check crown direction, natural parting, and density so the cut works with your hair rather than fighting against it.
+                  </p>
+                </div>
+              </li>
+              <li class="process-row">
+                <span class="process-step-num">02</span>
+                <div>
+                  <h3 class="process-step-title">Structural Foundation</h3>
+                  <p class="process-step-text">
+                    Core lengths and weight lines are established cleanly across the sides, back, and top to create a balanced silhouette.
+                  </p>
+                </div>
+              </li>
+              <li class="process-row">
+                <span class="process-step-num">03</span>
+                <div>
+                  <h3 class="process-step-title">Perimeter &amp; Blend Refinement</h3>
+                  <p class="process-step-text">
+                    Transitions are checked under direct light, edges around ears and neckline are refined, and beard transitions are linked seamlessly.
+                  </p>
+                </div>
+              </li>
+              <li class="process-row">
+                <span class="process-step-num">04</span>
+                <div>
+                  <h3 class="process-step-title">Practical Finish</h3>
+                  <p class="process-step-text">
+                    Hair is dried and dressed cleanly with clear pointers on keeping the shape sharp at home until your next visit.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="diptych-grid reveal">
+          <div class="diptych-cell">
+            <div class="photo-frame ratio-16-10">
+              <img
+                src="https://images.unsplash.com/photo-1758887260983-c171388cf56f?auto=format&fit=crop&w=1400&q=80"
+                alt="Barber tools, combs, and spray bottle arranged cleanly at a grooming station"
+                width="1400"
+                height="875"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>03 / A</span>
+              <span>Clean Station Discipline</span>
+            </div>
+          </div>
+          <div class="diptych-cell">
+            <div class="photo-frame ratio-16-10">
+              <img
+                src="https://images.unsplash.com/photo-1656921350183-7935040cf7fb?auto=format&fit=crop&w=1200&q=80"
+                alt="Close-up of sharpened steel barber shears and combs"
+                width="1200"
+                height="750"
+                loading="lazy"
+              >
+            </div>
+            <div class="photo-caption">
+              <span>03 / B</span>
+              <span>Precision Steel &amp; Sectioning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Interactive Chair Brief Builder & Practical FAQs (Off-White Contrast Band) -->
+    <section id="chair-brief" class="band-light" aria-labelledby="brief-title">
+      <div class="shell">
+        <div class="asymmetric-grid">
+          <!-- Left: Interactive Chair Brief Builder -->
+          <div class="asymmetric-left col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">04</span>
+              <span class="kicker">Chair Brief Builder</span>
+            </div>
+            <h2 class="section-heading" id="brief-title">
+              Build Your Cut Note.
+            </h2>
+            <p class="section-subcopy">
+              Not sure how to describe the cut you want? Select your preferences below to generate a clear, plain-English brief you can copy to your phone notes and show at the chair.
+            </p>
+
+            <div class="brief-group" role="group" aria-labelledby="lbl-top">
+              <span class="brief-label" id="lbl-top">Top Length &amp; Shape</span>
+              <div class="pill-row">
+                <button type="button" class="brief-pill" data-group="top" data-val="Short, neat crop on top" aria-pressed="false">Short Crop</button>
+                <button type="button" class="brief-pill" data-group="top" data-val="Textured medium length on top" aria-pressed="true">Textured Medium</button>
+                <button type="button" class="brief-pill" data-group="top" data-val="Longer scissor-layered top" aria-pressed="false">Longer Scissor Cut</button>
+              </div>
+            </div>
+
+            <div class="brief-group" role="group" aria-labelledby="lbl-sides">
+              <span class="brief-label" id="lbl-sides">Back &amp; Sides</span>
+              <div class="pill-row">
+                <button type="button" class="brief-pill" data-group="sides" data-val="a clean skin fade on the sides" aria-pressed="true">Skin Fade</button>
+                <button type="button" class="brief-pill" data-group="sides" data-val="a low-to-mid classic taper" aria-pressed="false">Classic Taper</button>
+                <button type="button" class="brief-pill" data-group="sides" data-val="scissor-cut sides with natural weight" aria-pressed="false">Scissor Sides</button>
+              </div>
+            </div>
+
+            <div class="brief-group" role="group" aria-labelledby="lbl-beard">
+              <span class="brief-label" id="lbl-beard">Beard Preference</span>
+              <div class="pill-row">
+                <button type="button" class="brief-pill" data-group="beard" data-val="beard shaped and lined cleanly" aria-pressed="true">Trim &amp; Line-Up</button>
+                <button type="button" class="brief-pill" data-group="beard" data-val="full beard sculpted with sideburn blend" aria-pressed="false">Full Beard Shape</button>
+                <button type="button" class="brief-pill" data-group="beard" data-val="no beard work required" aria-pressed="false">No Beard Work</button>
+              </div>
+            </div>
+
+            <div class="brief-group" role="group" aria-labelledby="lbl-finish">
+              <span class="brief-label" id="lbl-finish">Daily Finish</span>
+              <div class="pill-row">
+                <button type="button" class="brief-pill" data-group="finish" data-val="a natural matte finish" aria-pressed="true">Natural Matte</button>
+                <button type="button" class="brief-pill" data-group="finish" data-val="a structured, combed finish" aria-pressed="false">Structured Hold</button>
+                <button type="button" class="brief-pill" data-group="finish" data-val="a low-maintenance wash-and-go finish" aria-pressed="false">Low Maintenance</button>
+              </div>
+            </div>
+
+            <div class="brief-output" aria-live="polite">
+              <div class="brief-output-top">
+                <span class="brief-output-tag">Your Chair Summary</span>
+                <span style="font-size: 0.7rem; color: var(--fog-muted); letter-spacing: 0.08em; text-transform: uppercase;">Ready For Consultation</span>
+              </div>
+              <p class="brief-output-text" id="briefSummaryText"></p>
+              <div class="brief-output-actions">
+                <button type="button" class="btn btn-lime" id="copyBriefBtn">Copy Cut Brief</button>
+                <span class="copy-feedback" id="briefCopyStatus" role="status"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Practical Accordion FAQ -->
+          <div class="col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">05</span>
+              <span class="kicker">Before You Sit</span>
+            </div>
+            <h2 class="section-heading">
+              Straightforward Answers.
+            </h2>
+            <p class="section-subcopy">
+              Practical guidance for first-time and returning clients visiting our shop in Wakefield.
+            </p>
+
+            <div class="accordion-list">
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                  <span>Do I need to know clipper guard numbers before arriving?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel is-open" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+                  <div class="accordion-panel-inner">
+                    <p class="accordion-body">
+                      Not at all. Tell us how short you like the sides to feel, how often you prefer to get your hair cut, and how you style the top. Your barber will translate that into the right grade and scissor length for your hair density.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                  <span>How should I prepare my hair before visiting the shop?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+                  <div class="accordion-panel-inner">
+                    <p class="accordion-body">
+                      Arriving with clean hair free from heavy waxes or oils makes it much easier to read your natural growth pattern, crown direction, and true hair texture accurately.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                  <span>Can I bring reference photos to the chair?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+                  <div class="accordion-panel-inner">
+                    <p class="accordion-body">
+                      Yes. Visual references are a helpful starting point. We look at the silhouette and texture you like, then give honest guidance on how to adapt it to suit your own hair type and head shape.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                  <span>Where is Barbers Club Wakefield located?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+                  <div class="accordion-panel-inner">
+                    <p class="accordion-body">
+                      You will find us at 27 Placeholder Lane, Wakefield, ZZ2 7CD. You can copy our full address or open directions directly in the Visit section below.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Visit Us in Wakefield (Rich Obsidian) -->
+    <section id="visit" class="band-dark" aria-labelledby="visit-title">
+      <div class="shell">
+        <div class="asymmetric-grid">
+          <div class="asymmetric-left col-pad reveal">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span class="index-tag">06</span>
+              <span class="kicker">Visit Us</span>
+            </div>
+            <h2 class="section-heading" id="visit-title">
+              Find The Chair In Wakefield.
+            </h2>
+            <p class="section-subcopy">
+              Call in at 27 Placeholder Lane to discuss your haircut, beard trim, or chair availability directly with the team.
+            </p>
+          </div>
+
+          <div class="col-pad reveal">
+            <span class="kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              <span>Shop Address</span>
+            </span>
+
+            <address class="location-address">
+              27 Placeholder Lane,<br>
+              Wakefield,<br>
+              ZZ2 7CD
+            </address>
+
+            <p class="location-note">
+              Serving Wakefield and the surrounding West Yorkshire area since June 2018. Bring your Cut Brief note or reference photo along when you visit.
+            </p>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=27+Placeholder+Lane,+Wakefield,+ZZ2+7CD"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lime"
+              >
+                Open Directions
+              </a>
+              <button type="button" class="btn btn-outline-dark" id="copyAddressBtn">
+                Copy Shop Address
+              </button>
+              <span class="copy-feedback" id="addressCopyStatus" role="status"></span>
+            </div>
+
+            <div class="location-meta-grid">
+              <div class="location-meta-cell">
+                <p class="location-meta-label">Area</p>
+                <p class="location-meta-val">Wakefield, West Yorkshire</p>
+              </div>
+              <div class="location-meta-cell">
+                <p class="location-meta-label">Established</p>
+                <p class="location-meta-val">25 June 2018</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Editorial Footer with Discreet UK Statutory Registration Details -->
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <p class="footer-wordmark">Barbers Club Wakefield</p>
+          <p class="footer-tagline">
+            Disciplined haircuts, clean fades, and composed beard work at 27 Placeholder Lane, Wakefield.
+          </p>
+        </div>
+        <div class="footer-links-col">
+          <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="#the-chair">The Chair</a>
+            <a href="#disciplines">Disciplines</a>
+            <a href="#process">Process</a>
+            <a href="#chair-brief">Chair Brief</a>
+            <a href="#visit">Visit Us</a>
+          </nav>
+          <div>
+            <a href="#top" class="kicker" style="color: var(--lime);">
+              <span>Back To Top</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-statutory">
+        <p>
+          BARBERS CLUB WAKEFIELD LIMITED (Private limited company). Company No. DUMMY002. Incorporated 25 June 2018. Director: Harry Mockford.
+        </p>
+        <p>
+          Registered Office: 27 Placeholder Lane, Wakefield, ZZ2 7CD.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Full-Screen Overlay Menu */
+      const menuToggle = document.getElementById('menuToggle');
+      const menuLabel = document.getElementById('menuLabel');
+      const overlayMenu = document.getElementById('overlayMenu');
+      const overlayLinks = overlayMenu.querySelectorAll('a');
+
+      function setMenuState(open) {
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        menuLabel.textContent = open ? 'Close' : 'Menu';
+        overlayMenu.classList.toggle('is-open', open);
+        overlayMenu.setAttribute('aria-hidden', String(!open));
+        document.body.classList.toggle('menu-open', open);
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        setMenuState(!isOpen);
+      });
+
+      overlayLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuState(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && overlayMenu.classList.contains('is-open')) {
+          setMenuState(false);
+          menuToggle.focus();
+        }
+      });
+
+      /* 2. Interactive Discipline Tabs (with Arrow Key Navigation) */
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(tab) {
+        tabs.forEach(function (t) {
+          const selected = t === tab;
+          t.setAttribute('aria-selected', String(selected));
+          t.setAttribute('tabindex', selected ? '0' : '-1');
+        });
+        panels.forEach(function (panel) {
+          const isMatch = panel.id === tab.getAttribute('aria-controls');
+          panel.classList.toggle('is-active', isMatch);
+        });
+      }
+
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          activateTab(tab);
+        });
+
+        tab.addEventListener('keydown', function (event) {
+          let nextIndex = null;
+          if (event.key === 'ArrowRight') {
+            nextIndex = (index + 1) % tabs.length;
+          } else if (event.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + tabs.length) % tabs.length;
+          } else if (event.key === 'Home') {
+            nextIndex = 0;
+          } else if (event.key === 'End') {
+            nextIndex = tabs.length - 1;
+          }
+
+          if (nextIndex !== null) {
+            event.preventDefault();
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+          }
+        });
+      });
+
+      /* 3. Interactive Chair Brief Builder */
+      const briefState = {
+        top: 'Textured medium length on top',
+        sides: 'a clean skin fade on the sides',
+        beard: 'beard shaped and lined cleanly',
+        finish: 'a natural matte finish'
+      };
+
+      const briefSummaryEl = document.getElementById('briefSummaryText');
+      const briefPills = document.querySelectorAll('.brief-pill');
+      const copyBriefBtn = document.getElementById('copyBriefBtn');
+      const briefCopyStatus = document.getElementById('briefCopyStatus');
+
+      function updateBriefSummary() {
+        briefSummaryEl.textContent =
+          'Chair note for Barbers Club Wakefield: ' +
+          briefState.top +
+          ', paired with ' +
+          briefState.sides +
+          ', ' +
+          briefState.beard +
+          ', and ' +
+          briefState.finish +
+          '.';
+      }
+
+      briefPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          const group = pill.getAttribute('data-group');
+          const value = pill.getAttribute('data-val');
+          briefState[group] = value;
+
+          document.querySelectorAll('.brief-pill[data-group="' + group + '"]').forEach(function (btn) {
+            btn.setAttribute('aria-pressed', String(btn === pill));
+          });
+
+          updateBriefSummary();
+          briefCopyStatus.textContent = '';
+        });
+      });
+
+      updateBriefSummary();
+
+      /* Clipboard Helper */
+      function copyText(text, statusEl, message) {
+        function confirmCopied() {
+          statusEl.textContent = message;
+          window.setTimeout(function () {
+            statusEl.textContent = '';
+          }, 3200);
+        }
+
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(confirmCopied).catch(function () {
+            fallbackCopy(text, confirmCopied);
+          });
+        } else {
+          fallbackCopy(text, confirmCopied);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          onDone();
+        } catch (err) {
+          // Silent fallback if clipboard is restricted
+        }
+        document.body.removeChild(temp);
+      }
+
+      copyBriefBtn.addEventListener('click', function () {
+        copyText(briefSummaryEl.textContent, briefCopyStatus, 'Brief copied to clipboard');
+      });
+
+      /* Copy Shop Address */
+      const copyAddressBtn = document.getElementById('copyAddressBtn');
+      const addressCopyStatus = document.getElementById('addressCopyStatus');
+
+      copyAddressBtn.addEventListener('click', function () {
+        copyText(
+          'Barbers Club Wakefield, 27 Placeholder Lane, Wakefield, ZZ2 7CD',
+          addressCopyStatus,
+          'Address copied'
+        );
+      });
+
+      /* 4. Interactive Editorial Accordion */
+      const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+
+      accordionTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panel = document.getElementById(trigger.getAttribute('aria-controls'));
+
+          accordionTriggers.forEach(function (otherTrigger) {
+            if (otherTrigger !== trigger) {
+              otherTrigger.setAttribute('aria-expanded', 'false');
+              const otherPanel = document.getElementById(otherTrigger.getAttribute('aria-controls'));
+              if (otherPanel) {
+                otherPanel.classList.remove('is-open');
+              }
+            }
+          });
+
+          trigger.setAttribute('aria-expanded', String(!expanded));
+          if (panel) {
+            panel.classList.toggle('is-open', !expanded);
+          }
+        });
+      });
+
+      /* 5. Smooth Scroll Reveals (respects prefers-reduced-motion) */
+      const revealEls = document.querySelectorAll('.reveal');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+        );
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

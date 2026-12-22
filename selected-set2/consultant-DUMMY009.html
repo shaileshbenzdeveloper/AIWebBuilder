@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Georgina Lansdale Consulting Limited | Independent Strategic Consulting</title>
+  <meta name="description" content="Georgina Lansdale Consulting Limited provides independent strategic advisory, organisational design, and operational consulting led by Director Amelia Testwell.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --indigo: #1E1B4B;
+      --indigo-deep: #131133;
+      --indigo-muted: #3A366B;
+      --lavender: #A78BFA;
+      --lavender-tint: #F4F0FF;
+      --lavender-soft: #E9E2FF;
+      --mint: #2DD4BF;
+      --mint-deep: #14B8A6;
+      --snow: #FFFFFF;
+
+      --font-display: 'Syne', 'Trebuchet MS', sans-serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius: 12px;
+      --border-w: 1.5px;
+      --container: 1280px;
+      --gutter: clamp(1.25rem, 4vw, 3rem);
+      --transition: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--snow);
+      color: var(--indigo);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--mint);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Typography Helpers */
+    .display-xl {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.65rem, 7.2vw, 6.75rem);
+      line-height: 0.96;
+      letter-spacing: -0.035em;
+    }
+
+    .display-lg {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.1rem, 5.2vw, 4.75rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+
+    .display-md {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.6rem, 3.2vw, 2.75rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+
+    .display-sm {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background-color: var(--mint);
+      flex-shrink: 0;
+    }
+
+    /* Neo-Bold Interactive Primitives */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      min-height: 48px;
+      padding: 0.8rem 1.5rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--indigo);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .btn-mint {
+      background-color: var(--mint);
+      color: var(--indigo);
+      border-color: var(--indigo);
+      box-shadow: 4px 4px 0 var(--indigo);
+    }
+
+    .btn-mint:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--indigo);
+    }
+
+    .btn-mint:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--indigo);
+    }
+
+    .btn-on-dark-mint {
+      background-color: var(--mint);
+      color: var(--indigo);
+      border-color: var(--snow);
+      box-shadow: 4px 4px 0 var(--lavender);
+    }
+
+    .btn-on-dark-mint:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--lavender);
+    }
+
+    .btn-on-dark-mint:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--lavender);
+    }
+
+    .btn-on-dark-outline {
+      background-color: transparent;
+      color: var(--snow);
+      border-color: var(--lavender);
+      box-shadow: 4px 4px 0 var(--mint);
+    }
+
+    .btn-on-dark-outline:hover {
+      background-color: rgba(167, 139, 250, 0.14);
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--mint);
+    }
+
+    .btn-on-dark-outline:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--mint);
+    }
+
+    .btn-indigo {
+      background-color: var(--indigo);
+      color: var(--snow);
+      border-color: var(--indigo);
+      box-shadow: 4px 4px 0 var(--lavender);
+    }
+
+    .btn-indigo:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--mint);
+    }
+
+    .btn-indigo:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--mint);
+    }
+
+    .btn-snow {
+      background-color: var(--snow);
+      color: var(--indigo);
+      border-color: var(--indigo);
+      box-shadow: 4px 4px 0 var(--indigo);
+    }
+
+    .btn-snow:hover {
+      background-color: var(--lavender-tint);
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--indigo);
+    }
+
+    .btn-snow:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--indigo);
+    }
+
+    /* Minimal Sticky Top Bar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: rgba(30, 27, 75, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: var(--border-w) solid rgba(167, 139, 250, 0.28);
+      color: var(--snow);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 1rem;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.35rem 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background-color: var(--mint);
+      border: var(--border-w) solid var(--snow);
+      display: grid;
+      place-items: center;
+      color: var(--indigo);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: 3px 3px 0 var(--lavender);
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .brand-link:hover .brand-mark {
+      transform: translate(-1px, -1px);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(0.88rem, 1.4vw, 1.05rem);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--lavender);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .menu-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-height: 44px;
+      padding: 0.55rem 1.1rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--lavender);
+      background-color: var(--indigo);
+      color: var(--snow);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--mint);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+    }
+
+    .menu-trigger:hover {
+      background-color: #272360;
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--mint);
+    }
+
+    .menu-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 18px;
+    }
+
+    .menu-bars span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background-color: var(--mint);
+      border-radius: 2px;
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    /* Full-Screen Overlay Menu */
+    .overlay-nav {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background-color: var(--indigo);
+      color: var(--snow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(1.25rem, 3vw, 2.5rem) var(--gutter);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-14px);
+      transition: opacity 280ms ease, transform 320ms cubic-bezier(0.22, 1, 0.36, 1), visibility 280ms ease;
+      overflow-y: auto;
+    }
+
+    .overlay-nav.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .overlay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-bottom: 1.5rem;
+      border-bottom: var(--border-w) solid rgba(167, 139, 250, 0.28);
+    }
+
+    .overlay-close {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      padding: 0.55rem 1.1rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--mint);
+      background-color: var(--indigo-deep);
+      color: var(--snow);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--lavender);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .overlay-close:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--lavender);
+    }
+
+    .overlay-body {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-block: clamp(2rem, 6vh, 4rem);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: end;
+    }
+
+    @media (min-width: 900px) {
+      .overlay-body {
+        grid-template-columns: 1.45fr 0.75fr;
+      }
+    }
+
+    .overlay-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(0.65rem, 1.8vh, 1.25rem);
+    }
+
+    .overlay-link {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 1rem;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.9rem, 5vw, 4.1rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--snow);
+      transition: color var(--transition), transform var(--transition);
+    }
+
+    .overlay-link-num {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--mint);
+      letter-spacing: 0.1em;
+    }
+
+    .overlay-link:hover {
+      color: var(--mint);
+      transform: translateX(10px);
+    }
+
+    .overlay-meta {
+      background-color: rgba(167, 139, 250, 0.1);
+      border: var(--border-w) solid var(--lavender);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: 5px 5px 0 var(--mint);
+    }
+
+    .overlay-meta h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--mint);
+      margin-bottom: 0.75rem;
+    }
+
+    .overlay-meta p {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 1rem;
+    }
+
+    .overlay-meta p:last-child {
+      margin-bottom: 0;
+    }
+
+    .overlay-bottom {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-top: 1.25rem;
+      border-top: var(--border-w) solid rgba(167, 139, 250, 0.25);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--lavender);
+    }
+
+    /* HERO: Text-Dominant Poster on Vibrant Saturated Background + Peeking Framed Image */
+    .hero {
+      position: relative;
+      background-color: var(--indigo);
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(167, 139, 250, 0.32) 0%, rgba(30, 27, 75, 0) 46%),
+        radial-gradient(circle at 12% 72%, rgba(45, 212, 191, 0.18) 0%, rgba(30, 27, 75, 0) 42%);
+      color: var(--snow);
+      padding-top: clamp(3rem, 7vh, 5.5rem);
+      padding-bottom: 0;
+      overflow: hidden;
+      border-bottom: var(--border-w) solid var(--indigo);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1.75rem, 4vw, 3rem);
+      padding-bottom: clamp(2.5rem, 6vh, 4.5rem);
+    }
+
+    .hero-kicker-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: var(--border-w) solid rgba(167, 139, 250, 0.3);
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--lavender);
+      background-color: rgba(167, 139, 250, 0.14);
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--snow);
+    }
+
+    .hero-title {
+      max-width: 15ch;
+      text-wrap: balance;
+    }
+
+    .hero-title .accent-lavender {
+      color: var(--lavender);
+    }
+
+    .hero-title .accent-mint {
+      color: var(--mint);
+    }
+
+    .hero-subgrid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: end;
+    }
+
+    @media (min-width: 860px) {
+      .hero-subgrid {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .hero-lead {
+      font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (min-width: 860px) {
+      .hero-actions {
+        justify-content: flex-end;
+      }
+    }
+
+    /* Subtle Framed Image Peeking Up From Bottom Edge */
+    .hero-peek-wrap {
+      position: relative;
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .hero-peek-frame {
+      position: relative;
+      border-top-left-radius: var(--radius);
+      border-top-right-radius: var(--radius);
+      border: var(--border-w) solid var(--lavender);
+      border-bottom: 0;
+      background-color: var(--indigo-deep);
+      box-shadow: 0 -6px 0 var(--mint);
+      overflow: hidden;
+      aspect-ratio: 21 / 7;
+      min-height: 170px;
+      max-height: 330px;
+      margin-bottom: -2px;
+    }
+
+    .hero-peek-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-peek-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    .hero-peek-tag {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      background-color: var(--indigo);
+      color: var(--snow);
+      border: var(--border-w) solid var(--mint);
+      border-radius: var(--radius);
+      padding: 0.45rem 0.9rem;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 3px 3px 0 var(--lavender);
+    }
+
+    /* CINEMATIC FULL-BLEED PHOTOGRAPHIC BANDS */
+    .photo-band {
+      position: relative;
+      width: 100%;
+      min-height: clamp(360px, 58vh, 640px);
+      overflow: hidden;
+      background-color: var(--indigo-deep);
+      border-top: var(--border-w) solid var(--indigo);
+      border-bottom: var(--border-w) solid var(--indigo);
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .photo-band-media {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .photo-band-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-band:hover .photo-band-media img {
+      transform: scale(1.06);
+    }
+
+    .photo-band-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(30, 27, 75, 0.12) 0%, rgba(30, 27, 75, 0.72) 100%);
+      pointer-events: none;
+    }
+
+    .photo-band-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding-block: clamp(2rem, 5vw, 3.75rem);
+    }
+
+    .photo-caption-card {
+      max-width: 640px;
+      background-color: var(--snow);
+      color: var(--indigo);
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      padding: clamp(1.25rem, 3vw, 2rem);
+      box-shadow: 6px 6px 0 var(--mint);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .photo-caption-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 8px 8px 0 var(--mint);
+    }
+
+    .photo-caption-card.is-dark {
+      background-color: var(--indigo);
+      color: var(--snow);
+      border-color: var(--lavender);
+      box-shadow: 6px 6px 0 var(--lavender);
+      margin-left: auto;
+    }
+
+    .photo-caption-card.is-dark:hover {
+      box-shadow: 8px 8px 0 var(--mint);
+    }
+
+    .photo-caption-card p {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      line-height: 1.25;
+      margin-top: 0.65rem;
+    }
+
+    /* SOLID COLOUR TYPOGRAPHIC STATEMENT BANDS */
+    .statement-band {
+      padding-block: clamp(4.5rem, 10vw, 8.5rem);
+    }
+
+    .statement-band--snow {
+      background-color: var(--snow);
+      color: var(--indigo);
+    }
+
+    .statement-band--indigo {
+      background-color: var(--indigo);
+      color: var(--snow);
+    }
+
+    .statement-band--lavender {
+      background-color: var(--lavender-tint);
+      color: var(--indigo);
+      border-top: var(--border-w) solid var(--indigo);
+      border-bottom: var(--border-w) solid var(--indigo);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+      align-items: end;
+    }
+
+    @media (min-width: 900px) {
+      .section-header {
+        grid-template-columns: 1.25fr 0.75fr;
+      }
+    }
+
+    .section-intro {
+      font-size: clamp(1.02rem, 1.5vw, 1.15rem);
+      color: var(--indigo-muted);
+      max-width: 46ch;
+    }
+
+    .statement-band--indigo .section-intro {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    /* INTERACTIVE ADVISORY PILLARS (TABS) */
+    .tabs-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
+    .tab-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.35rem;
+      text-align: left;
+      padding: 1.05rem 1.25rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--indigo);
+      background-color: var(--snow);
+      color: var(--indigo);
+      cursor: pointer;
+      box-shadow: 4px 4px 0 var(--indigo);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .tab-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--indigo);
+      background-color: var(--lavender-tint);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--indigo);
+      color: var(--snow);
+      box-shadow: 5px 5px 0 var(--mint);
+    }
+
+    .tab-btn-index {
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--indigo-muted);
+    }
+
+    .tab-btn[aria-selected="true"] .tab-btn-index {
+      color: var(--mint);
+    }
+
+    .tab-btn-label {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.02rem;
+      line-height: 1.2;
+    }
+
+    .tab-panel {
+      display: none;
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      background-color: var(--lavender-tint);
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      box-shadow: 6px 6px 0 var(--indigo);
+    }
+
+    .tab-panel.is-active {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1.75rem, 4vw, 3rem);
+      align-items: center;
+      animation: panelFade 320ms ease;
+    }
+
+    @media (min-width: 900px) {
+      .tab-panel.is-active {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .tab-panel-body h3 {
+      margin-bottom: 1rem;
+    }
+
+    .tab-panel-desc {
+      font-size: 1.05rem;
+      color: var(--indigo-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .deliverables-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .deliverables-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-weight: 500;
+      color: var(--indigo);
+    }
+
+    .check-badge {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background-color: var(--mint);
+      border: var(--border-w) solid var(--indigo);
+      display: grid;
+      place-items: center;
+      margin-top: 2px;
+    }
+
+    .tab-panel-media {
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--indigo);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: var(--indigo);
+      box-shadow: 5px 5px 0 var(--lavender);
+    }
+
+    .tab-panel-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tab-panel-media:hover img {
+      transform: scale(1.06);
+    }
+
+    /* DRAMATIC TYPOGRAPHIC MANIFESTO + PRINCIPLES */
+    .manifesto-quote {
+      max-width: 17ch;
+      margin-top: 1.25rem;
+      margin-bottom: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .manifesto-quote .highlight {
+      color: var(--mint);
+    }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 820px) {
+      .principles-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .principle-card {
+      background-color: rgba(255, 255, 255, 0.04);
+      border: var(--border-w) solid var(--lavender);
+      border-radius: var(--radius);
+      padding: 1.85rem;
+      box-shadow: 5px 5px 0 var(--mint);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+    }
+
+    .principle-card:hover {
+      background-color: rgba(167, 139, 250, 0.1);
+      transform: translate(-3px, -3px);
+      box-shadow: 8px 8px 0 var(--mint);
+    }
+
+    .principle-num {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      background-color: var(--lavender);
+      color: var(--indigo);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.8rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .principle-card h3 {
+      margin-bottom: 0.75rem;
+      color: var(--snow);
+    }
+
+    .principle-card p {
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.98rem;
+    }
+
+    /* METHODOLOGY FLOW */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: clamp(3.5rem, 7vw, 5.5rem);
+    }
+
+    @media (min-width: 860px) {
+      .process-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .process-card {
+      background-color: var(--snow);
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      padding: 1.85rem;
+      box-shadow: 5px 5px 0 var(--indigo);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .process-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 8px 8px 0 var(--lavender);
+    }
+
+    .process-step-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--indigo);
+      background-color: var(--mint);
+      border: var(--border-w) solid var(--indigo);
+      border-radius: 8px;
+      padding: 0.3rem 0.7rem;
+      width: fit-content;
+    }
+
+    .process-card p {
+      color: var(--indigo-muted);
+      font-size: 0.98rem;
+    }
+
+    .process-output {
+      padding-top: 1rem;
+      border-top: var(--border-w) solid rgba(30, 27, 75, 0.16);
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--indigo);
+    }
+
+    /* ACCORDIONS */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .faq-layout {
+        grid-template-columns: 0.75fr 1.25fr;
+      }
+    }
+
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .accordion-item {
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      background-color: var(--snow);
+      box-shadow: 4px 4px 0 var(--indigo);
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .accordion-item:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--indigo);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      padding: 1.25rem 1.4rem;
+      background-color: transparent;
+      border: 0;
+      cursor: pointer;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--indigo);
+    }
+
+    .accordion-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: var(--border-w) solid var(--indigo);
+      background-color: var(--lavender-soft);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 1.15rem;
+      line-height: 1;
+      transition: transform var(--transition), background-color var(--transition);
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      background-color: var(--mint);
+      transform: rotate(45deg);
+    }
+
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .accordion-panel.is-open {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    .accordion-inner p {
+      padding: 0 1.4rem 1.35rem;
+      color: var(--indigo-muted);
+      font-size: 0.98rem;
+    }
+
+    /* INTERACTIVE CONSULTATION BRIEF BUILDER */
+    .brief-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .brief-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .brief-controls {
+      background-color: var(--snow);
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      padding: clamp(1.4rem, 3vw, 2.25rem);
+      box-shadow: 6px 6px 0 var(--indigo);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .field-group legend,
+    .field-group label {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.02em;
+      color: var(--indigo);
+      margin-bottom: 0.65rem;
+    }
+
+    .field-group fieldset {
+      border: 0;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .choice-chip {
+      min-height: 44px;
+      padding: 0.55rem 0.95rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--indigo);
+      background-color: var(--snow);
+      color: var(--indigo);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 2px 2px 0 var(--indigo);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .choice-chip:hover {
+      background-color: var(--lavender-tint);
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--indigo);
+    }
+
+    .choice-chip[aria-pressed="true"] {
+      background-color: var(--indigo);
+      color: var(--snow);
+      box-shadow: 3px 3px 0 var(--mint);
+    }
+
+    .text-input,
+    .text-area {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius);
+      border: var(--border-w) solid var(--indigo);
+      background-color: var(--lavender-tint);
+      color: var(--indigo);
+      font-size: 0.96rem;
+      transition: background-color var(--transition), box-shadow var(--transition);
+    }
+
+    .text-input:focus,
+    .text-area:focus {
+      background-color: var(--snow);
+      box-shadow: 4px 4px 0 var(--mint);
+      outline: none;
+    }
+
+    .text-area {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    .brief-preview {
+      background-color: var(--indigo);
+      color: var(--snow);
+      border: var(--border-w) solid var(--indigo);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      box-shadow: 6px 6px 0 var(--mint);
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .brief-preview-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: var(--border-w) solid rgba(167, 139, 250, 0.35);
+    }
+
+    .brief-output-box {
+      background-color: var(--indigo-deep);
+      border: var(--border-w) solid var(--lavender);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.92);
+      white-space: pre-wrap;
+      font-family: var(--font-body);
+    }
+
+    .brief-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .brief-status {
+      min-height: 1.4em;
+      font-size: 0.88rem;
+      color: var(--mint);
+      font-weight: 500;
+    }
+
+    .brief-note {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.55;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--indigo);
+      color: var(--snow);
+      padding-top: clamp(3.5rem, 7vw, 5.5rem);
+      padding-bottom: clamp(2rem, 4vw, 3rem);
+      border-top: var(--border-w) solid var(--lavender);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: var(--border-w) solid rgba(167, 139, 250, 0.25);
+    }
+
+    @media (min-width: 860px) {
+      .footer-top {
+        grid-template-columns: 1.4fr 0.8fr 0.8fr;
+      }
+    }
+
+    .footer-heading {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mint);
+      margin-bottom: 1rem;
+    }
+
+    .footer-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-nav a {
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.96rem;
+      transition: color var(--transition);
+    }
+
+    .footer-nav a:hover {
+      color: var(--mint);
+    }
+
+    .footer-statement {
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 44ch;
+      margin-top: 1rem;
+    }
+
+    .footer-legal {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.6;
+    }
+
+    @media (min-width: 900px) {
+      .footer-legal {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 2rem;
+      }
+    }
+
+    /* SCROLL REVEALS */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* PRINT SUPPORT FOR BRIEF BUILDER */
+    @media print {
+      .site-header,
+      .overlay-nav,
+      .hero,
+      .photo-band,
+      #pillars,
+      #ethos,
+      #methodology,
+      .brief-controls,
+      .brief-actions,
+      .site-footer {
+        display: none !important;
+      }
+      #brief {
+        padding: 0 !important;
+        border: 0 !important;
+        background: #FFFFFF !important;
+      }
+      .brief-preview {
+        background: #FFFFFF !important;
+        color: #1E1B4B !important;
+        box-shadow: none !important;
+        border: 1.5px solid #1E1B4B !important;
+      }
+      .brief-output-box {
+        background: #FFFFFF !important;
+        color: #1E1B4B !important;
+        border: 1px solid #1E1B4B !important;
+      }
+    }
+
+    /* REDUCED MOTION */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      .photo-band:hover .photo-band-media img,
+      .hero-peek-frame:hover img,
+      .tab-panel-media:hover img {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <!-- Minimal Sticky Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Georgina Lansdale Consulting Limited home">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <span class="brand-text">
+          <span class="brand-name">Georgina Lansdale</span>
+          <span class="brand-sub">Consulting Limited</span>
+        </span>
+      </a>
+      <button type="button" class="menu-trigger" id="menuOpenBtn" aria-expanded="false" aria-controls="overlayNav">
+        <span>Menu</span>
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Overlay Menu -->
+  <nav class="overlay-nav" id="overlayNav" aria-label="Primary navigation" aria-hidden="true">
+    <div class="overlay-top">
+      <a href="#top" class="brand-link overlay-nav-link">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <span class="brand-text">
+          <span class="brand-name">Georgina Lansdale</span>
+          <span class="brand-sub">Consulting Limited</span>
+        </span>
+      </a>
+      <button type="button" class="overlay-close" id="menuCloseBtn" aria-label="Close navigation menu">
+        <span>Close</span>
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+
+    <div class="overlay-body">
+      <ul class="overlay-links">
+        <li>
+          <a href="#pillars" class="overlay-link overlay-nav-link">
+            <span class="overlay-link-num">01</span>
+            <span>Advisory Pillars</span>
+          </a>
+        </li>
+        <li>
+          <a href="#ethos" class="overlay-link overlay-nav-link">
+            <span class="overlay-link-num">02</span>
+            <span>Operating Ethos</span>
+          </a>
+        </li>
+        <li>
+          <a href="#methodology" class="overlay-link overlay-nav-link">
+            <span class="overlay-link-num">03</span>
+            <span>How We Work</span>
+          </a>
+        </li>
+        <li>
+          <a href="#questions" class="overlay-link overlay-nav-link">
+            <span class="overlay-link-num">04</span>
+            <span>Key Questions</span>
+          </a>
+        </li>
+        <li>
+          <a href="#brief" class="overlay-link overlay-nav-link">
+            <span class="overlay-link-num">05</span>
+            <span>Consultation Brief</span>
+          </a>
+        </li>
+      </ul>
+
+      <aside class="overlay-meta">
+        <h3>Practice Overview</h3>
+        <p>Independent strategic and operational consulting directed by Amelia Testwell, grounded in Leeds.</p>
+        <p>Use our interactive brief builder to outline your current organisational challenge and prepare a structured scope for discussion.</p>
+      </aside>
+    </div>
+
+    <div class="overlay-bottom">
+      <span>Georgina Lansdale Consulting Limited</span>
+      <span>Leeds, United Kingdom</span>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Text-Dominant Poster Hero on Vibrant Royal Indigo with Framed Image Peeking from Bottom -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-kicker-row">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Independent Management &amp; Strategic Consulting
+          </span>
+          <span class="hero-pill">Leeds Roots &middot; Director-Led</span>
+        </div>
+
+        <h1 class="display-xl hero-title" id="hero-heading">
+          CLARITY FOR <span class="accent-lavender">COMPLEX</span> <span class="accent-mint">DECISIONS.</span>
+        </h1>
+
+        <div class="hero-subgrid">
+          <p class="hero-lead">
+            Georgina Lansdale Consulting Limited advises leadership teams through pivotal commercial choices, organisational design, and operational delivery. Directed by Amelia Testwell, our practice replaces corporate theatre with measured, practical counsel.
+          </p>
+          <div class="hero-actions">
+            <a href="#pillars" class="btn btn-on-dark-mint">Explore Advisory Pillars</a>
+            <a href="#brief" class="btn btn-on-dark-outline">Prepare a Brief</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Framed Image Peeking Up From Bottom Edge -->
+      <div class="hero-peek-wrap">
+        <figure class="hero-peek-frame">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=85"
+            alt="Minimalist architectural workspace bathed in natural daylight"
+            width="1600"
+            height="533"
+            fetchpriority="high"
+          >
+          <figcaption class="hero-peek-tag">Strategy &middot; Structure &middot; Execution</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Edge-to-Edge Photographic Band 1 -->
+    <section class="photo-band" aria-label="Architectural perspective on strategic consulting">
+      <div class="photo-band-media">
+        <img
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85"
+          alt="Geometric glass facade reflecting crisp northern daylight"
+          width="1920"
+          height="1080"
+          loading="lazy"
+        >
+      </div>
+      <div class="photo-band-scrim" aria-hidden="true"></div>
+      <div class="container photo-band-content">
+        <div class="photo-caption-card reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Perspective Shift
+          </span>
+          <p>Sound consulting begins by asking the structural questions that busy leadership teams rarely have the quiet space to frame.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solid Snow Section: Interactive Advisory Pillars -->
+    <section class="statement-band statement-band--snow" id="pillars" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Advisory Pillars
+            </span>
+            <h2 class="display-lg" id="pillars-heading" style="margin-top: 0.75rem;">Four disciplines. One cohesive direction.</h2>
+          </div>
+          <p class="section-intro">
+            Every engagement is scoped around tangible organisational outcomes rather than off-the-shelf templates. Select a discipline below to review how we work.
+          </p>
+        </div>
+
+        <div class="tabs-bar reveal" role="tablist" aria-label="Consulting disciplines">
+          <button type="button" class="tab-btn" role="tab" id="tab-strategy" aria-selected="true" aria-controls="panel-strategy">
+            <span class="tab-btn-index">01</span>
+            <span class="tab-btn-label">Strategic Positioning</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-org" aria-selected="false" aria-controls="panel-org">
+            <span class="tab-btn-index">02</span>
+            <span class="tab-btn-label">Organisational Design</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-ops" aria-selected="false" aria-controls="panel-ops">
+            <span class="tab-btn-index">03</span>
+            <span class="tab-btn-label">Operational Delivery</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-change" aria-selected="false" aria-controls="panel-change">
+            <span class="tab-btn-index">04</span>
+            <span class="tab-btn-label">Change &amp; Transition</span>
+          </button>
+        </div>
+
+        <!-- Panel 1 -->
+        <div class="tab-panel is-active" role="tabpanel" id="panel-strategy" aria-labelledby="tab-strategy">
+          <div class="tab-panel-body">
+            <h3 class="display-md">Sharpening where you compete and what you decline.</h3>
+            <p class="tab-panel-desc">
+              Growth stalls when priorities multiply without trade-offs. We work alongside directors and senior teams to clarify commercial positioning, evaluate opportunities rigorously, and establish an actionable multi-quarter plan.
+            </p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Commercial positioning reviews and market focus frameworks</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Board-level prioritisation workshops and decision matrices</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Clear quarterly roadmaps tied to measurable operational milestones</span>
+              </li>
+            </ul>
+            <a href="#brief" class="btn btn-indigo brief-preset-link" data-preset-focus="Strategic Positioning">Scope a Strategy Review</a>
+          </div>
+          <div class="tab-panel-media">
+            <img
+              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85"
+              alt="Clean modern boardroom table set for strategic planning"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <!-- Panel 2 -->
+        <div class="tab-panel" role="tabpanel" id="panel-org" aria-labelledby="tab-org">
+          <div class="tab-panel-body">
+            <h3 class="display-md">Aligning roles, cadence, and accountability.</h3>
+            <p class="tab-panel-desc">
+              Structures that served an earlier stage often create friction as complexity grows. We design practical operating models that reduce duplicated effort, clarify decision ownership, and support healthy team autonomy.
+            </p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Operating model diagnostics and reporting-line refinement</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Leadership meeting cadence and governance design</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Cross-functional handoff protocols and role clarity charters</span>
+              </li>
+            </ul>
+            <a href="#brief" class="btn btn-indigo brief-preset-link" data-preset-focus="Organisational Design">Scope an Operating Model Review</a>
+          </div>
+          <div class="tab-panel-media">
+            <img
+              src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1200&q=85"
+              alt="Contemporary collaborative studio space with balanced proportions"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <!-- Panel 3 -->
+        <div class="tab-panel" role="tabpanel" id="panel-ops" aria-labelledby="tab-ops">
+          <div class="tab-panel-body">
+            <h3 class="display-md">Turning recurring bottlenecks into dependable systems.</h3>
+            <p class="tab-panel-desc">
+              Good intentions break down in the detail of everyday delivery. We map critical workflows end to end, strip away unnecessary complexity, and introduce light-touch tracking that leadership teams can actually use.
+            </p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>End-to-end process audits and workflow simplification</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Resource capacity planning and delivery governance</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Concise operational reporting packs for executive visibility</span>
+              </li>
+            </ul>
+            <a href="#brief" class="btn btn-indigo brief-preset-link" data-preset-focus="Operational Delivery">Scope an Operations Diagnostic</a>
+          </div>
+          <div class="tab-panel-media">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=85"
+              alt="Focused desk view with analytical notes and planning tools"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <!-- Panel 4 -->
+        <div class="tab-panel" role="tabpanel" id="panel-change" aria-labelledby="tab-change">
+          <div class="tab-panel-body">
+            <h3 class="display-md">Guiding teams calmly through inflection points.</h3>
+            <p class="tab-panel-desc">
+              Whether adopting a new service line, reshaping a department, or preparing for a leadership handover, change succeeds when communication is honest and milestones are sequenced realistically.
+            </p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Phased transition roadmaps and risk mitigation registers</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Stakeholder mapping and internal communication narratives</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span>Post-implementation checkpoints to embed new working habits</span>
+              </li>
+            </ul>
+            <a href="#brief" class="btn btn-indigo brief-preset-link" data-preset-focus="Change & Transition">Scope a Transition Programme</a>
+          </div>
+          <div class="tab-panel-media">
+            <img
+              src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=85"
+              alt="Executive standing thoughtfully in a modern architectural corridor"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Solid Royal Indigo Typographic Statement Band -->
+    <section class="statement-band statement-band--indigo" id="ethos" aria-labelledby="ethos-heading">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Operating Ethos
+          </span>
+          <h2 class="display-xl manifesto-quote" id="ethos-heading">
+            STRATEGY WITHOUT EXECUTION IS JUST A <span class="highlight">SLIDE DECK.</span>
+          </h2>
+        </div>
+
+        <div class="principles-grid reveal">
+          <article class="principle-card">
+            <span class="principle-num">01</span>
+            <h3 class="display-sm">Independent Counsel</h3>
+            <p>
+              Internal teams carry history and competing loyalties. We provide an unvarnished, constructive outside viewpoint focused squarely on what serves the wider organisation.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-num">02</span>
+            <h3 class="display-sm">Rigour Before Speed</h3>
+            <p>
+              Rushing to solutions creates expensive rework. We invest time up front to verify assumptions, talk to the people closest to the work, and diagnose root causes accurately.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-num">03</span>
+            <h3 class="display-sm">Director-Led Delivery</h3>
+            <p>
+              Engagements are guided directly by Company Director Amelia Testwell, ensuring continuity from initial scoping conversations through to final recommendations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Edge-to-Edge Photographic Band 2 -->
+    <section class="photo-band" aria-label="Editorial architectural workspace view">
+      <div class="photo-band-media">
+        <img
+          src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=1920&q=85"
+          alt="Sunlit architectural interior with clean lines and structured seating"
+          width="1920"
+          height="1080"
+          loading="lazy"
+        >
+      </div>
+      <div class="photo-band-scrim" aria-hidden="true"></div>
+      <div class="container photo-band-content">
+        <div class="photo-caption-card is-dark reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Built To Last
+          </span>
+          <p>Our goal is never perpetual dependency. We leave leadership teams with sharper frameworks and the internal confidence to run them independently.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solid Snow Section: Methodology & Key Questions -->
+    <section class="statement-band statement-band--snow" id="methodology" aria-labelledby="method-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              How We Work
+            </span>
+            <h2 class="display-lg" id="method-heading" style="margin-top: 0.75rem;">Structured phases. Zero ambiguity.</h2>
+          </div>
+          <p class="section-intro">
+            Clear staging keeps advisory work disciplined, transparent, and proportionate to the decision at hand.
+          </p>
+        </div>
+
+        <div class="process-grid reveal">
+          <article class="process-card">
+            <div>
+              <span class="process-step-tag">Phase 01</span>
+              <h3 class="display-sm" style="margin-top: 1.1rem; margin-bottom: 0.65rem;">Diagnostic &amp; Discovery</h3>
+              <p>
+                Structured interviews with key stakeholders, review of existing commercial and operational documentation, and a candid synthesis of what is helping or hindering progress.
+              </p>
+            </div>
+            <div class="process-output">Key Output: Written Diagnostic Findings &amp; Priority Map</div>
+          </article>
+
+          <article class="process-card">
+            <div>
+              <span class="process-step-tag">Phase 02</span>
+              <h3 class="display-sm" style="margin-top: 1.1rem; margin-bottom: 0.65rem;">Architecture &amp; Roadmap</h3>
+              <p>
+                Working sessions with leadership to weigh options, test trade-offs, and agree a pragmatic plan with clear ownership, sequencing, and realistic resource commitments.
+              </p>
+            </div>
+            <div class="process-output">Key Output: Decision Framework &amp; Actionable Roadmap</div>
+          </article>
+
+          <article class="process-card">
+            <div>
+              <span class="process-step-tag">Phase 03</span>
+              <h3 class="display-sm" style="margin-top: 1.1rem; margin-bottom: 0.65rem;">Implementation Support</h3>
+              <p>
+                Optional advisory check-ins as teams put the plan into motion, helping navigate emerging obstacles, adjust course calmly, and transfer knowledge cleanly.
+              </p>
+            </div>
+            <div class="process-output">Key Output: Governance Cadence &amp; Handover Review</div>
+          </article>
+        </div>
+
+        <!-- Key Questions Accordion -->
+        <div class="faq-layout reveal" id="questions">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Key Questions
+            </span>
+            <h2 class="display-md" style="margin-top: 0.75rem; margin-bottom: 1rem;">Practical details before you begin.</h2>
+            <p class="section-intro">
+              Straightforward answers on how consulting engagements are shaped, led, and delivered.
+            </p>
+          </div>
+
+          <div class="accordion-list">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                <span>Who leads the consulting work?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel is-open" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="accordion-inner">
+                  <p>
+                    Georgina Lansdale Consulting Limited is a private limited company led by Director Amelia Testwell. Clients work directly with senior leadership from initial scope definition through to final delivery.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>How are meetings and workshops conducted?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="accordion-inner">
+                  <p>
+                    Advisory sessions, stakeholder interviews, and leadership workshops are arranged remotely via video conference or at pre-agreed client premises and private meeting venues. Please note that our statutory registered office in Leeds is an administrative address rather than a drop-in visitor location.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Can we start with a short diagnostic before a larger programme?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="accordion-inner">
+                  <p>
+                    Yes. Many organisations begin with a discrete diagnostic phase to clarify the true scope of a challenge before committing to wider organisational or operational changes. Each phase is agreed clearly in advance.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>How do you prepare for an initial consultation?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="accordion-inner">
+                  <p>
+                    The most productive first conversations centre on a concise outline of your current priority, what has prompted the review now, and the timeframe you are working towards. You can assemble that summary directly using the interactive brief builder below.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Vivid Lavender Tint Band: Interactive Consultation Brief Builder -->
+    <section class="statement-band statement-band--lavender" id="brief" aria-labelledby="brief-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Enquiry Preparation
+            </span>
+            <h2 class="display-lg" id="brief-heading" style="margin-top: 0.75rem;">Build your consultation brief.</h2>
+          </div>
+          <p class="section-intro">
+            Frame your priorities in under two minutes. Copy or print your structured brief to share when initiating formal correspondence with our practice.
+          </p>
+        </div>
+
+        <div class="brief-grid reveal">
+          <div class="brief-controls">
+            <div class="field-group">
+              <fieldset>
+                <legend>1. Primary Advisory Focus</legend>
+                <div class="chip-row" data-group="focus">
+                  <button type="button" class="choice-chip" aria-pressed="true" data-value="Strategic Positioning">Strategic Positioning</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Organisational Design">Organisational Design</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Operational Delivery">Operational Delivery</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Change & Transition">Change &amp; Transition</button>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="field-group">
+              <fieldset>
+                <legend>2. Preferred Engagement Format</legend>
+                <div class="chip-row" data-group="format">
+                  <button type="button" class="choice-chip" aria-pressed="true" data-value="Focused Diagnostic Review">Focused Diagnostic Review</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Project-Based Advisory">Project-Based Advisory</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Ongoing Leadership Sounding Board">Leadership Sounding Board</button>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="field-group">
+              <fieldset>
+                <legend>3. Target Timeframe</legend>
+                <div class="chip-row" data-group="timeframe">
+                  <button type="button" class="choice-chip" aria-pressed="true" data-value="Immediate (Within 30 days)">Within 30 days</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Next Quarter">Next quarter</button>
+                  <button type="button" class="choice-chip" aria-pressed="false" data-value="Exploratory / Planning Ahead">Planning ahead</button>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="field-group">
+              <label for="orgInput">4. Organisation Name (Optional)</label>
+              <input type="text" id="orgInput" class="text-input" placeholder="e.g. Northgate Logistics Ltd" autocomplete="organization">
+            </div>
+
+            <div class="field-group">
+              <label for="contextInput">5. Key Context or Objective (Optional)</label>
+              <textarea id="contextInput" class="text-area" placeholder="Briefly describe the decision, bottleneck, or transition you are preparing for..."></textarea>
+            </div>
+          </div>
+
+          <aside class="brief-preview" aria-live="polite">
+            <div class="brief-preview-header">
+              <span class="eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Structured Scope Summary
+              </span>
+              <span style="font-size: 0.8rem; color: var(--lavender); font-weight: 700;">LIVE PREVIEW</span>
+            </div>
+
+            <div class="brief-output-box" id="briefOutput"></div>
+
+            <div class="brief-actions">
+              <button type="button" class="btn btn-on-dark-mint" id="copyBriefBtn">Copy Structured Brief</button>
+              <button type="button" class="btn btn-on-dark-outline" id="printBriefBtn">Print / Save as PDF</button>
+            </div>
+
+            <div class="brief-status" id="briefStatus" role="status"></div>
+
+            <p class="brief-note">
+              This tool runs entirely in your browser and stores no data on any server. Use the copied or printed summary as a clear starting point for written correspondence with Georgina Lansdale Consulting Limited.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer with Discreet Statutory Registration Details -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#top" class="brand-link">
+            <span class="brand-mark" aria-hidden="true">GL</span>
+            <span class="brand-text">
+              <span class="brand-name">Georgina Lansdale</span>
+              <span class="brand-sub">Consulting Limited</span>
+            </span>
+          </a>
+          <p class="footer-statement">
+            Independent strategic and operational consulting for organisations seeking clarity, structural alignment, and disciplined delivery.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-nav">
+            <li><a href="#pillars">Advisory Pillars</a></li>
+            <li><a href="#ethos">Operating Ethos</a></li>
+            <li><a href="#methodology">How We Work</a></li>
+            <li><a href="#questions">Key Questions</a></li>
+            <li><a href="#brief">Consultation Brief</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Governance</h2>
+          <ul class="footer-nav">
+            <li>Director: Amelia Testwell</li>
+            <li>Sector: Consulting</li>
+            <li>Origin: Leeds, United Kingdom</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <div>
+          <strong>GEORGINA LANSDALE CONSULTING LIMITED</strong> (Private limited company). Company number: DUMMY009. Incorporated: 9 January 2020.
+        </div>
+        <div>
+          Registered office: Suite 12, 90 Demo House, Leeds, ZZ3 2EF.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Full-Screen Overlay Navigation */
+      const menuOpenBtn = document.getElementById('menuOpenBtn');
+      const menuCloseBtn = document.getElementById('menuCloseBtn');
+      const overlayNav = document.getElementById('overlayNav');
+      const overlayLinks = document.querySelectorAll('.overlay-nav-link');
+
+      function openMenu() {
+        overlayNav.classList.add('is-open');
+        overlayNav.setAttribute('aria-hidden', 'false');
+        menuOpenBtn.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('menu-open');
+        menuCloseBtn.focus();
+      }
+
+      function closeMenu(returnFocus) {
+        overlayNav.classList.remove('is-open');
+        overlayNav.setAttribute('aria-hidden', 'true');
+        menuOpenBtn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
+        if (returnFocus) {
+          menuOpenBtn.focus();
+        }
+      }
+
+      menuOpenBtn.addEventListener('click', openMenu);
+      menuCloseBtn.addEventListener('click', function () {
+        closeMenu(true);
+      });
+
+      overlayLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          closeMenu(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && overlayNav.classList.contains('is-open')) {
+          closeMenu(true);
+        }
+      });
+
+      /* 2. Interactive Advisory Pillar Tabs */
+      const tabButtons = document.querySelectorAll('[role="tab"]');
+      const tabPanels = document.querySelectorAll('[role="tabpanel"]');
+
+      function activateTab(selectedBtn) {
+        tabButtons.forEach(function (btn) {
+          const isSelected = btn === selectedBtn;
+          btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        });
+
+        tabPanels.forEach(function (panel) {
+          const isMatch = panel.id === selectedBtn.getAttribute('aria-controls');
+          panel.classList.toggle('is-active', isMatch);
+        });
+      }
+
+      tabButtons.forEach(function (btn, index) {
+        btn.addEventListener('click', function () {
+          activateTab(btn);
+        });
+
+        btn.addEventListener('keydown', function (event) {
+          let targetIndex = null;
+          if (event.key === 'ArrowRight') {
+            targetIndex = (index + 1) % tabButtons.length;
+          } else if (event.key === 'ArrowLeft') {
+            targetIndex = (index - 1 + tabButtons.length) % tabButtons.length;
+          }
+          if (targetIndex !== null) {
+            event.preventDefault();
+            tabButtons[targetIndex].focus();
+            activateTab(tabButtons[targetIndex]);
+          }
+        });
+      });
+
+      /* 3. Interactive Accordions */
+      const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+
+      accordionTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const targetId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(targetId);
+
+          trigger.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+          if (panel) {
+            panel.classList.toggle('is-open', !isExpanded);
+          }
+        });
+      });
+
+      /* 4. Interactive Consultation Brief Builder */
+      const briefState = {
+        focus: 'Strategic Positioning',
+        format: 'Focused Diagnostic Review',
+        timeframe: 'Immediate (Within 30 days)',
+        org: '',
+        context: ''
+      };
+
+      const briefOutput = document.getElementById('briefOutput');
+      const orgInput = document.getElementById('orgInput');
+      const contextInput = document.getElementById('contextInput');
+      const copyBriefBtn = document.getElementById('copyBriefBtn');
+      const printBriefBtn = document.getElementById('printBriefBtn');
+      const briefStatus = document.getElementById('briefStatus');
+      const chipGroups = document.querySelectorAll('.chip-row[data-group]');
+      const presetLinks = document.querySelectorAll('.brief-preset-link');
+
+      function renderBrief() {
+        const orgLine = briefState.org.trim() ? briefState.org.trim() : 'Not specified';
+        const contextLine = briefState.context.trim()
+          ? briefState.context.trim()
+          : 'To be discussed during initial scoping conversation.';
+
+        const text = [
+          'CONSULTATION BRIEF',
+          'Prepared for: Georgina Lansdale Consulting Limited (Attn: Amelia Testwell)',
+          '',
+          'Organisation: ' + orgLine,
+          'Primary Advisory Focus: ' + briefState.focus,
+          'Preferred Format: ' + briefState.format,
+          'Target Timeframe: ' + briefState.timeframe,
+          '',
+          'Key Context / Objective:',
+          contextLine
+        ].join('\n');
+
+        briefOutput.textContent = text;
+      }
+
+      chipGroups.forEach(function (group) {
+        const key = group.getAttribute('data-group');
+        const chips = group.querySelectorAll('.choice-chip');
+
+        chips.forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            chips.forEach(function (c) {
+              c.setAttribute('aria-pressed', 'false');
+            });
+            chip.setAttribute('aria-pressed', 'true');
+            briefState[key] = chip.getAttribute('data-value');
+            briefStatus.textContent = '';
+            renderBrief();
+          });
+        });
+      });
+
+      presetLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          const presetFocus = link.getAttribute('data-preset-focus');
+          const focusGroup = document.querySelector('.chip-row[data-group="focus"]');
+          if (focusGroup && presetFocus) {
+            const chips = focusGroup.querySelectorAll('.choice-chip');
+            chips.forEach(function (chip) {
+              const isMatch = chip.getAttribute('data-value') === presetFocus;
+              chip.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+            });
+            briefState.focus = presetFocus;
+            briefStatus.textContent = '';
+            renderBrief();
+          }
+        });
+      });
+
+      orgInput.addEventListener('input', function () {
+        briefState.org = orgInput.value;
+        briefStatus.textContent = '';
+        renderBrief();
+      });
+
+      contextInput.addEventListener('input', function () {
+        briefState.context = contextInput.value;
+        briefStatus.textContent = '';
+        renderBrief();
+      });
+
+      copyBriefBtn.addEventListener('click', function () {
+        const textToCopy = briefOutput.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            briefStatus.textContent = 'Structured brief copied to your clipboard.';
+          }).catch(function () {
+            fallbackCopy(textToCopy);
+          });
+        } else {
+          fallbackCopy(textToCopy);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'absolute';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        try {
+          document.execCommand('copy');
+          briefStatus.textContent = 'Structured brief copied to your clipboard.';
+        } catch (err) {
+          briefStatus.textContent = 'Select and copy the summary text above directly.';
+        }
+        document.body.removeChild(tempArea);
+      }
+
+      printBriefBtn.addEventListener('click', function () {
+        window.print();
+      });
+
+      renderBrief();
+
+      /* 5. Smooth Scroll Reveals (Respecting Reduced Motion) */
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll('.reveal');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

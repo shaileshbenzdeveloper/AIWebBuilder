@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elora Retails Ltd is an independent British online shop based in Preston, Lancashire, curating tactile stoneware, vessels, lighting, and domestic objects for calm modern interiors.">
+  <title>Elora Retails | Curated Online Shop for Modern Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #0D5C63;
+      --teal-dark: #094247;
+      --teal-soft: rgba(13, 92, 99, 0.08);
+      --coral: #FF6B57;
+      --coral-hover: #E85946;
+      --ivory: #FFFDF8;
+      --ivory-warm: #F7F3EA;
+      --ink: #0A2226;
+      --ink-muted: #425B60;
+      --ink-subtle: #667E82;
+      --hairline: rgba(10, 34, 38, 0.13);
+      --hairline-light: rgba(255, 253, 248, 0.24);
+      --glass-light: rgba(255, 253, 248, 0.84);
+      --glass-dark: rgba(10, 34, 38, 0.56);
+      --radius-card: 20px;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 40px;
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --container-max: 1220px;
+      --reading-max: 820px;
+      --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--ivory);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--ivory);
+      color: var(--ink);
+      line-height: 1.68;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--coral);
+      outline-offset: 3px;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 16px;
+      z-index: 2000;
+      background: var(--ink);
+      color: var(--ivory);
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: top 0.2s ease;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    /* Layout Helpers */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 5vw, 48px);
+    }
+
+    .reading-column {
+      width: 100%;
+      max-width: var(--reading-max);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding-block: clamp(72px, 10vw, 136px);
+      border-top: 1px solid var(--hairline);
+    }
+
+    .section--flush-top {
+      border-top: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background-color: var(--coral);
+      display: inline-block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--ink);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      margin-bottom: 24px;
+    }
+
+    h3 {
+      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+      line-height: 1.25;
+    }
+
+    p {
+      color: var(--ink-muted);
+      font-size: clamp(0.98rem, 1.15vw, 1.08rem);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: background-color 0.28s var(--transition-smooth),
+                  color 0.28s var(--transition-smooth),
+                  border-color 0.28s var(--transition-smooth),
+                  transform 0.28s var(--transition-smooth),
+                  box-shadow 0.28s var(--transition-smooth);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn--coral {
+      background-color: var(--coral);
+      color: var(--ivory);
+    }
+
+    .btn--coral:hover {
+      background-color: var(--coral-hover);
+      box-shadow: 0 10px 28px rgba(255, 107, 87, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .btn--teal {
+      background-color: var(--teal);
+      color: var(--ivory);
+    }
+
+    .btn--teal:hover {
+      background-color: var(--teal-dark);
+      box-shadow: 0 10px 24px rgba(13, 92, 99, 0.22);
+      transform: translateY(-1px);
+    }
+
+    .btn--glass {
+      background: rgba(255, 253, 248, 0.14);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ivory);
+      border: 1px solid rgba(255, 253, 248, 0.34);
+    }
+
+    .btn--glass:hover {
+      background: rgba(255, 253, 248, 0.24);
+      border-color: rgba(255, 253, 248, 0.6);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--hairline);
+    }
+
+    .btn--outline:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background-color: var(--teal-soft);
+    }
+
+    .btn--sm {
+      padding: 9px 18px;
+      font-size: 0.82rem;
+    }
+
+    /* Floating Translucent Pill Navbar */
+    .nav-shell {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      width: min(calc(100% - 28px), 860px);
+    }
+
+    .nav-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 8px 10px 8px 22px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-light);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      border: 1px solid rgba(10, 34, 38, 0.11);
+      box-shadow: 0 12px 36px rgba(10, 34, 38, 0.10);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .nav-pill.is-scrolled {
+      background: rgba(255, 253, 248, 0.94);
+      box-shadow: 0 14px 40px rgba(10, 34, 38, 0.14);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--coral);
+      display: inline-block;
+      transform: translateY(-1px);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--teal);
+      background-color: var(--teal-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .shortlist-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background-color: var(--teal);
+      color: var(--ivory);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background-color 0.25s ease;
+    }
+
+    .shortlist-trigger:hover {
+      background-color: var(--teal-dark);
+    }
+
+    .shortlist-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: var(--radius-pill);
+      background-color: var(--coral);
+      color: var(--ivory);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline);
+      background: rgba(255, 253, 248, 0.7);
+      color: var(--ink);
+      transition: background-color 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      background: var(--ivory-warm);
+    }
+
+    .mobile-drawer {
+      margin-top: 10px;
+      border-radius: var(--radius-lg);
+      background: rgba(255, 253, 248, 0.96);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 20px 48px rgba(10, 34, 38, 0.16);
+      padding: 16px;
+      display: none;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+      animation: drawerFade 0.24s var(--transition-smooth);
+    }
+
+    @keyframes drawerFade {
+      from {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--ink);
+      transition: background-color 0.2s ease;
+    }
+
+    .mobile-drawer a:hover {
+      background-color: var(--teal-soft);
+      color: var(--teal);
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+      .menu-toggle {
+        display: none;
+      }
+      .mobile-drawer {
+        display: none !important;
+      }
+    }
+
+    /* Full-bleed Hero */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      min-height: 620px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background-color: var(--ink);
+      isolation: isolate;
+    }
+
+    .hero__media {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
+
+    .hero__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      transform: scale(1.02);
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(10, 34, 38, 0.42) 0%,
+        rgba(10, 34, 38, 0.24) 42%,
+        rgba(10, 34, 38, 0.72) 78%,
+        rgba(10, 34, 38, 0.90) 100%
+      );
+    }
+
+    .hero__inner {
+      width: 100%;
+      padding-top: 132px;
+      padding-bottom: clamp(36px, 6vw, 72px);
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .hero__left {
+      max-width: 680px;
+    }
+
+    .hero__kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 253, 248, 0.12);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 253, 248, 0.22);
+      color: var(--ivory);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero__kicker-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--coral);
+    }
+
+    .hero__title {
+      font-family: var(--font-display);
+      font-size: clamp(2.55rem, 6.2vw, 4.9rem);
+      font-weight: 500;
+      line-height: 1.06;
+      color: var(--ivory);
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero__title em {
+      font-style: italic;
+      color: #FFD9D2;
+    }
+
+    .hero__subtitle {
+      color: rgba(255, 253, 248, 0.84);
+      font-size: clamp(1rem, 1.4vw, 1.18rem);
+      max-width: 540px;
+      line-height: 1.65;
+    }
+
+    .hero__right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 20px 22px;
+      border-radius: var(--radius-card);
+      background: rgba(10, 34, 38, 0.48);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--hairline-light);
+      max-width: 340px;
+    }
+
+    .hero__cta-caption {
+      font-size: 0.84rem;
+      color: rgba(255, 253, 248, 0.84);
+      line-height: 1.5;
+    }
+
+    .hero__cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
+    }
+
+    @media (min-width: 900px) {
+      .hero__inner {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 48px;
+      }
+      .hero__right {
+        align-items: flex-end;
+        text-align: right;
+        flex-shrink: 0;
+      }
+      .hero__cta-group {
+        justify-content: flex-end;
+      }
+    }
+
+    /* Editorial Ethos Section */
+    .editorial-lead {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 2.8vw, 2.15rem);
+      line-height: 1.42;
+      color: var(--ink);
+      margin-bottom: 32px;
+    }
+
+    .editorial-prose {
+      display: grid;
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .principles-list {
+      border-top: 1px solid var(--hairline);
+    }
+
+    .principle-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding-block: 26px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .principle-index {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--coral);
+    }
+
+    .principle-title {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    @media (min-width: 680px) {
+      .principle-row {
+        grid-template-columns: 72px 240px 1fr;
+        align-items: baseline;
+        gap: 24px;
+      }
+      .principle-title {
+        margin-bottom: 0;
+      }
+    }
+
+    /* Wide Panoramic Photo Strips */
+    .panoramic-strip {
+      padding-block: clamp(12px, 2vw, 24px);
+    }
+
+    .panoramic-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background-color: var(--ivory-warm);
+      border: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 768px) {
+      .panoramic-frame {
+        aspect-ratio: 21 / 9;
+      }
+    }
+
+    .panoramic-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--transition-smooth);
+    }
+
+    .panoramic-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    .panoramic-caption {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      right: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 253, 248, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(10, 34, 38, 0.10);
+      font-size: 0.82rem;
+      color: var(--ink);
+    }
+
+    @media (min-width: 768px) {
+      .panoramic-caption {
+        left: 24px;
+        bottom: 24px;
+        right: auto;
+        min-width: 360px;
+      }
+    }
+
+    .panoramic-tag {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      color: var(--teal);
+    }
+
+    /* Catalogue / Collections Section */
+    .catalogue-header {
+      margin-bottom: 40px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .filter-pill {
+      padding: 9px 20px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--hairline);
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: all 0.24s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .filter-pill[aria-pressed="true"] {
+      background-color: var(--teal);
+      border-color: var(--teal);
+      color: var(--ivory);
+    }
+
+    .catalogue-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .catalogue-item {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-block: 36px;
+      border-bottom: 1px solid var(--hairline);
+      align-items: center;
+    }
+
+    .catalogue-item[hidden] {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .catalogue-item {
+        grid-template-columns: 340px 1fr;
+        gap: 44px;
+      }
+    }
+
+    .item-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      background-color: var(--ivory-warm);
+      border: 1px solid var(--hairline);
+    }
+
+    .item-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.75s var(--transition-smooth);
+    }
+
+    .catalogue-item:hover .item-media img {
+      transform: scale(1.06);
+    }
+
+    .item-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 253, 248, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      border: 1px solid rgba(10, 34, 38, 0.08);
+    }
+
+    .item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+    }
+
+    .item-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .item-desc {
+      margin-bottom: 20px;
+      max-width: 560px;
+    }
+
+    .item-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      padding-block: 14px;
+      margin-bottom: 22px;
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .item-specs strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .shortlist-btn.is-added {
+      background-color: var(--teal);
+      color: var(--ivory);
+      border-color: var(--teal);
+    }
+
+    /* Editorial Diptych Study */
+    .study-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .study-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 32px;
+      }
+    }
+
+    .study-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      background-color: var(--ivory-warm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .study-card__media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .study-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--transition-smooth);
+    }
+
+    .study-card:hover .study-card__media img {
+      transform: scale(1.06);
+    }
+
+    .study-card__body {
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Fulfilment Tabs */
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .tab-btn {
+      padding: 11px 22px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--hairline);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--teal);
+      border-color: var(--teal);
+      color: var(--ivory);
+    }
+
+    .tab-panel {
+      padding: clamp(26px, 4vw, 44px);
+      border-radius: var(--radius-lg);
+      background-color: var(--ivory-warm);
+      border: 1px solid var(--hairline);
+    }
+
+    .tab-panel[hidden] {
+      display: none;
+    }
+
+    .tab-panel__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 640px) {
+      .tab-panel__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .tab-detail-title {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    /* Accordion FAQ */
+    .faq-list {
+      border-top: 1px solid var(--hairline);
+      margin-top: 32px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 24px;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 1.9vw, 1.4rem);
+      color: var(--ink);
+      transition: color 0.2s ease;
+    }
+
+    .faq-trigger:hover {
+      color: var(--teal);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--teal);
+      transition: transform 0.3s var(--transition-smooth), background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+      background-color: var(--coral);
+      border-color: var(--coral);
+      color: var(--ivory);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s var(--transition-smooth);
+    }
+
+    .faq-panel.is-open {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel__inner {
+      overflow: hidden;
+    }
+
+    .faq-panel__inner p {
+      padding-bottom: 24px;
+      max-width: 680px;
+    }
+
+    /* Written Enquiries & Correspondence Section */
+    .enquiries-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--hairline);
+      background-color: var(--ivory-warm);
+      padding: clamp(28px, 4.5vw, 52px);
+      display: grid;
+      gap: 36px;
+    }
+
+    .correspondence-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 720px) {
+      .correspondence-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+    }
+
+    .address-block {
+      font-style: normal;
+      color: var(--ink);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .reference-builder {
+      display: grid;
+      gap: 18px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .field-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .field-control {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--hairline);
+      background-color: var(--ivory);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.94rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .field-control:focus {
+      outline: none;
+      border-color: var(--teal);
+    }
+
+    .reference-output {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background-color: var(--ivory);
+      border: 1px solid var(--hairline);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84rem;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .feedback-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--teal);
+      min-height: 24px;
+    }
+
+    /* Shortlist Slide-over Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1400;
+      background: rgba(10, 34, 38, 0.45);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .shortlist-drawer {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 1500;
+      width: min(calc(100% - 28px), 420px);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 253, 248, 0.96);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 24px 64px rgba(10, 34, 38, 0.22);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(calc(100% + 28px));
+      transition: transform 0.36s var(--transition-smooth);
+    }
+
+    .shortlist-drawer.is-open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 24px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .drawer-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+    }
+
+    .drawer-close:hover {
+      background-color: var(--ivory-warm);
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 24px;
+    }
+
+    .drawer-empty {
+      padding-block: 36px;
+      text-align: center;
+      color: var(--ink-subtle);
+      font-size: 0.94rem;
+    }
+
+    .shortlist-entry {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding-block: 16px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .shortlist-entry__title {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .shortlist-entry__sku {
+      font-size: 0.78rem;
+      color: var(--ink-subtle);
+    }
+
+    .drawer-footer {
+      padding: 20px 24px;
+      border-top: 1px solid var(--hairline);
+      display: grid;
+      gap: 10px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink);
+      color: rgba(255, 253, 248, 0.82);
+      padding-top: clamp(64px, 8vw, 96px);
+      padding-bottom: 40px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 253, 248, 0.14);
+    }
+
+    @media (min-width: 768px) {
+      .footer-top {
+        grid-template-columns: 1.3fr 0.7fr 1fr;
+        gap: 48px;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      color: var(--ivory);
+      margin-bottom: 14px;
+    }
+
+    .footer-note {
+      color: rgba(255, 253, 248, 0.72);
+      font-size: 0.94rem;
+      max-width: 360px;
+    }
+
+    .footer-heading {
+      font-family: var(--font-body);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 253, 248, 0.78);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--ivory);
+    }
+
+    .footer-legal {
+      padding-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: rgba(255, 253, 248, 0.56);
+      line-height: 1.65;
+    }
+
+    @media (min-width: 840px) {
+      .footer-legal {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 32px;
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s var(--transition-smooth), transform 0.75s var(--transition-smooth);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .panoramic-frame img,
+      .item-media img,
+      .study-card__media img,
+      .btn,
+      .shortlist-drawer,
+      .faq-panel {
+        transition: none;
+      }
+    }
+
+    @media print {
+      .nav-shell,
+      .hero__right,
+      .filter-bar,
+      .item-actions,
+      .drawer-backdrop,
+      .shortlist-drawer,
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Floating Translucent Pill Navbar -->
+  <header class="nav-shell">
+    <nav class="nav-pill" id="mainNav" aria-label="Primary navigation">
+      <a href="#top" class="brand-mark">
+        Elora Retails<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#ethos">Ethos</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#fulfilment">Fulfilment</a></li>
+        <li><a href="#enquiries">Enquiries</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="shortlist-trigger" id="openShortlistBtn" aria-controls="shortlistDrawer" aria-expanded="false">
+          <span>Shortlist</span>
+          <span class="shortlist-count" id="shortlistCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="#ethos" class="mobile-nav-link">Ethos</a></li>
+        <li><a href="#collections" class="mobile-nav-link">Collections</a></li>
+        <li><a href="#fulfilment" class="mobile-nav-link">Fulfilment</a></li>
+        <li><a href="#questions" class="mobile-nav-link">Questions</a></li>
+        <li><a href="#enquiries" class="mobile-nav-link">Enquiries</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Full-Bleed Hero with Bottom-Left Headline & Bottom-Right CTA -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1761330439714-3f33c66e10a9?auto=format&fit=crop&w=2000&q=85"
+          alt="Calm minimalist living room featuring warm neutral tones, natural timber, and sculptural domestic objects"
+          class="hero__img"
+          width="2000"
+          height="1333"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__left">
+            <div class="hero__kicker">
+              <span class="hero__kicker-dot" aria-hidden="true"></span>
+              <span>Preston, Lancashire · Online Retail</span>
+            </div>
+            <h1 class="hero__title">
+              Quiet objects for <em>considered</em> everyday living.
+            </h1>
+            <p class="hero__subtitle">
+              Elora Retails curates tactile stoneware, architectural vessels, ambient lighting, and practical homeware, packed with care in Preston and dispatched across the United Kingdom.
+            </p>
+          </div>
+
+          <div class="hero__right">
+            <p class="hero__cta-caption">
+              Browse our current seasonal index and assemble a personal shortlist for your home or interior project.
+            </p>
+            <div class="hero__cta-group">
+              <a href="#collections" class="btn btn--coral">Explore Collections</a>
+              <a href="#fulfilment" class="btn btn--glass">Dispatch Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ethos Section (Single-Column Reading Rhythm) -->
+    <section class="section section--flush-top" id="ethos">
+      <div class="container">
+        <div class="reading-column reveal">
+          <span class="eyebrow">01 · Our Ethos</span>
+          <h2>A slower, clearer way to buy objects online.</h2>
+          <p class="editorial-lead">
+            Digital shopping often overwhelms with endless duplicates and fleeting trends. Elora Retails takes a more architectural approach: fewer items, honest materials, and clear descriptions before anything reaches your doorstep.
+          </p>
+          <div class="editorial-prose">
+            <p>
+              Operating from Preston as an independent online shop, we focus on everyday pieces that hold their presence in a room long after trends move on. Each edition is selected for proportion, surface grain, and practical durability: stoneware bowls that stack neatly in a compact cupboard, table lamps that cast warm evening light, and matte vessels shaped to sit effortlessly on oak or plaster shelves.
+            </p>
+            <p>
+              Because our entire storefront lives online, we put particular care into what happens between selection and delivery. Every product specification states true dimensions, finish notes, and straightforward care guidance so you know precisely what you are bringing into your space.
+            </p>
+          </div>
+
+          <div class="principles-list">
+            <article class="principle-row">
+              <span class="principle-index">01</span>
+              <h3 class="principle-title">Edited Catalogue</h3>
+              <p>We keep our online range disciplined and cohesive, adding new silhouettes only when they genuinely complement our core homeware pieces.</p>
+            </article>
+            <article class="principle-row">
+              <span class="principle-index">02</span>
+              <h3 class="principle-title">Tactile Materiality</h3>
+              <p>Preference is given to high-fired clay, natural ash and oak timber, brushed finishes, and breathable woven fibres that age gracefully through daily use.</p>
+            </article>
+            <article class="principle-row">
+              <span class="principle-index">03</span>
+              <h3 class="principle-title">Considered Dispatch</h3>
+              <p>Orders are checked by hand prior to packing, cushioned with protective paper-based materials designed to keep fragile ceramics secure in transit.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wide Panoramic Photo Strip 1 -->
+    <section class="panoramic-strip" aria-label="Interior study photograph">
+      <div class="container">
+        <figure class="panoramic-frame reveal">
+          <img
+            src="https://images.unsplash.com/photo-1757862351704-b40fbac351a5?auto=format&fit=crop&w=2000&q=85"
+            alt="Minimalist architectural sitting room with warm wood cabinetry, neutral upholstery, and sculptural decor"
+            loading="lazy"
+            width="2000"
+            height="900"
+          >
+          <figcaption class="panoramic-caption">
+            <span class="panoramic-tag">Interior Study 01</span>
+            <span>Balanced light, matte surfaces, and restrained domestic silhouettes.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Curated Online Catalogue Section -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="reading-column">
+          <div class="catalogue-header reveal">
+            <span class="eyebrow">02 · Curated Collections</span>
+            <h2>The Seasonal Catalogue Index</h2>
+            <p>
+              Filter our current online shop departments below. You can save pieces to your Shortlist to compare finishes, dimensions, and reference codes as you plan your room.
+            </p>
+
+            <div class="filter-bar" role="toolbar" aria-label="Filter collections by category">
+              <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All Objects (6)</button>
+              <button type="button" class="filter-pill" data-filter="tableware" aria-pressed="false">Tableware</button>
+              <button type="button" class="filter-pill" data-filter="vessels" aria-pressed="false">Vessels</button>
+              <button type="button" class="filter-pill" data-filter="lighting" aria-pressed="false">Lighting</button>
+              <button type="button" class="filter-pill" data-filter="utility" aria-pressed="false">Kitchen Utility</button>
+            </div>
+          </div>
+
+          <div class="catalogue-list" id="catalogueList">
+            <!-- Item 1 -->
+            <article class="catalogue-item reveal" data-category="tableware" data-sku="ELR-TB-01" data-name="Ribble Stacked Stoneware Set">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1667610342801-d695ddb66491?auto=format&fit=crop&w=1200&q=85"
+                  alt="Stacked matte stoneware plates and cups arranged on a warm timber surface"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Tableware</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-TB-01</span>
+                  <span>·</span>
+                  <span>Glazed Stoneware</span>
+                </div>
+                <h3 class="item-title">Ribble Stacked Stoneware Set</h3>
+                <p class="item-desc">
+                  Clean-rimmed dining plates and handleless cups finished in a satin chalk glaze. Proportioned to stack securely without chipping, suited to both weekday suppers and weekend gatherings.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Finish:</strong> Soft Chalk Matte</span>
+                  <span><strong>Care:</strong> Dishwasher safe</span>
+                  <span><strong>Origin:</strong> Small-batch kiln</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-TB-01">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="catalogue-item reveal" data-category="vessels" data-sku="ELR-VS-04" data-name="Lune Sculptural Ceramic Vessel">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=1200&q=85"
+                  alt="Minimalist matte white ceramic vase placed on a warm brown wooden table"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Vessels</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-VS-04</span>
+                  <span>·</span>
+                  <span>Unpolished Bisque</span>
+                </div>
+                <h3 class="item-title">Lune Sculptural Ceramic Vessel</h3>
+                <p class="item-desc">
+                  A softly tapering vessel with an unglazed exterior texture and waterproof glazed interior. Designed to hold seasonal stems or stand alone as a quiet focal point on a sideboard.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Height:</strong> 26 cm</span>
+                  <span><strong>Finish:</strong> Raw Ivory Clay</span>
+                  <span><strong>Interior:</strong> Watertight clear glaze</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-VS-04">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="catalogue-item reveal" data-category="lighting" data-sku="ELR-LT-02" data-name="Avenham Bedside Ambient Lamp">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1763478959023-8528a9d44a59?auto=format&fit=crop&w=1200&q=85"
+                  alt="Minimalist bedside table styled with a warm ambient lamp and calm bedroom decor"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Lighting</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-LT-02</span>
+                  <span>·</span>
+                  <span>Warm Diffused Shade</span>
+                </div>
+                <h3 class="item-title">Avenham Bedside Ambient Lamp</h3>
+                <p class="item-desc">
+                  Compact architectural table lamp proportioned for narrow bedside tables and reading nooks. Softly diffuses warm-white bulbs to reduce evening glare across plaster and timber walls.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Fitting:</strong> UK 3-pin plug, inline switch</span>
+                  <span><strong>Bulb Type:</strong> E27 LED (warm white)</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-LT-02">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="catalogue-item reveal" data-category="utility" data-sku="ELR-KU-07" data-name="Pennine Serving Bowls and Mugs">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1724776899146-95ca07c269ef?auto=format&fit=crop&w=1200&q=85"
+                  alt="Wooden kitchen table arranged with hand-finished bowls and stoneware cups"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Kitchen Utility</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-KU-07</span>
+                  <span>·</span>
+                  <span>Everyday Stoneware</span>
+                </div>
+                <h3 class="item-title">Pennine Serving Bowls and Mugs</h3>
+                <p class="item-desc">
+                  Deep pouring bowls and thick-walled morning mugs built to retain warmth. Subtle tonal shifts in the mineral glaze make each piece distinct on an open kitchen shelf.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Capacity:</strong> 320 ml mug, 1.4 L bowl</span>
+                  <span><strong>Care:</strong> Microwave and dishwasher safe</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-KU-07">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5 -->
+            <article class="catalogue-item reveal" data-category="vessels" data-sku="ELR-VS-09" data-name="Winckley Textured Branch Vases">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1772442364571-c340bcc2efc0?auto=format&fit=crop&w=1200&q=85"
+                  alt="Pair of textured stoneware vases holding bare branches beside soft window light"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Vessels</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-VS-09</span>
+                  <span>·</span>
+                  <span>Textured Earth Clay</span>
+                </div>
+                <h3 class="item-title">Winckley Textured Branch Vases</h3>
+                <p class="item-desc">
+                  A complementary duo with a tactile mineral slip surface that catches low morning daylight. Weighted bases keep tall winter branches or dried grasses upright and steady.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Heights:</strong> 22 cm and 31 cm</span>
+                  <span><strong>Surface:</strong> Hand-brushed mineral texture</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-VS-09">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 6 -->
+            <article class="catalogue-item reveal" data-category="tableware" data-sku="ELR-TB-11" data-name="Fulwood Low Ceramic Serving Bowl">
+              <div class="item-media">
+                <img
+                  src="https://images.unsplash.com/photo-1610128361323-6e941c97f023?auto=format&fit=crop&w=1200&q=85"
+                  alt="Handmade white ceramic bowl resting on a solid warm wooden table"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+                <span class="item-badge">Tableware</span>
+              </div>
+              <div class="item-content">
+                <div class="item-meta">
+                  <span>Ref: ELR-TB-11</span>
+                  <span>·</span>
+                  <span>Wheel-Thrown Clay</span>
+                </div>
+                <h3 class="item-title">Fulwood Low Ceramic Serving Bowl</h3>
+                <p class="item-desc">
+                  Wide, shallow centrepiece bowl with gently organic rim lines. Equally suited to seasonal fruit on a dining table or shared salads during relaxed meals.
+                </p>
+                <div class="item-specs">
+                  <span><strong>Diameter:</strong> 28 cm</span>
+                  <span><strong>Glaze:</strong> Warm speckled cream</span>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn btn--outline btn--sm shortlist-btn" data-sku="ELR-TB-11">Add to Shortlist</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wide Panoramic Photo Strip 2 -->
+    <section class="panoramic-strip" aria-label="Natural light interior photograph">
+      <div class="container">
+        <figure class="panoramic-frame reveal">
+          <img
+            src="https://images.unsplash.com/photo-1772797583328-f83bc3f94f80?auto=format&fit=crop&w=2000&q=85"
+            alt="Sunlit modern interior featuring pale timber floors, woven textures, and indoor foliage"
+            loading="lazy"
+            width="2000"
+            height="900"
+          >
+          <figcaption class="panoramic-caption">
+            <span class="panoramic-tag">Interior Study 02</span>
+            <span>Daylight across natural wood grain, woven storage, and quiet architectural lines.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Fulfilment, Packaging & Care Section (Interactive Tabs) -->
+    <section class="section" id="fulfilment">
+      <div class="container">
+        <div class="reading-column reveal">
+          <span class="eyebrow">03 · Online Retail Standards</span>
+          <h2>Dispatch, packaging, and material care.</h2>
+          <p>
+            Buying ceramics and home objects online depends on clear expectations. Below is how Elora Retails handles order preparation, protective packing, and post-delivery care from Preston.
+          </p>
+
+          <div class="tabs-bar" role="tablist" aria-label="Fulfilment and care topics" style="margin-top: 32px;">
+            <button type="button" class="tab-btn" role="tab" id="tab-dispatch" aria-selected="true" aria-controls="panel-dispatch">UK Dispatch</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-packaging" aria-selected="false" aria-controls="panel-packaging">Protective Packaging</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-care" aria-selected="false" aria-controls="panel-care">Care & Longevity</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-dispatch" aria-labelledby="tab-dispatch">
+            <h3>Prepared in Preston for UK-wide delivery</h3>
+            <p style="margin-top: 12px;">
+              Every item is inspected for glaze consistency, structural integrity, and matching sets before leaving our Lancashire base. We work with tracked UK parcel services so deliveries can be followed cleanly from dispatch to arrival.
+            </p>
+            <div class="tab-panel__grid">
+              <div>
+                <h4 class="tab-detail-title">Order Verification</h4>
+                <p>Each parcel includes an itemised packing slip detailing reference codes and care instructions for every object inside.</p>
+              </div>
+              <div>
+                <h4 class="tab-detail-title">Multi-Item Consolidation</h4>
+                <p>Where practical, multi-piece orders are consolidated into reinforced outer cartons to minimise excess parcel handling.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-packaging" aria-labelledby="tab-packaging" hidden>
+            <h3>Paper-first protection for fragile goods</h3>
+            <p style="margin-top: 12px;">
+              Ceramic tableware and glass lighting require robust cushioning without unnecessary plastic filler. Our packing stations use double-walled corrugated cartons, honeycomb kraft wraps, and moulded pulp dividers.
+            </p>
+            <div class="tab-panel__grid">
+              <div>
+                <h4 class="tab-detail-title">Kerbside Recyclable</h4>
+                <p>Outer cartons, paper tape, and fluted inner sleeves are chosen to be widely recyclable across UK household collections.</p>
+              </div>
+              <div>
+                <h4 class="tab-detail-title">Shock Isolation</h4>
+                <p>Vessels and stacked plates are separated individually with honeycomb sleeves so surfaces never knock during transit.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-care" aria-labelledby="tab-care" hidden>
+            <h3>Keeping natural surfaces looking their best</h3>
+            <p style="margin-top: 12px;">
+              Matte glazes, raw clay exteriors, and solid timber accents respond well to gentle routine care. Following simple habits helps preserve original surface character across years of everyday use.
+            </p>
+            <div class="tab-panel__grid">
+              <div>
+                <h4 class="tab-detail-title">Stoneware & Vessels</h4>
+                <p>Rinse glazed interiors promptly after use, avoid sudden thermal shock from freezer to oven, and wipe raw bisque exteriors with a soft damp cloth.</p>
+              </div>
+              <div>
+                <h4 class="tab-detail-title">Lighting & Timber</h4>
+                <p>Dust lampshades with a dry microfibre cloth and keep natural wood bases away from direct radiator heat to prevent hairline drying.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="study-grid">
+            <article class="study-card">
+              <div class="study-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1649894157146-39a7ef3fa0a2?auto=format&fit=crop&w=1200&q=85"
+                  alt="Glazed stoneware bowl resting inside a minimal white ceramic plate"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+              </div>
+              <div class="study-card__body">
+                <h3>Glaze & Surface Honesty</h3>
+                <p>Subtle mineral flecking and soft tonal variation are natural signatures of kiln-fired stoneware rather than faults.</p>
+              </div>
+            </article>
+
+            <article class="study-card">
+              <div class="study-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1772104636810-2e50b22ad8cd?auto=format&fit=crop&w=1200&q=85"
+                  alt="Minimalist contemporary dome table lamp with crisp sculptural profile"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                >
+              </div>
+              <div class="study-card__body">
+                <h3>Proportion & Form</h3>
+                <p>Compact footprints tailored for British terraces, apartments, and modern open-plan rooms where every surface counts.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions / Accordion Section -->
+    <section class="section" id="questions">
+      <div class="container">
+        <div class="reading-column reveal">
+          <span class="eyebrow">04 · Common Questions</span>
+          <h2>Practical details before you order.</h2>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-1">
+                <span>Do you operate a physical showroom in Preston?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-1">
+                <div class="faq-panel__inner">
+                  <p>
+                    Elora Retails Ltd operates primarily as an online shop serving customers across the United Kingdom. Our registered office is located in Preston, Lancashire, for company administration and written correspondence rather than walk-in retail browsing.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>How do I keep track of pieces I am considering for a room?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-2">
+                <div class="faq-panel__inner">
+                  <p>
+                    Use the Shortlist button on any item in our Collections index. Your saved selections remain visible in the Shortlist drawer and can be formatted into a neat written reference note in the Enquiries section below, ready to copy or print.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>Are stoneware items identical in colour and texture?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-3">
+                <div class="faq-panel__inner">
+                  <p>
+                    Small-batch ceramics naturally show minor variations in glaze depth and rim profile depending on kiln placement. When packing sets of plates, bowls, or mugs, we visually pair pieces so they sit harmoniously together on your table.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>Can interior designers or trade buyers request multi-unit specifications?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-4">
+                <div class="faq-panel__inner">
+                  <p>
+                    Yes. You can shortlist the reference codes relevant to your scheme and generate a structured specification brief below to include with your written correspondence to our Preston office.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Written Enquiries & Registered Office Section -->
+    <section class="section" id="enquiries">
+      <div class="container">
+        <div class="reading-column reveal">
+          <span class="eyebrow">05 · Correspondence & Reference</span>
+          <h2>Written enquiries and shortlist brief.</h2>
+          <p style="margin-bottom: 36px;">
+            For company correspondence, catalogue specification requests, or trade notes, please write to our Preston address below. You can also compile a structured reference sheet from your current Shortlist to copy or print.
+          </p>
+
+          <div class="enquiries-card">
+            <div class="correspondence-grid">
+              <div>
+                <h3 style="margin-bottom: 14px;">Registered Office</h3>
+                <address class="address-block">
+                  ELORA RETAILS LTD<br>
+                  15 Specimen Avenue<br>
+                  Preston<br>
+                  ZZ4 9GH<br>
+                  United Kingdom
+                </address>
+                <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+                  <button type="button" class="btn btn--teal btn--sm" id="copyAddressBtn">Copy Postal Address</button>
+                  <span class="feedback-pill" id="addressFeedback" role="status" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="margin-bottom: 14px;">Company Leadership</h3>
+                <p style="margin-bottom: 12px;">
+                  Elora Retails Ltd is a UK private limited company directed by Priya Dummett and focused on curated online retail for the home.
+                </p>
+                <p>
+                  Please include relevant product reference codes (such as <strong>ELR-TB-01</strong>) in any written correspondence so we can respond accurately.
+                </p>
+              </div>
+            </div>
+
+            <div class="reference-builder">
+              <div>
+                <h3 style="margin-bottom: 8px;">Prepare a Shortlist Reference Sheet</h3>
+                <p>Select your enquiry topic and add optional notes below. The summary updates automatically in your browser so you can copy it to your clipboard or print it cleanly.</p>
+              </div>
+
+              <div class="field-row">
+                <div>
+                  <label class="field-label" for="enquiryTopic">Enquiry Topic</label>
+                  <select class="field-control" id="enquiryTopic">
+                    <option value="Catalogue & Stock Availability">Catalogue & Stock Availability</option>
+                    <option value="Multi-Unit / Interior Project Specification">Multi-Unit / Interior Project Specification</option>
+                    <option value="Material & Care Guidance">Material & Care Guidance</option>
+                    <option value="General Written Correspondence">General Written Correspondence</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="enquiryPostcode">Delivery Town or Region (Optional)</label>
+                  <input type="text" class="field-control" id="enquiryPostcode" placeholder="e.g. Preston, Manchester, Edinburgh" maxlength="60">
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="enquiryNotes">Additional Notes (Optional)</label>
+                <textarea class="field-control" id="enquiryNotes" rows="3" placeholder="Mention quantities, room dimensions, or questions about finishes..."></textarea>
+              </div>
+
+              <div>
+                <span class="field-label">Formatted Reference Summary</span>
+                <div class="reference-output" id="referenceOutput" aria-live="polite"></div>
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;" class="no-print">
+                <button type="button" class="btn btn--coral btn--sm" id="copyReferenceBtn">Copy Reference Summary</button>
+                <button type="button" class="btn btn--outline btn--sm" id="printReferenceBtn">Print Reference Sheet</button>
+                <span class="feedback-pill" id="referenceFeedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shortlist Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="shortlist-drawer" id="shortlistDrawer" role="dialog" aria-modal="true" aria-labelledby="shortlistTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 id="shortlistTitle" style="font-size: 1.45rem; margin-bottom: 0;">Your Shortlist</h2>
+      <button type="button" class="drawer-close" id="closeShortlistBtn" aria-label="Close shortlist drawer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="shortlistItemsContainer">
+      <p class="drawer-empty">No items shortlisted yet. Browse the Collections index and select pieces to compare them here.</p>
+    </div>
+
+    <div class="drawer-footer">
+      <a href="#enquiries" class="btn btn--coral" id="useShortlistLink">Prepare Reference Sheet</a>
+      <button type="button" class="btn btn--outline btn--sm" id="clearShortlistBtn">Clear Shortlist</button>
+    </div>
+  </aside>
+
+  <!-- Footer with Discreet Company Registration Details -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">Elora Retails<span class="brand-dot" aria-hidden="true" style="margin-left: 6px;"></span></div>
+          <p class="footer-note">
+            An independent British online shop curating tactile homeware, stoneware, vessels, and ambient lighting for serene interiors.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigate</h3>
+          <ul class="footer-links">
+            <li><a href="#ethos">Our Ethos</a></li>
+            <li><a href="#collections">Collections Index</a></li>
+            <li><a href="#fulfilment">Fulfilment & Care</a></li>
+            <li><a href="#questions">Common Questions</a></li>
+            <li><a href="#enquiries">Written Enquiries</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Registered Office</h3>
+          <p class="footer-note">
+            15 Specimen Avenue<br>
+            Preston, ZZ4 9GH<br>
+            United Kingdom
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <div>
+          ELORA RETAILS LTD. Private limited company registered in England and Wales (Company No. DUMMY010). Incorporated 14 September 2021. Director: Priya Dummett. Registered office: 15 Specimen Avenue, Preston, ZZ4 9GH.
+        </div>
+        <div>
+          &copy; <span id="currentYear"></span> ELORA RETAILS LTD. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Set current year discreetly
+      var yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Navbar scroll state
+      var mainNav = document.getElementById('mainNav');
+      function updateNavScroll() {
+        if (!mainNav) return;
+        if (window.scrollY > 40) {
+          mainNav.classList.add('is-scrolled');
+        } else {
+          mainNav.classList.remove('is-scrolled');
+        }
+      }
+      window.addEventListener('scroll', updateNavScroll, { passive: true });
+      updateNavScroll();
+
+      // Mobile menu toggle
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      var mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setMobileMenu(open) {
+        if (!mobileMenuBtn || !mobileDrawer) return;
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileDrawer.classList.toggle('is-open', open);
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+          setMobileMenu(!isOpen);
+        });
+      }
+
+      mobileNavLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMobileMenu(false);
+        });
+      });
+
+      // Scroll reveal with prefers-reduced-motion check
+      var revealElements = document.querySelectorAll('.reveal');
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealElements.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        var revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealElements.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      // Catalogue category filters
+      var filterButtons = document.querySelectorAll('.filter-pill');
+      var catalogueItems = document.querySelectorAll('.catalogue-item');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+
+          catalogueItems.forEach(function (item) {
+            var category = item.getAttribute('data-category');
+            var visible = filter === 'all' || category === filter;
+            item.hidden = !visible;
+            if (visible) {
+              item.classList.add('is-visible');
+            }
+          });
+        });
+      });
+
+      // Shortlist state management
+      var shortlistMap = new Map();
+      var shortlistCountEl = document.getElementById('shortlistCount');
+      var shortlistContainer = document.getElementById('shortlistItemsContainer');
+      var shortlistDrawer = document.getElementById('shortlistDrawer');
+      var drawerBackdrop = document.getElementById('drawerBackdrop');
+      var openShortlistBtn = document.getElementById('openShortlistBtn');
+      var closeShortlistBtn = document.getElementById('closeShortlistBtn');
+      var clearShortlistBtn = document.getElementById('clearShortlistBtn');
+      var useShortlistLink = document.getElementById('useShortlistLink');
+      var shortlistButtons = document.querySelectorAll('.shortlist-btn');
+
+      // Reference sheet controls
+      var enquiryTopic = document.getElementById('enquiryTopic');
+      var enquiryPostcode = document.getElementById('enquiryPostcode');
+      var enquiryNotes = document.getElementById('enquiryNotes');
+      var referenceOutput = document.getElementById('referenceOutput');
+
+      function updateReferenceOutput() {
+        if (!referenceOutput) return;
+        var topic = enquiryTopic ? enquiryTopic.value : 'Catalogue & Stock Availability';
+        var region = enquiryPostcode && enquiryPostcode.value.trim() ? enquiryPostcode.value.trim() : 'United Kingdom';
+        var notes = enquiryNotes && enquiryNotes.value.trim() ? enquiryNotes.value.trim() : 'None added.';
+
+        var lines = [
+          'TO: ELORA RETAILS LTD',
+          'ADDRESS: 15 Specimen Avenue, Preston, ZZ4 9GH, United Kingdom',
+          'TOPIC: ' + topic,
+          'DELIVERY REGION: ' + region,
+          ''
+        ];
+
+        if (shortlistMap.size > 0) {
+          lines.push('SHORTLISTED OBJECTS:');
+          shortlistMap.forEach(function (name, sku) {
+            lines.push('- ' + sku + ': ' + name);
+          });
+        } else {
+          lines.push('SHORTLISTED OBJECTS: None selected');
+        }
+
+        lines.push('');
+        lines.push('NOTES: ' + notes);
+        referenceOutput.textContent = lines.join('\n');
+      }
+
+      function renderShortlist() {
+        if (shortlistCountEl) {
+          shortlistCountEl.textContent = String(shortlistMap.size);
+        }
+
+        shortlistButtons.forEach(function (btn) {
+          var sku = btn.getAttribute('data-sku');
+          var added = shortlistMap.has(sku);
+          btn.classList.toggle('is-added', added);
+          btn.textContent = added ? 'In Shortlist (Remove)' : 'Add to Shortlist';
+        });
+
+        if (shortlistContainer) {
+          shortlistContainer.innerHTML = '';
+          if (shortlistMap.size === 0) {
+            var emptyP = document.createElement('p');
+            emptyP.className = 'drawer-empty';
+            emptyP.textContent = 'No items shortlisted yet. Browse the Collections index and select pieces to compare them here.';
+            shortlistContainer.appendChild(emptyP);
+          } else {
+            shortlistMap.forEach(function (name, sku) {
+              var entry = document.createElement('div');
+              entry.className = 'shortlist-entry';
+
+              var info = document.createElement('div');
+              var title = document.createElement('div');
+              title.className = 'shortlist-entry__title';
+              title.textContent = name;
+              var code = document.createElement('div');
+              code.className = 'shortlist-entry__sku';
+              code.textContent = 'Reference: ' + sku;
+              info.appendChild(title);
+              info.appendChild(code);
+
+              var removeBtn = document.createElement('button');
+              removeBtn.type = 'button';
+              removeBtn.className = 'btn btn--outline btn--sm';
+              removeBtn.textContent = 'Remove';
+              removeBtn.addEventListener('click', function () {
+                shortlistMap.delete(sku);
+                renderShortlist();
+              });
+
+              entry.appendChild(info);
+              entry.appendChild(removeBtn);
+              shortlistContainer.appendChild(entry);
+            });
+          }
+        }
+
+        updateReferenceOutput();
+      }
+
+      shortlistButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sku = btn.getAttribute('data-sku');
+          var parent = btn.closest('.catalogue-item');
+          var name = parent ? parent.getAttribute('data-name') : sku;
+
+          if (shortlistMap.has(sku)) {
+            shortlistMap.delete(sku);
+          } else {
+            shortlistMap.set(sku, name);
+          }
+          renderShortlist();
+        });
+      });
+
+      function setDrawerOpen(open) {
+        if (!shortlistDrawer || !drawerBackdrop || !openShortlistBtn) return;
+        shortlistDrawer.classList.toggle('is-open', open);
+        drawerBackdrop.classList.toggle('is-open', open);
+        shortlistDrawer.setAttribute('aria-hidden', String(!open));
+        drawerBackdrop.setAttribute('aria-hidden', String(!open));
+        openShortlistBtn.setAttribute('aria-expanded', String(open));
+        if (open && closeShortlistBtn) {
+          closeShortlistBtn.focus();
+        }
+      }
+
+      if (openShortlistBtn) {
+        openShortlistBtn.addEventListener('click', function () {
+          setDrawerOpen(true);
+        });
+      }
+      if (closeShortlistBtn) {
+        closeShortlistBtn.addEventListener('click', function () {
+          setDrawerOpen(false);
+        });
+      }
+      if (drawerBackdrop) {
+        drawerBackdrop.addEventListener('click', function () {
+          setDrawerOpen(false);
+        });
+      }
+      if (useShortlistLink) {
+        useShortlistLink.addEventListener('click', function () {
+          setDrawerOpen(false);
+        });
+      }
+      if (clearShortlistBtn) {
+        clearShortlistBtn.addEventListener('click', function () {
+          shortlistMap.clear();
+          renderShortlist();
+        });
+      }
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          setDrawerOpen(false);
+          setMobileMenu(false);
+        }
+      });
+
+      // Fulfilment Tabs
+      var tabButtons = document.querySelectorAll('[role="tab"]');
+      var tabPanels = document.querySelectorAll('[role="tabpanel"]');
+
+      tabButtons.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+          tabButtons.forEach(function (t) {
+            t.setAttribute('aria-selected', String(t === tab));
+          });
+          tabPanels.forEach(function (panel) {
+            panel.hidden = panel.id !== targetId;
+          });
+        });
+      });
+
+      // FAQ Accordions
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          var panelId = trigger.getAttribute('aria-controls');
+          var panel = document.getElementById(panelId);
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (panel) {
+            panel.classList.toggle('is-open', !isExpanded);
+          }
+        });
+      });
+
+      // Reference sheet live updates
+      [enquiryTopic, enquiryPostcode, enquiryNotes].forEach(function (control) {
+        if (control) {
+          control.addEventListener('input', updateReferenceOutput);
+          control.addEventListener('change', updateReferenceOutput);
+        }
+      });
+
+      // Clipboard helper with fallback
+      function copyText(text, feedbackEl, successMessage) {
+        function showFeedback(msg) {
+          if (!feedbackEl) return;
+          feedbackEl.textContent = msg;
+          window.setTimeout(function () {
+            if (feedbackEl.textContent === msg) {
+              feedbackEl.textContent = '';
+            }
+          }, 3000);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showFeedback(successMessage);
+          }).catch(function () {
+            showFeedback('Unable to access clipboard automatically.');
+          });
+        } else {
+          var tempArea = document.createElement('textarea');
+          tempArea.value = text;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            showFeedback(successMessage);
+          } catch (err) {
+            showFeedback('Select the text manually to copy.');
+          }
+          document.body.removeChild(tempArea);
+        }
+      }
+
+      var copyAddressBtn = document.getElementById('copyAddressBtn');
+      var addressFeedback = document.getElementById('addressFeedback');
+      if (copyAddressBtn) {
+        copyAddressBtn.addEventListener('click', function () {
+          copyText(
+            'ELORA RETAILS LTD\n15 Specimen Avenue\nPreston\nZZ4 9GH\nUnited Kingdom',
+            addressFeedback,
+            'Postal address copied.'
+          );
+        });
+      }
+
+      var copyReferenceBtn = document.getElementById('copyReferenceBtn');
+      var referenceFeedback = document.getElementById('referenceFeedback');
+      if (copyReferenceBtn && referenceOutput) {
+        copyReferenceBtn.addEventListener('click', function () {
+          copyText(referenceOutput.textContent, referenceFeedback, 'Reference summary copied.');
+        });
+      }
+
+      var printReferenceBtn = document.getElementById('printReferenceBtn');
+      if (printReferenceBtn) {
+        printReferenceBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      // Initial render
+      renderShortlist();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2284 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Holdings Ltd | Private Property Holding Company in York</title>
+  <meta name="description" content="Property Holdings Ltd is a private property holding company based in York, focused on long-term real estate stewardship, freehold and leasehold asset retention, and disciplined governance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #1C1917;
+      --charcoal-elevated: #24201D;
+      --charcoal-surface: #2B2623;
+      --saffron: #F59E0B;
+      --saffron-hover: #D97706;
+      --stone: #F5F5F4;
+      --stone-card: #FFFFFF;
+      --stone-muted: #E7E5E4;
+      --ink-black: #000000;
+      --ink-secondary: #3F3B37;
+      --ink-on-dark: #F5F5F4;
+      --ink-on-dark-muted: #B8B2AC;
+      --hairline-dark: rgba(245, 245, 244, 0.16);
+      --hairline-light: rgba(0, 0, 0, 0.15);
+      --radius-sharp: 2px;
+      --radius-tile: 4px;
+      --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --container-max: 1320px;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--charcoal);
+      color: var(--ink-black);
+    }
+
+    body {
+      font-family: var(--font-body);
+      line-height: 1.6;
+      color: var(--ink-black);
+      background-color: var(--stone);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--saffron);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      z-index: 1000;
+      padding: 0.75rem 1.25rem;
+      background-color: var(--saffron);
+      color: var(--ink-black);
+      font-family: var(--font-display);
+      font-weight: 600;
+      border-radius: var(--radius-sharp);
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    /* Typography Helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-color: var(--saffron);
+      border-radius: 1px;
+      flex-shrink: 0;
+    }
+
+    .display-title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      padding: 0.875rem 1.4rem;
+      font-family: var(--font-display);
+      font-size: 0.925rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      border-radius: var(--radius-sharp);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--saffron);
+      color: var(--ink-black);
+      border-color: var(--saffron);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--saffron-hover);
+      border-color: var(--saffron-hover);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: var(--hairline-dark);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--saffron);
+      color: var(--saffron);
+    }
+
+    .btn-solid-black {
+      background-color: var(--ink-black);
+      color: var(--stone);
+      border-color: var(--ink-black);
+    }
+
+    .btn-solid-black:hover {
+      background-color: var(--charcoal-surface);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--ink-black);
+      border-color: var(--hairline-light);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--ink-black);
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+
+    /* Media Zoom Container */
+    .media-frame {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--charcoal-surface);
+    }
+
+    .media-frame img {
+      transition: transform 0.65s var(--ease-editorial);
+    }
+
+    .media-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Split Navigation Bar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(28, 25, 23, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .nav-bar {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      min-height: 72px;
+      gap: 1rem;
+    }
+
+    .nav-links-desktop {
+      display: none;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links-desktop a {
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--ink-on-dark-muted);
+      transition: color 0.2s ease;
+      position: relative;
+      padding-block: 0.25rem;
+    }
+
+    .nav-links-desktop a:hover {
+      color: var(--ink-on-dark);
+    }
+
+    .nav-links-desktop a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--saffron);
+      transition: width 0.25s var(--ease-editorial);
+    }
+
+    .nav-links-desktop a:hover::after {
+      width: 100%;
+    }
+
+    .brand-wordmark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark);
+      justify-self: start;
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border: 1px solid var(--saffron);
+      border-radius: var(--radius-sharp);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .brand-mark::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background-color: var(--saffron);
+      border-radius: 1px;
+    }
+
+    .nav-cta-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.75rem;
+    }
+
+    .nav-cta-desktop {
+      display: none;
+      padding: 0.625rem 1.15rem;
+      font-size: 0.85rem;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      background-color: transparent;
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-sharp);
+      color: var(--ink-on-dark);
+      cursor: pointer;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--saffron);
+      color: var(--saffron);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--charcoal);
+      border-top: 1px solid var(--hairline-dark);
+      padding: 1.5rem 1.25rem 2rem;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .mobile-drawer a.mobile-link {
+      display: block;
+      padding: 0.85rem 0;
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: var(--ink-on-dark);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .mobile-drawer a.mobile-link:hover {
+      color: var(--saffron);
+    }
+
+    /* Hero: Asymmetric Collage Hero */
+    .hero-section {
+      background-color: var(--charcoal);
+      color: var(--ink-on-dark);
+      padding-block: 3.25rem 4.25rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .hero-content .eyebrow {
+      color: var(--saffron);
+    }
+
+    .hero-headline {
+      font-size: clamp(2.35rem, 5.2vw, 4.35rem);
+      color: var(--ink-on-dark);
+      max-width: 15ch;
+    }
+
+    .hero-headline span {
+      color: var(--saffron);
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.35vw, 1.15rem);
+      color: var(--ink-on-dark-muted);
+      max-width: 52ch;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      padding-top: 0.25rem;
+    }
+
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      width: 100%;
+      margin-top: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .hero-fact-label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-fact-value {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink-on-dark);
+    }
+
+    /* Staggered Overlapping Portrait Collage */
+    .hero-collage {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      align-items: start;
+      padding-bottom: 2.25rem;
+    }
+
+    .collage-primary {
+      grid-column: 4 / 13;
+      grid-row: 1;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-tile);
+      border: 1px solid var(--hairline-dark);
+      z-index: 1;
+    }
+
+    .collage-secondary {
+      grid-column: 1 / 8;
+      grid-row: 1;
+      margin-top: 34%;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-tile);
+      border: 1px solid var(--hairline-dark);
+      outline: 6px solid var(--charcoal);
+      z-index: 2;
+    }
+
+    .collage-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      z-index: 3;
+      background-color: var(--charcoal-elevated);
+      border: 1px solid var(--hairline-dark);
+      border-left: 3px solid var(--saffron);
+      border-radius: var(--radius-sharp);
+      padding: 0.65rem 0.95rem;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark);
+    }
+
+    /* Section Spacing */
+    .section-light {
+      background-color: var(--stone);
+      color: var(--ink-black);
+      padding-block: 4.5rem;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .section-dark {
+      background-color: var(--charcoal);
+      color: var(--ink-on-dark);
+      padding-block: 4.5rem;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      align-items: end;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.85rem, 3.6vw, 3rem);
+    }
+
+    .section-intro {
+      font-size: 1rem;
+      max-width: 52ch;
+      line-height: 1.65;
+    }
+
+    .section-light .section-intro {
+      color: var(--ink-secondary);
+    }
+
+    .section-dark .section-intro {
+      color: var(--ink-on-dark-muted);
+    }
+
+    /* Bento Showcase Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .bento-tile {
+      position: relative;
+      border-radius: var(--radius-tile);
+      border: 1px solid var(--hairline-light);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: var(--stone-card);
+    }
+
+    .bento-tile-pad {
+      padding: 1.75rem;
+    }
+
+    .bento-tile--dark {
+      background-color: var(--charcoal);
+      color: var(--ink-on-dark);
+      border-color: var(--charcoal);
+    }
+
+    .bento-tile--saffron {
+      background-color: var(--saffron);
+      color: var(--ink-black);
+      border-color: var(--ink-black);
+    }
+
+    .bento-kicker {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      display: inline-block;
+    }
+
+    .bento-tile--dark .bento-kicker {
+      color: var(--saffron);
+    }
+
+    .bento-tile--light .bento-kicker {
+      color: var(--ink-secondary);
+    }
+
+    .bento-tile--saffron .bento-kicker {
+      color: var(--ink-black);
+    }
+
+    .bento-metric {
+      font-family: var(--font-display);
+      font-size: clamp(2.75rem, 5vw, 4rem);
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--saffron);
+      margin-bottom: 0.75rem;
+    }
+
+    .bento-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2vw, 1.55rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .bento-copy {
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    .bento-tile--light .bento-copy {
+      color: var(--ink-secondary);
+    }
+
+    .bento-tile--dark .bento-copy {
+      color: var(--ink-on-dark-muted);
+    }
+
+    .bento-tile--saffron .bento-copy {
+      color: var(--ink-black);
+    }
+
+    .bento-feature-photo {
+      min-height: 360px;
+      background-color: var(--charcoal);
+    }
+
+    .bento-feature-photo .media-frame {
+      position: absolute;
+      inset: 0;
+    }
+
+    .bento-photo-overlay {
+      position: relative;
+      z-index: 2;
+      margin-top: auto;
+      padding: 1.5rem 1.75rem;
+      background: linear-gradient(180deg, rgba(28, 25, 23, 0) 0%, rgba(28, 25, 23, 0.88) 42%, rgba(28, 25, 23, 0.96) 100%);
+      color: var(--ink-on-dark);
+      border-top: 1px solid rgba(245, 245, 244, 0.12);
+    }
+
+    .bento-photo-square {
+      min-height: 280px;
+    }
+
+    .bento-photo-square .media-frame {
+      position: absolute;
+      inset: 0;
+    }
+
+    .bento-tag {
+      position: relative;
+      z-index: 2;
+      align-self: flex-start;
+      margin: 1.25rem;
+      padding: 0.4rem 0.75rem;
+      background-color: var(--charcoal);
+      color: var(--ink-on-dark);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-sharp);
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .bento-split-tile {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .bento-split-media {
+      min-height: 220px;
+    }
+
+    .bento-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--hairline-light);
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .bento-tile--dark .bento-meta-row {
+      border-top-color: var(--hairline-dark);
+      color: var(--ink-on-dark);
+    }
+
+    .bento-tile--saffron .bento-meta-row {
+      border-top-color: rgba(0, 0, 0, 0.22);
+    }
+
+    /* Interactive Tabs Section (Stewardship Pillars) */
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      padding-bottom: 1.25rem;
+    }
+
+    .tab-btn {
+      padding: 0.75rem 1.25rem;
+      background-color: var(--charcoal-elevated);
+      color: var(--ink-on-dark-muted);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-sharp);
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--ink-on-dark);
+      border-color: var(--saffron);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--saffron);
+      color: var(--ink-black);
+      border-color: var(--saffron);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.is-active {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .stewardship-card {
+      background-color: var(--charcoal-elevated);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-tile);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.75rem;
+    }
+
+    .stewardship-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .stewardship-list li {
+      display: grid;
+      grid-template-columns: 2.25rem 1fr;
+      gap: 0.75rem;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      align-items: baseline;
+    }
+
+    .stewardship-num {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--saffron);
+    }
+
+    .stewardship-list strong {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--ink-on-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .stewardship-list span {
+      font-size: 0.925rem;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .stewardship-visual {
+      border-radius: var(--radius-tile);
+      border: 1px solid var(--hairline-dark);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--charcoal-elevated);
+    }
+
+    .stewardship-visual .media-frame {
+      flex: 1;
+      min-height: 280px;
+    }
+
+    .stewardship-caption {
+      padding: 1rem 1.25rem;
+      border-top: 1px solid var(--hairline-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.825rem;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .stewardship-caption strong {
+      font-family: var(--font-display);
+      color: var(--ink-on-dark);
+      font-weight: 600;
+    }
+
+    /* Governance & Accordion Section */
+    .governance-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .governance-summary {
+      background-color: var(--stone-card);
+      border: 1px solid var(--hairline-light);
+      border-radius: var(--radius-tile);
+      padding: 1.75rem;
+    }
+
+    .profile-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.25rem;
+    }
+
+    .profile-table tr {
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .profile-table th,
+    .profile-table td {
+      padding-block: 0.8rem;
+      text-align: left;
+      font-size: 0.9rem;
+      vertical-align: top;
+    }
+
+    .profile-table th {
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--ink-secondary);
+      width: 42%;
+      padding-right: 1rem;
+    }
+
+    .profile-table td {
+      color: var(--ink-black);
+      font-weight: 500;
+    }
+
+    .accordion-list {
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 1.35rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      cursor: pointer;
+      color: var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .accordion-trigger:hover {
+      color: var(--saffron-hover);
+    }
+
+    .accordion-icon {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--hairline-light);
+      border-radius: var(--radius-sharp);
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+      line-height: 1;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.25s ease;
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      background-color: var(--saffron);
+      border-color: var(--saffron);
+      color: var(--ink-black);
+      transform: rotate(45deg);
+    }
+
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s var(--ease-editorial);
+    }
+
+    .accordion-content.is-open {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    .accordion-inner p {
+      padding-bottom: 1.4rem;
+      color: var(--ink-secondary);
+      font-size: 0.96rem;
+      line-height: 1.7;
+      max-width: 64ch;
+    }
+
+    /* Correspondence & Utility Bento */
+    .correspondence-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .office-panel,
+    .brief-panel {
+      background-color: var(--charcoal-elevated);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-tile);
+      padding: 2rem;
+    }
+
+    .address-block {
+      margin-block: 1.5rem;
+      padding: 1.35rem;
+      background-color: var(--charcoal);
+      border: 1px solid var(--hairline-dark);
+      border-left: 3px solid var(--saffron);
+      border-radius: var(--radius-sharp);
+      font-style: normal;
+      line-height: 1.8;
+      color: var(--ink-on-dark);
+    }
+
+    .address-block strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .office-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .status-note {
+      font-size: 0.85rem;
+      color: var(--saffron);
+      min-height: 1.25rem;
+      margin-top: 0.75rem;
+      font-family: var(--font-display);
+    }
+
+    /* Written Brief Builder */
+    .brief-form {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-field label {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      background-color: var(--charcoal);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-sharp);
+      color: var(--ink-on-dark);
+      font-size: 0.925rem;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--saffron);
+    }
+
+    .letter-output {
+      display: none;
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      background-color: var(--stone);
+      color: var(--ink-black);
+      border-radius: var(--radius-sharp);
+      border: 1px solid var(--ink-black);
+    }
+
+    .letter-output.is-visible {
+      display: block;
+    }
+
+    .letter-pre {
+      white-space: pre-wrap;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+    }
+
+    .letter-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--charcoal);
+      color: var(--ink-on-dark-muted);
+      padding-block: 3rem 2.5rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      color: var(--ink-on-dark-muted);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--saffron);
+    }
+
+    .footer-legal {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: #8C857E;
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s var(--ease-editorial), transform 0.65s var(--ease-editorial);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 720px) {
+      .container {
+        padding-inline: 2rem;
+      }
+
+      .bento-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+
+      .tile-span-hero {
+        grid-column: span 6;
+        min-height: 400px;
+      }
+
+      .tile-span-half {
+        grid-column: span 3;
+      }
+
+      .tile-span-third {
+        grid-column: span 3;
+      }
+
+      .tile-span-wide {
+        grid-column: span 6;
+      }
+
+      .bento-split-tile {
+        grid-template-columns: 5fr 7fr;
+      }
+
+      .brief-form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .footer-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-bar {
+        grid-template-columns: 1fr auto 1fr;
+        min-height: 80px;
+      }
+
+      .nav-links-desktop {
+        display: flex;
+      }
+
+      .brand-wordmark {
+        justify-self: center;
+        font-size: 1rem;
+      }
+
+      .nav-cta-desktop {
+        display: inline-flex;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+
+      .mobile-drawer {
+        display: none !important;
+      }
+
+      .hero-section {
+        padding-block: 4.5rem 5.5rem;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 3.5rem;
+      }
+
+      .section-light,
+      .section-dark {
+        padding-block: 5.75rem;
+      }
+
+      .section-header-split {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 2.5rem;
+      }
+
+      /* 12-Column Asymmetric Bento Showcase */
+      .bento-grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 1.125rem;
+      }
+
+      .tile-a {
+        grid-column: span 7;
+        grid-row: span 2;
+        min-height: 500px;
+      }
+
+      .tile-b {
+        grid-column: span 5;
+      }
+
+      .tile-c {
+        grid-column: span 5;
+      }
+
+      .tile-d {
+        grid-column: span 4;
+      }
+
+      .tile-e {
+        grid-column: span 4;
+        min-height: 300px;
+      }
+
+      .tile-f {
+        grid-column: span 4;
+      }
+
+      .tile-g {
+        grid-column: span 5;
+      }
+
+      .tile-h {
+        grid-column: span 7;
+      }
+
+      .tab-panel.is-active {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 1.5rem;
+      }
+
+      .governance-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 3.5rem;
+      }
+
+      .correspondence-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 1.5rem;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .media-frame img,
+      .accordion-content,
+      .accordion-icon,
+      .btn {
+        transition: none;
+      }
+      .media-frame:hover img {
+        transform: none;
+      }
+    }
+
+    /* Print Support for Correspondence Sheet */
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+      .site-header,
+      .hero-section,
+      #mandate,
+      #stewardship,
+      #governance,
+      .office-panel,
+      .brief-form,
+      .letter-actions,
+      .site-footer,
+      .section-header {
+        display: none !important;
+      }
+      #correspondence {
+        background: #FFFFFF;
+        padding: 0;
+        border: none;
+      }
+      .brief-panel {
+        background: #FFFFFF;
+        border: none;
+        padding: 0;
+      }
+      .letter-output {
+        display: block !important;
+        border: none;
+        padding: 0;
+        background: #FFFFFF;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Split Navigation Bar: Links Left, Wordmark Centred, Single CTA Right -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Primary navigation">
+        <ul class="nav-links-desktop">
+          <li><a href="#mandate">Mandate</a></li>
+          <li><a href="#stewardship">Stewardship</a></li>
+          <li><a href="#governance">Governance</a></li>
+        </ul>
+
+        <a href="#top" class="brand-wordmark" aria-label="Property Holdings Ltd Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Property Holdings</span>
+        </a>
+
+        <div class="nav-cta-wrap">
+          <a href="#correspondence" class="btn btn-primary nav-cta-desktop">Correspondence</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="mobileMenuBtn"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="container">
+        <ul>
+          <li><a href="#mandate" class="mobile-link">Mandate</a></li>
+          <li><a href="#stewardship" class="mobile-link">Stewardship</a></li>
+          <li><a href="#governance" class="mobile-link">Governance</a></li>
+          <li><a href="#correspondence" class="mobile-link">Correspondence</a></li>
+        </ul>
+        <a href="#correspondence" class="btn btn-primary" style="width: 100%;">Prepare Written Enquiry</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Asymmetric Collage Hero -->
+    <section id="top" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">York, North Yorkshire · Property Holding</span>
+            <h1 class="display-title hero-headline">
+              Stewardship of Enduring Property Assets in <span>York.</span>
+            </h1>
+            <p class="hero-lead">
+              Property Holdings Ltd is a private limited property holding company headquartered in York. We focus on the disciplined acquisition, long-term retention, and careful physical stewardship of freehold and leasehold real estate.
+            </p>
+            <div class="hero-actions">
+              <a href="#correspondence" class="btn btn-primary">
+                <span>Direct Correspondence</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <a href="#mandate" class="btn btn-outline-dark">Explore Holding Mandate</a>
+            </div>
+
+            <div class="hero-facts" aria-label="Company summary facts">
+              <div>
+                <span class="hero-fact-label">Base of Operations</span>
+                <span class="hero-fact-value">York, UK</span>
+              </div>
+              <div>
+                <span class="hero-fact-label">Incorporated</span>
+                <span class="hero-fact-value">November 2009</span>
+              </div>
+              <div>
+                <span class="hero-fact-label">Corporate Form</span>
+                <span class="hero-fact-value">Private Limited</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two Staggered Overlapping Portrait Photographs -->
+          <div class="hero-collage" aria-label="Architectural photography collage">
+            <div class="media-frame collage-primary">
+              <img
+                src="https://images.unsplash.com/photo-1764416166527-2081e20fe47c?auto=format&fit=crop&w=1000&q=85"
+                alt="Traditional Georgian townhouses with brick facades and wrought-iron railings in the United Kingdom"
+                width="900"
+                height="1200"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="media-frame collage-secondary">
+              <img
+                src="https://images.unsplash.com/photo-1759738665850-3c465b3caebf?auto=format&fit=crop&w=1000&q=85"
+                alt="Historic York streetscape lined with brick buildings leading toward York Minster"
+                width="900"
+                height="1200"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="collage-caption">York Architectural Heritage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Showcase Section -->
+    <section id="mandate" class="section-light">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Holding Mandate</span>
+            <h2 class="display-title section-title" style="margin-top: 0.75rem;">
+              Patient ownership built for architectural longevity.
+            </h2>
+          </div>
+          <p class="section-intro">
+            As a privately held property company, our decisions are guided by structural quality, title clarity, and the enduring utility of each building within its Yorkshire neighbourhood.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Tile A: Primary Feature Visual (7 cols, 2 rows) -->
+          <article class="bento-tile bento-feature-photo tile-span-hero tile-a reveal">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1707136118979-a160cb966d12?auto=format&fit=crop&w=1400&q=80"
+                alt="Historic red brick buildings along a street in York with York Minster stone towers behind"
+                loading="lazy"
+                width="1400"
+                height="1000"
+              >
+            </div>
+            <div class="bento-photo-overlay">
+              <span class="bento-kicker" style="color: var(--saffron);">Regional Anchor</span>
+              <h3 class="bento-heading" style="color: var(--ink-on-dark);">
+                Rooted in the historic civic fabric of York
+              </h3>
+              <p class="bento-copy" style="color: var(--ink-on-dark-muted); max-width: 48ch;">
+                Operating from our York office, we maintain close familiarity with local planning frameworks, conservation standards, and neighbourhood demand across North Yorkshire.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tile B: Factual Standing Metric (5 cols) -->
+          <article class="bento-tile bento-tile--dark bento-tile-pad tile-span-half tile-b reveal">
+            <div>
+              <span class="bento-kicker">Corporate Continuity</span>
+              <div class="bento-metric">2009</div>
+              <h3 class="bento-heading">Incorporated in England and Wales</h3>
+              <p class="bento-copy">
+                Established on 30 November 2009 as a private limited company dedicated to property holding, maintaining consistent stewardship across shifting market cycles.
+              </p>
+            </div>
+            <div class="bento-meta-row">
+              <span>Status: Active</span>
+              <span style="color: var(--saffron);">England &amp; Wales</span>
+            </div>
+          </article>
+
+          <!-- Tile C: Freehold & Leasehold Interests (5 cols) -->
+          <article class="bento-tile bento-tile--light bento-tile-pad tile-span-half tile-c reveal">
+            <div>
+              <span class="bento-kicker">Tenure Discipline</span>
+              <h3 class="bento-heading">Freehold and Long-Leasehold Retention</h3>
+              <p class="bento-copy">
+                We prioritise clear, unencumbered titles and well-structured leasehold interests, ensuring covenants, boundaries, and statutory obligations are managed with precision.
+              </p>
+            </div>
+            <div class="bento-meta-row">
+              <span>Direct Title Oversight</span>
+              <span>HM Land Registry Aligned</span>
+            </div>
+          </article>
+
+          <!-- Tile D: Saffron Accent Governance CTA (4 cols) -->
+          <article class="bento-tile bento-tile--saffron bento-tile-pad tile-span-third tile-d reveal">
+            <div>
+              <span class="bento-kicker">Direct Principal Leadership</span>
+              <h3 class="bento-heading">Unmediated decision making</h3>
+              <p class="bento-copy">
+                Under the directorship of George Fictum, enquiries from land agents, solicitors, and private vendors are assessed directly without committee delays.
+              </p>
+            </div>
+            <div style="margin-top: 1.5rem;">
+              <a href="#governance" class="btn btn-solid-black" style="width: 100%;">
+                <span>View Governance Profile</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tile E: Traditional Brick Architecture Visual (4 cols) -->
+          <article class="bento-tile bento-photo-square tile-span-third tile-e reveal">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1764416166529-99edb0e405a6?auto=format&fit=crop&w=1000&q=80"
+                alt="Traditional British brick townhouse entrance with painted timber sash windows and black door"
+                loading="lazy"
+                width="1000"
+                height="1000"
+              >
+            </div>
+            <span class="bento-tag">Period Masonry &amp; Character</span>
+          </article>
+
+          <!-- Tile F: Fabric Preservation (4 cols) -->
+          <article class="bento-tile bento-tile--light bento-tile-pad tile-span-third tile-f reveal">
+            <div>
+              <span class="bento-kicker">Physical Care</span>
+              <h3 class="bento-heading">Fabric-First Maintenance</h3>
+              <p class="bento-copy">
+                Long-term value depends on dry roofs, sound masonry, and timely maintenance. We favour preventative building care over reactive patchwork.
+              </p>
+            </div>
+            <div class="bento-meta-row">
+              <span>Lifecycle Planning</span>
+              <span>Yorkshire Stock</span>
+            </div>
+          </article>
+
+          <!-- Tile G: Capital Horizon (5 cols) -->
+          <article class="bento-tile bento-tile--dark bento-tile-pad tile-span-half tile-g reveal">
+            <div>
+              <span class="bento-kicker">Holding Horizon</span>
+              <h3 class="bento-heading">Private Capital, Measured Pace</h3>
+              <p class="bento-copy">
+                Operating independently of short-term institutional exit schedules allows Property Holdings Ltd to retain well-located buildings for the long term and undertake thoughtful improvements at the right moment.
+              </p>
+            </div>
+            <div class="bento-meta-row">
+              <span>Private Limited Structure</span>
+              <span style="color: var(--saffron);">Long-Term Focus</span>
+            </div>
+          </article>
+
+          <!-- Tile H: Wide Split Commercial & Mixed-Use Tile (7 cols) -->
+          <article class="bento-tile bento-tile--light bento-split-tile tile-span-wide tile-h reveal">
+            <div class="media-frame bento-split-media">
+              <img
+                src="https://images.unsplash.com/photo-1789302218472-017c9feaac3a?auto=format&fit=crop&w=1100&q=80"
+                alt="Modern architectural facade featuring structured concrete grid and warm beige stone cladding panels"
+                loading="lazy"
+                width="1100"
+                height="900"
+              >
+            </div>
+            <div class="bento-tile-pad" style="display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="bento-kicker">Asset Scope</span>
+                <h3 class="bento-heading">Adaptable Urban Premises</h3>
+                <p class="bento-copy">
+                  Whether assessing traditional residential terraces or contemporary stone and brick mixed-use premises, our emphasis remains on proportion, natural light, and durable construction that stands the test of time.
+                </p>
+              </div>
+              <div class="bento-meta-row">
+                <span>Residential &amp; Commercial</span>
+                <a href="#correspondence" style="color: var(--saffron-hover);">Submit Particulars &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stewardship Perspectives (Interactive Tabs) -->
+    <section id="stewardship" class="section-dark">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow" style="color: var(--saffron);">Operating Principles</span>
+            <h2 class="display-title section-title" style="margin-top: 0.75rem;">
+              How we evaluate, hold, and care for property.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Select a focus area below to review the standards guiding Property Holdings Ltd across acquisition appraisal, building upkeep, and long-horizon asset management.
+          </p>
+        </div>
+
+        <div class="tabs-nav reveal" role="tablist" aria-label="Stewardship principles">
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-acquisition"
+            aria-selected="true"
+            aria-controls="panel-acquisition"
+          >
+            01 · Acquisition Discipline
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-fabric"
+            aria-selected="false"
+            aria-controls="panel-fabric"
+          >
+            02 · Building Fabric &amp; Compliance
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-horizon"
+            aria-selected="false"
+            aria-controls="panel-horizon"
+          >
+            03 · Long-Term Retention
+          </button>
+        </div>
+
+        <!-- Panel 1 -->
+        <div class="tab-panel is-active" role="tabpanel" id="panel-acquisition" aria-labelledby="tab-acquisition">
+          <div class="stewardship-card">
+            <div>
+              <span class="bento-kicker" style="color: var(--saffron);">01 · Acquisition Discipline</span>
+              <h3 class="display-title" style="font-size: 1.75rem; margin-bottom: 0.75rem;">
+                Selective appraisal anchored in fundamentals
+              </h3>
+              <p style="color: var(--ink-on-dark-muted); font-size: 0.96rem;">
+                Every prospective holding is examined on its intrinsic physical and legal merits rather than speculative short-term projections.
+              </p>
+            </div>
+            <ul class="stewardship-list">
+              <li>
+                <span class="stewardship-num">A1</span>
+                <div>
+                  <strong>Location &amp; Connectivity</strong>
+                  <span>Established streets in York and accessible North Yorkshire centres with sustained local demand.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">A2</span>
+                <div>
+                  <strong>Title &amp; Legal Clarity</strong>
+                  <span>Thorough legal due diligence on freehold covenants, rights of way, and planning history before exchange.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">A3</span>
+                <div>
+                  <strong>Structural Soundness</strong>
+                  <span>Independent survey review of foundations, roofing, damp control, and core building services.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="stewardship-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1777886825478-c62b3b5f59ca?auto=format&fit=crop&w=1200&q=80"
+                alt="Row of traditional stone townhouses lining a quiet historic British street"
+                loading="lazy"
+                width="1200"
+                height="900"
+              >
+            </div>
+            <div class="stewardship-caption">
+              <strong>Established Streetscapes</strong>
+              <span>Enduring residential &amp; mixed-use character</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2 -->
+        <div class="tab-panel" role="tabpanel" id="panel-fabric" aria-labelledby="tab-fabric">
+          <div class="stewardship-card">
+            <div>
+              <span class="bento-kicker" style="color: var(--saffron);">02 · Building Fabric &amp; Compliance</span>
+              <h3 class="display-title" style="font-size: 1.75rem; margin-bottom: 0.75rem;">
+                Methodical maintenance and statutory diligence
+              </h3>
+              <p style="color: var(--ink-on-dark-muted); font-size: 0.96rem;">
+                Responsible property holding requires consistent attention to building performance, health and safety duties, and architectural sympathy.
+              </p>
+            </div>
+            <ul class="stewardship-list">
+              <li>
+                <span class="stewardship-num">B1</span>
+                <div>
+                  <strong>Preventative Upkeep</strong>
+                  <span>Scheduled inspections of rainwater goods, brickwork pointing, joinery, and roofing to prevent costly deterioration.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">B2</span>
+                <div>
+                  <strong>Regulatory Compliance</strong>
+                  <span>Maintaining up-to-date statutory documentation, energy performance records, and safety inspections across held assets.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">B3</span>
+                <div>
+                  <strong>Respectful Refurbishment</strong>
+                  <span>Working with qualified trades and surveyors to specify durable materials appropriate to the age of each structure.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="stewardship-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1723135724395-e1b19b813386?auto=format&fit=crop&w=1200&q=80"
+                alt="Historic Georgian brick terraced buildings with well-kept timber shutters and window frames"
+                loading="lazy"
+                width="1200"
+                height="900"
+              >
+            </div>
+            <div class="stewardship-caption">
+              <strong>Heritage Detailing</strong>
+              <span>Sympathetic upkeep of traditional elevations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3 -->
+        <div class="tab-panel" role="tabpanel" id="panel-horizon" aria-labelledby="tab-horizon">
+          <div class="stewardship-card">
+            <div>
+              <span class="bento-kicker" style="color: var(--saffron);">03 · Long-Term Retention</span>
+              <h3 class="display-title" style="font-size: 1.75rem; margin-bottom: 0.75rem;">
+                Stewardship measured in decades, not quarters
+              </h3>
+              <p style="color: var(--ink-on-dark-muted); font-size: 0.96rem;">
+                As a closely held Yorkshire property holding company, we prioritise resilience and balance-sheet prudence over rapid turnover.
+              </p>
+            </div>
+            <ul class="stewardship-list">
+              <li>
+                <span class="stewardship-num">C1</span>
+                <div>
+                  <strong>Conservative Financial Posture</strong>
+                  <span>Prudent reserve management so capital expenditure can be funded reliably across economic cycles.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">C2</span>
+                <div>
+                  <strong>Clear Counterparty Relations</strong>
+                  <span>Straightforward written communication with solicitors, chartered surveyors, local authorities, and occupiers.</span>
+                </div>
+              </li>
+              <li>
+                <span class="stewardship-num">C3</span>
+                <div>
+                  <strong>Continuity of Ownership</strong>
+                  <span>Retaining quality buildings with sound fundamentals rather than trading into short-lived market volatility.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="stewardship-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1793646295329-15b7bca1b9c0?auto=format&fit=crop&w=1200&q=80"
+                alt="Contemporary building exterior clad in alternating bands of warm beige stone and dark brown architectural tiles"
+                loading="lazy"
+                width="1200"
+                height="900"
+              >
+            </div>
+            <div class="stewardship-caption">
+              <strong>Structural Permanence</strong>
+              <span>Materials chosen for multi-decade resilience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance & FAQ Accordion Section -->
+    <section id="governance" class="section-light">
+      <div class="container">
+        <div class="governance-grid">
+          <div class="reveal">
+            <span class="eyebrow">Corporate Governance</span>
+            <h2 class="display-title section-title" style="margin-top: 0.75rem; margin-bottom: 1rem;">
+              Clear structure and direct accountability.
+            </h2>
+            <p class="section-intro" style="margin-bottom: 1.75rem;">
+              Property Holdings Ltd maintains transparent corporate standing in England and Wales, operating from York under direct director oversight.
+            </p>
+
+            <div class="governance-summary">
+              <span class="bento-kicker" style="color: var(--ink-secondary); margin-bottom: 0;">Company Profile</span>
+              <table class="profile-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Legal Name</th>
+                    <td>Property Holdings Ltd</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Structure</th>
+                    <td>Private limited company</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Principal Activity</th>
+                    <td>Property holding</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Director</th>
+                    <td>George Fictum</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">York Office</th>
+                    <td>3 Mockingbird Court, York, ZZ5 1JK</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow" style="margin-bottom: 1rem;">Counterparty Questions</span>
+            <div class="accordion-list" id="governanceAccordion">
+              <div class="accordion-item">
+                <h3>
+                  <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1">
+                    <span>What is the principal activity of Property Holdings Ltd?</span>
+                    <span class="accordion-icon" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="accordion-content is-open" id="faq-1">
+                  <div class="accordion-inner">
+                    <p>
+                      Property Holdings Ltd operates as a UK private limited company dedicated to property holding. Its focus is the long-term ownership, legal oversight, and careful stewardship of real estate assets rather than speculative short-term brokerage.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3>
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
+                    <span>How can land agents or vendors introduce a property opportunity?</span>
+                    <span class="accordion-icon" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="accordion-content" id="faq-2">
+                  <div class="accordion-inner">
+                    <p>
+                      Agents, solicitors, and private owners wishing to introduce freehold or long-leasehold opportunities in York or North Yorkshire are welcome to send concise written particulars, including tenure summary and location details, to our York office for the attention of the Director.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3>
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
+                    <span>How is the company governed and represented?</span>
+                    <span class="accordion-icon" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="accordion-content" id="faq-3">
+                  <div class="accordion-inner">
+                    <p>
+                      The company is incorporated in England and Wales as a private limited company under the directorship of George Fictum. All formal engagements, legal instructions, and holding decisions are conducted directly on behalf of Property Holdings Ltd.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3>
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4">
+                    <span>Where should statutory notices and formal correspondence be sent?</span>
+                    <span class="accordion-icon" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="accordion-content" id="faq-4">
+                  <div class="accordion-inner">
+                    <p>
+                      All formal notices, professional enquiries, and written proposals should be posted to Property Holdings Ltd at 3 Mockingbird Court, York, ZZ5 1JK. You may use the correspondence tool below to format a clean written cover sheet before printing or posting.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Correspondence & Written Brief Builder Section -->
+    <section id="correspondence" class="section-dark">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow" style="color: var(--saffron);">Written Correspondence</span>
+            <h2 class="display-title section-title" style="margin-top: 0.75rem;">
+              Contact our York office directly.
+            </h2>
+          </div>
+          <p class="section-intro">
+            We handle all formal property introductions, professional matters, and statutory correspondence in writing through our York office.
+          </p>
+        </div>
+
+        <div class="correspondence-grid">
+          <!-- Left Bento Tile: York Office Postal Card -->
+          <div class="office-panel reveal">
+            <span class="bento-kicker" style="color: var(--saffron);">York Office Address</span>
+            <h3 class="display-title" style="font-size: 1.5rem; margin-bottom: 0.5rem;">
+              Postal &amp; Formal Notices
+            </h3>
+            <p style="color: var(--ink-on-dark-muted); font-size: 0.94rem;">
+              Please mark all envelopes clearly for the attention of the Director to ensure prompt internal handling.
+            </p>
+
+            <address class="address-block" id="postalAddressBlock">
+              <strong>Property Holdings Ltd</strong>
+              For the attention of George Fictum, Director<br>
+              3 Mockingbird Court<br>
+              York<br>
+              ZZ5 1JK<br>
+              United Kingdom
+            </address>
+
+            <div class="office-actions">
+              <button type="button" class="btn btn-primary" id="copyAddressBtn">
+                Copy Postal Address
+              </button>
+            </div>
+            <p class="status-note" id="copyAddressStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Right Bento Tile: Genuine Client-Side Written Brief Formatter -->
+          <div class="brief-panel reveal">
+            <span class="bento-kicker" style="color: var(--saffron);">Correspondence Utility</span>
+            <h3 class="display-title" style="font-size: 1.5rem; margin-bottom: 0.5rem;">
+              Prepare a Written Enquiry Sheet
+            </h3>
+            <p style="color: var(--ink-on-dark-muted); font-size: 0.94rem;">
+              Draft a structured British business letter addressed to our York office. Your details remain entirely in your browser for copying or printing.
+            </p>
+
+            <form class="brief-form" id="briefBuilderForm">
+              <div class="brief-form-row">
+                <div class="form-field">
+                  <label for="senderName">Your Name</label>
+                  <input type="text" id="senderName" name="senderName" placeholder="e.g. Alistair Reid" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                  <label for="senderOrg">Organisation (Optional)</label>
+                  <input type="text" id="senderOrg" name="senderOrg" placeholder="e.g. Chartered Surveyors / Solicitors" autocomplete="organization">
+                </div>
+              </div>
+
+              <div class="brief-form-row">
+                <div class="form-field">
+                  <label for="enquirySubject">Subject Matter</label>
+                  <select id="enquirySubject" name="enquirySubject">
+                    <option value="Property Introduction (Freehold / Leasehold)">Property Introduction (Freehold / Leasehold)</option>
+                    <option value="Asset &amp; Property Management Matter">Asset &amp; Property Management Matter</option>
+                    <option value="Legal or Professional Correspondence">Legal or Professional Correspondence</option>
+                    <option value="General Company Enquiry">General Company Enquiry</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="returnContact">Your Return Postal Address or Reference</label>
+                  <input type="text" id="returnContact" name="returnContact" placeholder="e.g. 14 Parliament Street, York">
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="enquirySummary">Brief Summary of Particulars</label>
+                <textarea id="enquirySummary" name="enquirySummary" rows="3" placeholder="Summarise the property location, tenure, or nature of your correspondence..." required></textarea>
+              </div>
+
+              <div>
+                <button type="submit" class="btn btn-primary">Generate Formatted Letter</button>
+              </div>
+            </form>
+
+            <div class="letter-output" id="letterOutput" aria-live="polite">
+              <div class="letter-pre" id="letterPreviewText"></div>
+              <div class="letter-actions">
+                <button type="button" class="btn btn-solid-black" id="copyLetterBtn">Copy Letter Text</button>
+                <button type="button" class="btn btn-outline-light" id="printLetterBtn">Print Sheet</button>
+              </div>
+              <p class="status-note" id="letterStatus" style="color: var(--ink-black); margin-top: 0.5rem;" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Discreet Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand-wordmark" style="justify-self: start;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Property Holdings</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="#mandate">Mandate</a></li>
+          <li><a href="#stewardship">Stewardship</a></li>
+          <li><a href="#governance">Governance</a></li>
+          <li><a href="#correspondence">Correspondence</a></li>
+          <li><a href="#top">Back to Top &uarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <p>
+          Property Holdings Ltd. Private limited company registered in England and Wales. Company number: DUMMY011. Incorporated: 30 November 2009.
+        </p>
+        <p>
+          Registered office: 3 Mockingbird Court, York, ZZ5 1JK. Director: George Fictum. Principal activity: Property holding.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Mobile Navigation Drawer */
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+          mobileDrawer.classList.toggle('is-open', !isExpanded);
+        });
+
+        mobileDrawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            mobileDrawer.classList.remove('is-open');
+          });
+        });
+      }
+
+      /* 2. Scroll Reveal Observer */
+      const revealEls = document.querySelectorAll('.reveal');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+        );
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      /* 3. Stewardship Tabs with Keyboard Support */
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(selectedBtn) {
+        tabButtons.forEach(function (btn) {
+          const isSelected = btn === selectedBtn;
+          btn.setAttribute('aria-selected', String(isSelected));
+        });
+        tabPanels.forEach(function (panel) {
+          const matches = panel.id === selectedBtn.getAttribute('aria-controls');
+          panel.classList.toggle('is-active', matches);
+        });
+      }
+
+      tabButtons.forEach(function (btn, index) {
+        btn.addEventListener('click', function () {
+          activateTab(btn);
+        });
+
+        btn.addEventListener('keydown', function (event) {
+          if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            const nextBtn = tabButtons[(index + 1) % tabButtons.length];
+            nextBtn.focus();
+            activateTab(nextBtn);
+          } else if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            const prevBtn = tabButtons[(index - 1 + tabButtons.length) % tabButtons.length];
+            prevBtn.focus();
+            activateTab(prevBtn);
+          }
+        });
+      });
+
+      /* 4. Governance Accordion */
+      const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+      accordionTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          const targetId = trigger.getAttribute('aria-controls');
+          const targetContent = document.getElementById(targetId);
+
+          accordionTriggers.forEach(function (other) {
+            if (other !== trigger) {
+              other.setAttribute('aria-expanded', 'false');
+              const otherPanel = document.getElementById(other.getAttribute('aria-controls'));
+              if (otherPanel) otherPanel.classList.remove('is-open');
+            }
+          });
+
+          trigger.setAttribute('aria-expanded', String(!expanded));
+          if (targetContent) {
+            targetContent.classList.toggle('is-open', !expanded);
+          }
+        });
+      });
+
+      /* 5. Copy Postal Address Helper */
+      function copyTextToClipboard(text, statusEl, successMessage) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            statusEl.textContent = successMessage;
+          }).catch(function () {
+            fallbackCopy(text, statusEl, successMessage);
+          });
+        } else {
+          fallbackCopy(text, statusEl, successMessage);
+        }
+      }
+
+      function fallbackCopy(text, statusEl, successMessage) {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'absolute';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        try {
+          document.execCommand('copy');
+          statusEl.textContent = successMessage;
+        } catch (err) {
+          statusEl.textContent = 'Please select and copy the text manually.';
+        }
+        document.body.removeChild(tempArea);
+      }
+
+      const copyAddressBtn = document.getElementById('copyAddressBtn');
+      const copyAddressStatus = document.getElementById('copyAddressStatus');
+
+      if (copyAddressBtn && copyAddressStatus) {
+        copyAddressBtn.addEventListener('click', function () {
+          const postalText = [
+            'Property Holdings Ltd',
+            'For the attention of George Fictum, Director',
+            '3 Mockingbird Court',
+            'York',
+            'ZZ5 1JK',
+            'United Kingdom'
+          ].join('\n');
+
+          copyTextToClipboard(postalText, copyAddressStatus, 'York office postal address copied to clipboard.');
+        });
+      }
+
+      /* 6. Client-Side Written Enquiry Letter Formatter */
+      const briefForm = document.getElementById('briefBuilderForm');
+      const letterOutput = document.getElementById('letterOutput');
+      const letterPreviewText = document.getElementById('letterPreviewText');
+      const copyLetterBtn = document.getElementById('copyLetterBtn');
+      const printLetterBtn = document.getElementById('printLetterBtn');
+      const letterStatus = document.getElementById('letterStatus');
+
+      if (briefForm && letterOutput && letterPreviewText) {
+        briefForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const senderName = document.getElementById('senderName').value.trim();
+          const senderOrg = document.getElementById('senderOrg').value.trim();
+          const subject = document.getElementById('enquirySubject').value;
+          const returnContact = document.getElementById('returnContact').value.trim();
+          const summary = document.getElementById('enquirySummary').value.trim();
+
+          const formattedDate = new Intl.DateTimeFormat('en-GB', {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric'
+          }).format(new Date());
+
+          const senderLines = [senderName];
+          if (senderOrg) senderLines.push(senderOrg);
+          if (returnContact) senderLines.push(returnContact);
+
+          const letterBody = [
+            'Date: ' + formattedDate,
+            '',
+            'To:',
+            'George Fictum, Director',
+            'Property Holdings Ltd',
+            '3 Mockingbird Court',
+            'York, ZZ5 1JK',
+            '',
+            'Subject: ' + subject,
+            '',
+            'Dear Mr Fictum,',
+            '',
+            summary,
+            '',
+            'Yours sincerely,',
+            '',
+            senderLines.join('\n')
+          ].join('\n');
+
+          letterPreviewText.textContent = letterBody;
+          letterOutput.classList.add('is-visible');
+          letterStatus.textContent = 'Formatted letter ready to copy or print for posting.';
+          letterOutput.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'nearest' });
+        });
+      }
+
+      if (copyLetterBtn && letterPreviewText && letterStatus) {
+        copyLetterBtn.addEventListener('click', function () {
+          copyTextToClipboard(
+            letterPreviewText.textContent,
+            letterStatus,
+            'Formatted correspondence text copied to clipboard.'
+          );
+        });
+      }
+
+      if (printLetterBtn) {
+        printLetterBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

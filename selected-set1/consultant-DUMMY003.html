@@ -1,0 +1,2719 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Georgina Lansdale Consulting Limited | Independent Business &amp; Management Advisory</title>
+  <meta name="description" content="Georgina Lansdale Consulting Limited is a Leeds-registered private limited company providing independent management consulting, strategic clarity, and operational advisory.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #1C1917;
+      --charcoal-soft: #292524;
+      --saffron: #F59E0B;
+      --saffron-deep: #D97706;
+      --cream: #F5F5F4;
+      --cream-warm: #E7E5E4;
+      --ink: #000000;
+      --white: #FFFFFF;
+
+      --font-display: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --radius: 12px;
+      --border-thin: 1px solid var(--ink);
+      --border-neo: 1.5px solid var(--ink);
+      --border-chunky: 3px solid var(--ink);
+
+      --shadow-rest: 4px 4px 0 var(--ink);
+      --shadow-hover: 7px 7px 0 var(--ink);
+      --shadow-saffron: 4px 4px 0 var(--saffron);
+      --shadow-saffron-hover: 7px 7px 0 var(--saffron);
+
+      --nav-height: 76px;
+      --container-max: 1360px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--cream);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--saffron);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 9999;
+      background: var(--saffron);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 12px 18px;
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      transition: top 0.2s ease;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3.5vw, 2.75rem);
+    }
+
+    /* Typography Utilities */
+    .display-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.02;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .eyebrow-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--saffron);
+      border: 1.5px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    .section-divider {
+      border-bottom: var(--border-chunky);
+    }
+
+    /* Neo-Bold Interactive Components */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.95rem 1.55rem;
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), background-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn:active {
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .btn-primary {
+      background-color: var(--saffron);
+      color: var(--ink);
+    }
+
+    .btn-primary:hover {
+      background-color: #FBBF24;
+    }
+
+    .btn-dark {
+      background-color: var(--charcoal);
+      color: var(--cream);
+    }
+
+    .btn-dark:hover {
+      background-color: var(--ink);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--cream);
+      border: 1.5px solid var(--cream);
+      box-shadow: 4px 4px 0 var(--saffron);
+    }
+
+    .btn-outline-light:hover {
+      background-color: var(--cream);
+      color: var(--ink);
+      box-shadow: 7px 7px 0 var(--saffron);
+    }
+
+    .btn-outline-dark {
+      background-color: var(--cream);
+      color: var(--ink);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--white);
+    }
+
+    .neo-card {
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      transition: transform 0.24s var(--ease-out), box-shadow 0.24s var(--ease-out);
+    }
+
+    .neo-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .neo-card-dark {
+      border-radius: var(--radius);
+      border: 1.5px solid var(--cream);
+      box-shadow: var(--shadow-saffron);
+      transition: transform 0.24s var(--ease-out), box-shadow 0.24s var(--ease-out);
+    }
+
+    .neo-card-dark:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-saffron-hover);
+    }
+
+    /* Media Zoom Frame */
+    .media-frame {
+      overflow: hidden;
+      position: relative;
+      background-color: var(--charcoal);
+    }
+
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s var(--ease-out);
+      will-change: transform;
+    }
+
+    .media-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Navigation: Full-width edge-to-edge top bar with hairline bottom border & uppercase links */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background-color: var(--cream);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: var(--nav-height);
+      padding-inline: clamp(1rem, 3vw, 2.5rem);
+      gap: 1.25rem;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      border: var(--border-neo);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1rem;
+      letter-spacing: -0.04em;
+      box-shadow: 2.5px 2.5px 0 var(--ink);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+    }
+
+    .brand-link:hover .brand-mark {
+      transform: translate(-1.5px, -1.5px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.96rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--charcoal-soft);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      list-style: none;
+      gap: 0.25rem;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      color: var(--ink);
+      transition: background-color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background-color: var(--saffron);
+    }
+
+    .nav-actions {
+      display: none;
+      align-items: center;
+    }
+
+    .nav-cta {
+      padding: 0.65rem 1.2rem;
+      font-size: 0.78rem;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .nav-cta:hover {
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      background-color: var(--saffron);
+      box-shadow: 3px 3px 0 var(--ink);
+      color: var(--ink);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+    }
+
+    .menu-toggle:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--charcoal);
+      color: var(--cream);
+      border-top: var(--border-chunky);
+      border-bottom: var(--border-chunky);
+      padding: 1.5rem clamp(1rem, 4vw, 2rem) 2rem;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .mobile-nav-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.9rem 1rem;
+      border-radius: var(--radius);
+      border: 1.5px solid rgba(245, 245, 244, 0.22);
+      color: var(--cream);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mobile-nav-list a:hover {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .mobile-drawer .btn {
+      width: 100%;
+    }
+
+    /* Hero: 50/50 Split Screen */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      background-color: var(--charcoal);
+      border-bottom: var(--border-chunky);
+    }
+
+    .hero-left {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      padding: clamp(2.5rem, 6vw, 4.75rem) clamp(1.25rem, 4.5vw, 4rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.5rem;
+      position: relative;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      align-self: flex-start;
+      background-color: var(--saffron);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.48rem 0.95rem;
+      border-radius: 8px;
+      border: var(--border-neo);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .hero-copy-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      max-width: 600px;
+    }
+
+    .hero-headline {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2.35rem, 5vw, 4.45rem);
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      color: var(--cream);
+    }
+
+    .hero-headline .accent-word {
+      color: var(--saffron);
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.35vw, 1.15rem);
+      line-height: 1.65;
+      color: #D6D3D1;
+      max-width: 52ch;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      padding-top: 1.75rem;
+      border-top: 1.5px solid rgba(245, 245, 244, 0.2);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .hero-meta-label {
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--saffron);
+    }
+
+    .hero-meta-value {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--cream);
+    }
+
+    .hero-right {
+      position: relative;
+      min-height: 360px;
+      border-top: var(--border-chunky);
+      overflow: hidden;
+      background-color: var(--charcoal-soft);
+    }
+
+    .hero-right .media-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+    }
+
+    .hero-poster-stamp {
+      position: absolute;
+      left: 1.25rem;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      max-width: 340px;
+      background-color: var(--cream);
+      color: var(--ink);
+      border: var(--border-neo);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-rest);
+      padding: 1rem 1.2rem;
+      z-index: 2;
+    }
+
+    .hero-poster-stamp-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-poster-stamp p {
+      font-size: 0.86rem;
+      line-height: 1.45;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+
+    /* Bold Poster Manifesto Band (Saffron Gold Block) */
+    .manifesto-band {
+      background-color: var(--saffron);
+      color: var(--ink);
+      padding-block: clamp(3rem, 6.5vw, 5.25rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: end;
+    }
+
+    .manifesto-heading {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(1.9rem, 3.8vw, 3.35rem);
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      max-width: 24ch;
+    }
+
+    .manifesto-pills {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .principle-card {
+      background-color: var(--cream);
+      color: var(--ink);
+      padding: 1.25rem 1.35rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .principle-num {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.1rem;
+      line-height: 1;
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      padding: 0.45rem 0.6rem;
+      border-radius: 8px;
+      border: var(--border-neo);
+      flex-shrink: 0;
+    }
+
+    .principle-card h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.25rem;
+    }
+
+    .principle-card p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--charcoal);
+    }
+
+    /* Section Header Pattern */
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: clamp(2rem, 4vw, 3.25rem);
+      max-width: 780px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2rem, 4.2vw, 3.5rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+
+    .section-subtitle {
+      font-size: clamp(0.98rem, 1.3vw, 1.1rem);
+      line-height: 1.65;
+      max-width: 60ch;
+    }
+
+    /* Practice Areas / Capabilities (Stone Cream Block with Interactive Tabs) */
+    .capabilities-section {
+      background-color: var(--cream);
+      color: var(--ink);
+      padding-block: clamp(4rem, 8vw, 6.75rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .tab-btn {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.85rem 1.25rem;
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      background-color: var(--white);
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+      background-color: var(--cream-warm);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      box-shadow: 4px 4px 0 var(--saffron);
+      transform: translate(-2px, -2px);
+    }
+
+    .tab-panel {
+      display: none;
+      background-color: var(--white);
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      overflow: hidden;
+    }
+
+    .tab-panel.active {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .tab-content {
+      padding: clamp(1.5rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.75rem;
+    }
+
+    .tab-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: var(--saffron);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      border: var(--border-neo);
+    }
+
+    .tab-content h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.55rem, 2.8vw, 2.25rem);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+
+    .tab-content p {
+      font-size: 1rem;
+      line-height: 1.68;
+      color: var(--charcoal);
+    }
+
+    .deliverables-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      padding-top: 1.25rem;
+      border-top: 1.5px solid var(--ink);
+    }
+
+    .deliverable-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .deliverable-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background-color: var(--saffron);
+      border: var(--border-neo);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .tab-visual {
+      min-height: 280px;
+      border-top: var(--border-neo);
+    }
+
+    .tab-visual .media-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 280px;
+    }
+
+    /* Compact Summary Strip under Tabs */
+    .capability-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-top: 2.25rem;
+    }
+
+    .mini-cap-card {
+      background-color: var(--cream);
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .mini-cap-card .cap-code {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--charcoal-soft);
+    }
+
+    .mini-cap-card h4 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.15rem;
+      line-height: 1.2;
+    }
+
+    .mini-cap-card p {
+      font-size: 0.9rem;
+      color: var(--charcoal);
+      line-height: 1.55;
+    }
+
+    /* Methodology Section (Warm Charcoal Dark Block) */
+    .method-section {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      padding-block: clamp(4rem, 8vw, 6.75rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .method-section .section-subtitle {
+      color: #D6D3D1;
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .method-card {
+      background-color: var(--charcoal-soft);
+      padding: 1.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .method-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 245, 244, 0.18);
+    }
+
+    .method-step {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 2.25rem;
+      line-height: 1;
+      color: var(--saffron);
+      letter-spacing: -0.04em;
+    }
+
+    .method-phase {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      border: 1.5px solid var(--saffron);
+      color: var(--saffron);
+    }
+
+    .method-card h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.35rem;
+      line-height: 1.15;
+      color: var(--cream);
+    }
+
+    .method-card p {
+      font-size: 0.94rem;
+      line-height: 1.62;
+      color: #D6D3D1;
+    }
+
+    .method-output {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cream);
+      padding-top: 0.9rem;
+      border-top: 1px dashed rgba(245, 245, 244, 0.25);
+    }
+
+    .method-output span {
+      color: var(--saffron);
+    }
+
+    /* Practice & Governance Section (Stone Cream Block) */
+    .practice-section {
+      background-color: var(--cream);
+      color: var(--ink);
+      padding-block: clamp(4rem, 8vw, 6.75rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .practice-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .practice-visual-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .practice-photo-wrap {
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      aspect-ratio: 4 / 3;
+    }
+
+    .practice-callout {
+      background-color: var(--saffron);
+      color: var(--ink);
+      padding: 1.5rem 1.65rem;
+    }
+
+    .practice-callout-quote {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.65rem;
+    }
+
+    .practice-callout-meta {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+    }
+
+    .practice-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .practice-copy p {
+      font-size: 1.02rem;
+      line-height: 1.72;
+      color: var(--charcoal);
+    }
+
+    .fact-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+      margin-top: 0.5rem;
+    }
+
+    .fact-row {
+      background-color: var(--white);
+      border: var(--border-neo);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .fact-label {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--charcoal-soft);
+    }
+
+    .fact-value {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+
+    /* FAQ Accordion Section */
+    .faq-section {
+      background-color: var(--cream-warm);
+      color: var(--ink);
+      padding-block: clamp(4rem, 7.5vw, 6.25rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .faq-aside-img {
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      aspect-ratio: 16 / 10;
+      margin-top: 1.5rem;
+    }
+
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .accordion-item {
+      background-color: var(--cream);
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: var(--shadow-rest);
+      overflow: hidden;
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+    }
+
+    .accordion-item:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      padding: 1.3rem 1.4rem;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1.3;
+      color: var(--ink);
+      background-color: var(--cream);
+      transition: background-color 0.2s ease;
+    }
+
+    .accordion-trigger[aria-expanded="true"] {
+      background-color: var(--saffron);
+      border-bottom: var(--border-neo);
+    }
+
+    .accordion-plus {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: var(--border-neo);
+      background-color: var(--white);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.2rem;
+      line-height: 1;
+      transition: transform 0.25s var(--ease-out), background-color 0.2s ease;
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-plus {
+      transform: rotate(45deg);
+      background-color: var(--charcoal);
+      color: var(--saffron);
+    }
+
+    .accordion-panel {
+      display: none;
+      padding: 1.35rem 1.4rem 1.5rem;
+      background-color: var(--white);
+      color: var(--charcoal);
+      font-size: 0.97rem;
+      line-height: 1.68;
+    }
+
+    .accordion-panel.open {
+      display: block;
+    }
+
+    /* Enquiry Brief Builder Section */
+    .brief-section {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      padding-block: clamp(4rem, 8vw, 6.75rem);
+      border-bottom: var(--border-chunky);
+    }
+
+    .brief-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .brief-info-panel {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brief-info-panel h2 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(1.9rem, 3.6vw, 2.95rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .brief-info-panel p {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--charcoal);
+      font-weight: 500;
+    }
+
+    .brief-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      padding-top: 1.5rem;
+      border-top: var(--border-neo);
+    }
+
+    .brief-checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .brief-check-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .brief-tool-panel {
+      background-color: var(--cream);
+      color: var(--ink);
+      border-radius: var(--radius);
+      border: var(--border-neo);
+      box-shadow: 6px 6px 0 var(--saffron);
+      padding: clamp(1.75rem, 4vw, 3rem);
+    }
+
+    .brief-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .field-label {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink);
+    }
+
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      background-color: var(--white);
+      color: var(--ink);
+      border: var(--border-neo);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+      font-size: 0.96rem;
+      font-weight: 500;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      box-shadow: 4px 4px 0 var(--saffron);
+      transform: translate(-1px, -1px);
+    }
+
+    .field-textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .pill-option input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .pill-option label {
+      display: inline-block;
+      cursor: pointer;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 0.6rem 0.95rem;
+      border-radius: 9px;
+      border: var(--border-neo);
+      background-color: var(--white);
+      color: var(--ink);
+      transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pill-option input:checked + label {
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      box-shadow: 3px 3px 0 var(--saffron);
+    }
+
+    .pill-option input:focus-visible + label {
+      outline: 3px solid var(--saffron);
+      outline-offset: 2px;
+    }
+
+    .form-note {
+      font-size: 0.84rem;
+      color: var(--charcoal-soft);
+      line-height: 1.5;
+    }
+
+    .brief-output {
+      display: none;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .brief-output.visible {
+      display: flex;
+    }
+
+    .brief-output-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-bottom: 1rem;
+      border-bottom: var(--border-neo);
+    }
+
+    .brief-output-badge {
+      background-color: var(--saffron);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      border: var(--border-neo);
+    }
+
+    .brief-preview-box {
+      background-color: var(--white);
+      border: var(--border-neo);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .brief-output-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .copy-status {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--charcoal);
+      min-height: 1.2em;
+    }
+
+    /* Discreet Legal Footer */
+    .site-footer {
+      background-color: var(--ink);
+      color: var(--cream);
+      padding-top: clamp(3.25rem, 6vw, 4.75rem);
+      padding-bottom: 2.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2.75rem;
+      border-bottom: 1px solid rgba(245, 245, 244, 0.18);
+    }
+
+    .footer-brand-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-brand-title span {
+      color: var(--saffron);
+    }
+
+    .footer-desc {
+      color: #A8A29E;
+      font-size: 0.94rem;
+      max-width: 46ch;
+      line-height: 1.6;
+    }
+
+    .footer-nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .footer-col-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--saffron);
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      font-size: 0.9rem;
+      color: #D6D3D1;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--saffron);
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .legal-particulars {
+      font-size: 0.8rem;
+      line-height: 1.7;
+      color: #A8A29E;
+    }
+
+    .legal-particulars strong {
+      color: #E7E5E4;
+      font-weight: 600;
+    }
+
+    .footer-bottom-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: #78716C;
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cream);
+      padding: 0.55rem 0.95rem;
+      border-radius: 9px;
+      border: 1.5px solid rgba(245, 245, 244, 0.35);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .back-to-top:hover {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border-color: var(--saffron);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .deliverables-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .capability-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .method-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .fact-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-row-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .nav-actions {
+        display: flex;
+      }
+
+      .menu-toggle,
+      .mobile-drawer {
+        display: none !important;
+      }
+
+      /* 50/50 Split Screen Hero */
+      .hero {
+        grid-template-columns: 1fr 1fr;
+        min-height: calc(100vh - var(--nav-height));
+      }
+
+      .hero-right {
+        border-top: none;
+        border-left: var(--border-chunky);
+        min-height: 100%;
+      }
+
+      .hero-right .media-frame {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+      }
+
+      .manifesto-grid {
+        grid-template-columns: 1.15fr 1fr;
+        gap: 3.5rem;
+      }
+
+      .tab-panel.active {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .tab-visual {
+        border-top: none;
+        border-left: var(--border-neo);
+      }
+
+      .capability-cards {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .practice-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 3.75rem;
+      }
+
+      .faq-layout {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 3.5rem;
+      }
+
+      .brief-grid {
+        grid-template-columns: 0.92fr 1.08fr;
+        gap: 2.5rem;
+      }
+
+      .footer-top {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: start;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .method-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+      .media-frame:hover img {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Full-Width Edge-to-Edge Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="nav-bar" aria-label="Primary Navigation">
+      <a class="brand-link" href="#top" aria-label="Georgina Lansdale Consulting Limited home">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <span class="brand-text">
+          <span class="brand-name">Georgina Lansdale</span>
+          <span class="brand-sub">Consulting Limited</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#practice-areas">Practice Areas</a></li>
+        <li><a href="#methodology">Methodology</a></li>
+        <li><a href="#governance">The Practice</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="#enquiry-brief">Prepare Enquiry Brief</a>
+      </div>
+
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#practice-areas">Practice Areas <span aria-hidden="true">01</span></a></li>
+        <li><a href="#methodology">Methodology <span aria-hidden="true">02</span></a></li>
+        <li><a href="#governance">The Practice <span aria-hidden="true">03</span></a></li>
+        <li><a href="#questions">Questions <span aria-hidden="true">04</span></a></li>
+      </ul>
+      <a class="btn btn-primary" href="#enquiry-brief">Prepare Enquiry Brief</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 50/50 Split Screen Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-left">
+        <span class="hero-kicker">Independent Advisory Practice</span>
+
+        <div class="hero-copy-block">
+          <h1 class="hero-headline">
+            Decisive counsel for <span class="accent-word">complex</span> commercial choices.
+          </h1>
+          <p class="hero-lead">
+            Georgina Lansdale Consulting Limited advises directors and leadership teams on strategy, operational structure, and organisational change, bringing clear evidence and disciplined execution to consequential decisions.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#enquiry-brief">
+              Prepare an Enquiry Brief
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-outline-light" href="#practice-areas">Explore Capabilities</a>
+          </div>
+        </div>
+
+        <div class="hero-meta-strip">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Structure</span>
+            <span class="hero-meta-value">UK Private Limited</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Incorporated</span>
+            <span class="hero-meta-value">January 2020</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Registered In</span>
+            <span class="hero-meta-value">Leeds, England</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="media-frame">
+          <img
+            src="https://images.unsplash.com/photo-1758630737403-1bda34e3f98e?auto=format&fit=crop&w=1600&q=85"
+            alt="Minimalist architectural boardroom with timber finishes and structured seating"
+            width="1600"
+            height="1200"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero-poster-stamp">
+          <div class="hero-poster-stamp-title">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Direct Senior Accountability
+          </div>
+          <p>Focused consulting built around transparent diagnostics, plain-spoken analysis, and workable implementation plans.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- High-Contrast Saffron Gold Poster Band -->
+    <section class="manifesto-band" aria-labelledby="manifesto-title">
+      <div class="container">
+        <div class="manifesto-grid">
+          <div class="reveal">
+            <span class="eyebrow" style="margin-bottom: 1rem;">
+              <span class="eyebrow-dot" style="background-color: var(--charcoal);" aria-hidden="true"></span>
+              Advisory Posture
+            </span>
+            <h2 class="manifesto-heading" id="manifesto-title">
+              Clarity beats volume. Every engagement begins by stripping away assumptions and isolating what actually moves the organisation.
+            </h2>
+          </div>
+
+          <div class="manifesto-pills reveal">
+            <article class="principle-card neo-card">
+              <span class="principle-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Independent Judgement</h3>
+                <p>Objective advice free from software commissions, vendor tie-ins, or prefabricated slide decks.</p>
+              </div>
+            </article>
+            <article class="principle-card neo-card">
+              <span class="principle-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Commercial Rigour</h3>
+                <p>Recommendations grounded in operational reality, unit economics, and honest trade-offs.</p>
+              </div>
+            </article>
+            <article class="principle-card neo-card">
+              <span class="principle-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Practical Handover</h3>
+                <p>Clear ownership, governance cadence, and documentation your internal team can run without dependency.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practice Areas (Interactive Tabs on Stone Cream) -->
+    <section class="capabilities-section" id="practice-areas" aria-labelledby="practice-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            01 / Practice Areas
+          </span>
+          <h2 class="section-title" id="practice-heading">Focused consulting where structure and judgement matter most.</h2>
+          <p class="section-subtitle">
+            Each mandate is scoped around a defined commercial question. Select a capability below to review the advisory focus and tangible outputs.
+          </p>
+        </header>
+
+        <div class="tab-bar reveal" role="tablist" aria-label="Consulting practice areas">
+          <button class="tab-btn" type="button" role="tab" id="tab-strategy" aria-selected="true" aria-controls="panel-strategy">
+            01. Strategic Direction
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-operations" aria-selected="false" aria-controls="panel-operations" tabindex="-1">
+            02. Operational Clarity
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-change" aria-selected="false" aria-controls="panel-change" tabindex="-1">
+            03. Organisational Change
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-commercial" aria-selected="false" aria-controls="panel-commercial" tabindex="-1">
+            04. Commercial Advisory
+          </button>
+        </div>
+
+        <!-- Tab Panel 1 -->
+        <div class="tab-panel active" role="tabpanel" id="panel-strategy" aria-labelledby="tab-strategy">
+          <div class="tab-content">
+            <div>
+              <span class="tab-tag">Practice 01</span>
+              <h3 style="margin-top: 1rem; margin-bottom: 0.9rem;">Strategic Direction &amp; Operating Models</h3>
+              <p>
+                When markets shift or priorities multiply, ambition alone creates drift. We work with boards and senior leaders to pressure-test strategic options, define where to allocate capital and attention, and translate high-level intent into a coherent operating model.
+              </p>
+            </div>
+            <div class="deliverables-grid">
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Strategic option appraisals and scenario comparisons
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Target operating model design and governance lines
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Board decision papers and priority sequencing
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Service portfolio review and positioning clarity
+              </div>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1758518730037-a16581a040e8?auto=format&fit=crop&w=1400&q=85"
+                alt="Leadership colleagues reviewing printed reports and strategy documents around a conference table"
+                width="1400"
+                height="1000"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Panel 2 -->
+        <div class="tab-panel" role="tabpanel" id="panel-operations" aria-labelledby="tab-operations" hidden>
+          <div class="tab-content">
+            <div>
+              <span class="tab-tag">Practice 02</span>
+              <h3 style="margin-top: 1rem; margin-bottom: 0.9rem;">Operational Clarity &amp; Delivery Diagnostics</h3>
+              <p>
+                Growth and complexity frequently introduce duplicated effort, slow handoffs, and unclear accountability. We map core workflows from first principles to isolate bottlenecks, streamline decision loops, and build dependable management reporting.
+              </p>
+            </div>
+            <div class="deliverables-grid">
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                End-to-end process diagnostics and friction audits
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Resource allocation and capacity modelling
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                KPI architecture and executive reporting rhythms
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Cross-functional handoff and SLA simplification
+              </div>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1705909773171-4ba952b9c0af?auto=format&fit=crop&w=1400&q=85"
+                alt="Clean glass-walled modern office space with structured desk and architectural lines"
+                width="1400"
+                height="1000"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Panel 3 -->
+        <div class="tab-panel" role="tabpanel" id="panel-change" aria-labelledby="tab-change" hidden>
+          <div class="tab-content">
+            <div>
+              <span class="tab-tag">Practice 03</span>
+              <h3 style="margin-top: 1rem; margin-bottom: 0.9rem;">Organisational Change &amp; Governance</h3>
+              <p>
+                Well-conceived plans stall when teams lack alignment on roles, authority, and sequence. We support leadership through transitions, restructures, and governance upgrades so change lands cleanly without disrupting daily service.
+              </p>
+            </div>
+            <div class="deliverables-grid">
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Role clarity, decision rights, and escalation paths
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Change readiness reviews and stakeholder mapping
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Phased transition plans with risk mitigations
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Senior team alignment workshops and facilitation
+              </div>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1794415287161-30edac5974c6?auto=format&fit=crop&w=1400&q=85"
+                alt="Prepared modern boardroom table set for a governance and leadership alignment session"
+                width="1400"
+                height="1000"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Panel 4 -->
+        <div class="tab-panel" role="tabpanel" id="panel-commercial" aria-labelledby="tab-commercial" hidden>
+          <div class="tab-content">
+            <div>
+              <span class="tab-tag">Practice 04</span>
+              <h3 style="margin-top: 1rem; margin-bottom: 0.9rem;">Commercial Advisory &amp; Decision Support</h3>
+              <p>
+                From scrutinising supplier arrangements to preparing commercial cases for internal investment, we provide structured external challenge that sharpens assumptions before resources are committed.
+              </p>
+            </div>
+            <div class="deliverables-grid">
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Business case preparation and sensitivity analysis
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Cost architecture and margin-leakage reviews
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Procurement criteria and supplier evaluation frameworks
+              </div>
+              <div class="deliverable-item">
+                <span class="deliverable-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Independent pre-project review and risk challenge
+              </div>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <div class="media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1767854507654-5852c55b8d2f?auto=format&fit=crop&w=1400&q=85"
+                alt="Architectural concrete staircase with bold geometric symmetry and natural light"
+                width="1400"
+                height="1000"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Card Quick Reference Row -->
+        <div class="capability-cards reveal">
+          <article class="mini-cap-card neo-card">
+            <span class="cap-code">Focus 01</span>
+            <h4>Diagnostic Reviews</h4>
+            <p>Short, structured assessments to establish an evidence-based baseline before committing to major change.</p>
+          </article>
+          <article class="mini-cap-card neo-card">
+            <span class="cap-code">Focus 02</span>
+            <h4>Project Advisory</h4>
+            <p>Defined workstreams supporting leadership through operating model design, restructuring, or commercial resets.</p>
+          </article>
+          <article class="mini-cap-card neo-card">
+            <span class="cap-code">Focus 03</span>
+            <h4>Board Challenge</h4>
+            <p>Independent external scrutiny on business plans, capital priorities, and delivery risks ahead of sign-off.</p>
+          </article>
+          <article class="mini-cap-card neo-card">
+            <span class="cap-code">Focus 04</span>
+            <h4>Executive Facilitation</h4>
+            <p>Structured working sessions designed to resolve stalled cross-functional trade-offs and agree next actions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Methodology Section (Warm Charcoal Dark Colour Block) -->
+    <section class="method-section" id="methodology" aria-labelledby="method-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" style="color: var(--saffron);">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            02 / Engagement Cadence
+          </span>
+          <h2 class="section-title" id="method-heading">A disciplined four-stage process built for pace and accountability.</h2>
+          <p class="section-subtitle">
+            Every engagement follows a transparent structure with agreed milestones, clear decision gates, and practical documentation throughout.
+          </p>
+        </header>
+
+        <div class="method-grid reveal">
+          <article class="method-card neo-card-dark">
+            <div>
+              <div class="method-top">
+                <span class="method-step">01</span>
+                <span class="method-phase">Diagnose</span>
+              </div>
+              <h3 style="margin-top: 1.15rem; margin-bottom: 0.7rem;">Baseline &amp; Evidence</h3>
+              <p>Review existing performance data, interview key stakeholders, and separate root causes from surface symptoms.</p>
+            </div>
+            <div class="method-output">Output: <span>Diagnostic Brief</span></div>
+          </article>
+
+          <article class="method-card neo-card-dark">
+            <div>
+              <div class="method-top">
+                <span class="method-step">02</span>
+                <span class="method-phase">Structure</span>
+              </div>
+              <h3 style="margin-top: 1.15rem; margin-bottom: 0.7rem;">Options &amp; Trade-Offs</h3>
+              <p>Develop distinct strategic or operational options with honest analysis of cost, risk, capability requirements, and impact.</p>
+            </div>
+            <div class="method-output">Output: <span>Decision Matrix</span></div>
+          </article>
+
+          <article class="method-card neo-card-dark">
+            <div>
+              <div class="method-top">
+                <span class="method-step">03</span>
+                <span class="method-phase">Align</span>
+              </div>
+              <h3 style="margin-top: 1.15rem; margin-bottom: 0.7rem;">Sequencing &amp; Ownership</h3>
+              <p>Translate the chosen direction into a phased implementation plan with named owners, governance points, and metrics.</p>
+            </div>
+            <div class="method-output">Output: <span>Action Roadmap</span></div>
+          </article>
+
+          <article class="method-card neo-card-dark">
+            <div>
+              <div class="method-top">
+                <span class="method-step">04</span>
+                <span class="method-phase">Embed</span>
+              </div>
+              <h3 style="margin-top: 1.15rem; margin-bottom: 0.7rem;">Structured Handover</h3>
+              <p>Support initial execution reviews and transfer working frameworks cleanly so internal leaders sustain momentum.</p>
+            </div>
+            <div class="method-output">Output: <span>Operating Playbook</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Practice & Governance (Stone Cream Block) -->
+    <section class="practice-section" id="governance" aria-labelledby="governance-heading">
+      <div class="container">
+        <div class="practice-grid">
+          <div class="practice-visual-stack reveal">
+            <div class="practice-photo-wrap media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1667658070381-8b0461030b42?auto=format&fit=crop&w=1400&q=85"
+                alt="Contemporary glass and steel commercial architecture in Leeds"
+                width="1400"
+                height="1050"
+                loading="lazy"
+              >
+            </div>
+
+            <aside class="practice-callout neo-card" aria-label="Practice philosophy">
+              <p class="practice-callout-quote">
+                "Good consulting respects the intelligence of the people already running the business. Our role is to bring structured focus, candid challenge, and calm momentum."
+              </p>
+              <div class="practice-callout-meta">Georgina Lansdale Consulting Limited</div>
+            </aside>
+          </div>
+
+          <div class="practice-copy reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              03 / The Practice
+            </span>
+            <h2 class="section-title" id="governance-heading">Principal-led advisory without unnecessary layers.</h2>
+            <p>
+              Incorporated in January 2020 as a private limited company registered in Leeds, Georgina Lansdale Consulting Limited operates with a lean, principal-led model. Clients work directly with senior leadership from scoping through to final handover, avoiding the dilution that occurs when advisory work is passed to junior teams.
+            </p>
+            <p>
+              Led by Director Amelia Testwell, the practice conducts all consultations by appointment. Engagements are tailored to each organisation's pace, governance requirements, and internal capacity, ensuring every deliverable is concise, intelligible, and immediately usable.
+            </p>
+
+            <div class="fact-list">
+              <div class="fact-row">
+                <span class="fact-label">Company Name</span>
+                <span class="fact-value">Georgina Lansdale Consulting Limited</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Director</span>
+                <span class="fact-value">Amelia Testwell</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Legal Form</span>
+                <span class="fact-value">Private Limited Company</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Incorporated</span>
+                <span class="fact-value">9 January 2020 (Leeds)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive FAQ Accordion Section -->
+    <section class="faq-section" id="questions" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="reveal">
+            <span class="eyebrow" style="margin-bottom: 0.9rem;">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              04 / Practical Questions
+            </span>
+            <h2 class="section-title" id="faq-heading">How engagements work in practice.</h2>
+            <p class="section-subtitle" style="margin-top: 1rem;">
+              Straightforward answers on scope, confidentiality, governance, and initiating an advisory conversation.
+            </p>
+            <div class="faq-aside-img media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1767854507654-5852c55b8d2f?auto=format&fit=crop&w=1200&q=85"
+                alt="Minimalist architectural concrete structure representing clarity and disciplined form"
+                width="1200"
+                height="750"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <div class="accordion-list reveal" id="faqAccordion">
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                  <span>How are consulting engagements scoped and agreed?</span>
+                  <span class="accordion-plus" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="accordion-panel open" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+                Every mandate begins with a structured scoping discussion to clarify the commercial question, available data, key stakeholders, and desired deliverables. Following that conversation, we issue a clear written scope detailing phases, milestones, responsibilities, and commercial terms before any work commences.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                  <span>Who leads the advisory work day to day?</span>
+                  <span class="accordion-plus" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+                Engagements are led directly at principal level rather than delegated through layers of account management. This keeps analysis sharp, communication direct, and decision-making grounded in the original brief.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                  <span>Can you collaborate alongside existing internal teams and advisers?</span>
+                  <span class="accordion-plus" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+                Yes. Most assignments require close coordination with finance directors, operational leads, legal counsel, or technical specialists. We integrate respectfully into existing governance rhythms so internal teams remain in control of operational delivery.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                  <span>How is commercial confidentiality handled?</span>
+                  <span class="accordion-plus" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+                Discretion is standard from the outset. Mutual non-disclosure terms can be put in place prior to reviewing sensitive commercial, financial, or organisational information, and client materials are never repurposed outside the agreed mandate.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                  <span>Do consultations take place at the Leeds registered office?</span>
+                  <span class="accordion-plus" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5">
+                No. The registered office listed in our statutory company particulars is for formal correspondence only and is not a drop-in client location. Consultations are arranged strictly by appointment, either remotely or on site as agreed for each engagement.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation Brief Builder (Interactive, Honest Client-Side Utility) -->
+    <section class="brief-section" id="enquiry-brief" aria-labelledby="brief-heading">
+      <div class="container">
+        <div class="brief-grid">
+          <div class="brief-info-panel reveal">
+            <div>
+              <span class="eyebrow">
+                <span class="eyebrow-dot" style="background-color: var(--charcoal);" aria-hidden="true"></span>
+                05 / Consultation Preparation
+              </span>
+              <h2 id="brief-heading">Structure your enquiry before the first conversation.</h2>
+              <p>
+                A focused initial review starts with a clear outline of the challenge. Use this brief builder to assemble a clean summary of your context, advisory priority, and preferred format so you can share it directly during your enquiry or internal sign-off.
+              </p>
+            </div>
+
+            <ul class="brief-checklist">
+              <li>
+                <span class="brief-check-dot" aria-hidden="true">1</span>
+                Select the primary advisory stream that matches your objective.
+              </li>
+              <li>
+                <span class="brief-check-dot" aria-hidden="true">2</span>
+                Outline the operational or commercial context in plain terms.
+              </li>
+              <li>
+                <span class="brief-check-dot" aria-hidden="true">3</span>
+                Generate a structured brief ready to copy, archive, or print for your records.
+              </li>
+            </ul>
+          </div>
+
+          <div class="brief-tool-panel reveal">
+            <form class="brief-form" id="briefForm" novalidate>
+              <div class="field-group">
+                <span class="field-label">Advisory Stream</span>
+                <div class="pill-group" role="radiogroup" aria-label="Advisory Stream">
+                  <div class="pill-option">
+                    <input type="radio" name="stream" id="stream-strategy" value="Strategic Direction" checked>
+                    <label for="stream-strategy">Strategic Direction</label>
+                  </div>
+                  <div class="pill-option">
+                    <input type="radio" name="stream" id="stream-ops" value="Operational Clarity">
+                    <label for="stream-ops">Operational Clarity</label>
+                  </div>
+                  <div class="pill-option">
+                    <input type="radio" name="stream" id="stream-change" value="Organisational Change">
+                    <label for="stream-change">Organisational Change</label>
+                  </div>
+                  <div class="pill-option">
+                    <input type="radio" name="stream" id="stream-commercial" value="Commercial Advisory">
+                    <label for="stream-commercial">Commercial Advisory</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label class="field-label" for="orgName">Organisation Name</label>
+                  <input class="field-input" type="text" id="orgName" name="orgName" placeholder="e.g. Northgate Logistics Ltd" required>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="roleTitle">Your Role</label>
+                  <input class="field-input" type="text" id="roleTitle" name="roleTitle" placeholder="e.g. Managing Director" required>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label class="field-label" for="formatSelect">Preferred Format</label>
+                  <select class="field-select" id="formatSelect" name="formatSelect">
+                    <option value="Initial Diagnostic Review">Initial Diagnostic Review</option>
+                    <option value="Scoped Project Advisory">Scoped Project Advisory</option>
+                    <option value="Board Challenge &amp; Review">Board Challenge &amp; Review</option>
+                    <option value="Executive Workshop Facilitation">Executive Workshop Facilitation</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="horizonSelect">Decision Horizon</label>
+                  <select class="field-select" id="horizonSelect" name="horizonSelect">
+                    <option value="Immediate priority">Immediate priority</option>
+                    <option value="Current quarter">Current quarter</option>
+                    <option value="Next planning cycle">Next planning cycle</option>
+                    <option value="Exploratory scoping">Exploratory scoping</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="objectiveText">Commercial Context &amp; Key Question</label>
+                <textarea class="field-textarea" id="objectiveText" name="objectiveText" placeholder="Summarise the decision, operational bottleneck, or change programme you would like reviewed." required></textarea>
+              </div>
+
+              <p class="form-note" id="formError" role="alert" style="color: #991B1B; font-weight: 700; display: none;"></p>
+
+              <div>
+                <button class="btn btn-dark" type="submit">
+                  Compile Consultation Brief
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </button>
+              </div>
+              <p class="form-note">
+                This tool formats your enquiry brief locally in your browser without transmitting data externally, giving you a clean document ready for correspondence or internal review.
+              </p>
+            </form>
+
+            <div class="brief-output" id="briefOutput" aria-live="polite">
+              <div class="brief-output-header">
+                <h3 style="font-family: var(--font-display); font-weight: 800; font-size: 1.35rem;">Prepared Consultation Brief</h3>
+                <span class="brief-output-badge">Ready for Correspondence</span>
+              </div>
+
+              <div class="brief-preview-box" id="briefPreviewText"></div>
+
+              <div class="brief-output-actions">
+                <button class="btn btn-primary" type="button" id="copyBriefBtn">Copy Brief Text</button>
+                <button class="btn btn-outline-dark" type="button" id="printBriefBtn">Print Summary</button>
+                <button class="btn btn-outline-dark" type="button" id="editBriefBtn">Edit Details</button>
+              </div>
+              <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Discreet Legal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-title">Georgina Lansdale <span>Consulting</span></div>
+          <p class="footer-desc">
+            Independent management consulting and business advisory for boards and senior leadership teams. Consultations strictly by appointment.
+          </p>
+        </div>
+
+        <div class="footer-nav-grid">
+          <div>
+            <h2 class="footer-col-title">Navigation</h2>
+            <ul class="footer-links">
+              <li><a href="#practice-areas">Practice Areas</a></li>
+              <li><a href="#methodology">Engagement Cadence</a></li>
+              <li><a href="#governance">The Practice</a></li>
+              <li><a href="#questions">Practical Questions</a></li>
+              <li><a href="#enquiry-brief">Enquiry Brief Builder</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-col-title">Capabilities</h2>
+            <ul class="footer-links">
+              <li><a href="#practice-areas" data-jump-tab="tab-strategy">Strategic Direction</a></li>
+              <li><a href="#practice-areas" data-jump-tab="tab-operations">Operational Clarity</a></li>
+              <li><a href="#practice-areas" data-jump-tab="tab-change">Organisational Change</a></li>
+              <li><a href="#practice-areas" data-jump-tab="tab-commercial">Commercial Advisory</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="legal-particulars">
+          <strong>GEORGINA LANSDALE CONSULTING LIMITED</strong>. Private limited company registered in England and Wales.
+          Company number: <strong>DUMMY003</strong>. Incorporated: <strong>9 January 2020</strong>. Director: <strong>Amelia Testwell</strong>.
+          Registered office (statutory correspondence address only): <strong>Suite 12, 90 Demo House, Leeds, ZZ3 2EF</strong>.
+        </p>
+
+        <div class="footer-bottom-bar">
+          <span>&copy; <span id="currentYear">2026</span> Georgina Lansdale Consulting Limited. All rights reserved.</span>
+          <a class="back-to-top" href="#top" aria-label="Return to top of page">
+            Back to top
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="19" x2="12" y2="5"></line>
+              <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Current Year in Footer */
+      const yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      /* 2. Mobile Menu Toggle */
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      function setMenuState(isOpen) {
+        if (!menuToggle || !mobileDrawer) return;
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        mobileDrawer.classList.toggle('open', isOpen);
+        mobileDrawer.hidden = !isOpen;
+      }
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          setMenuState(!expanded);
+        });
+
+        mobileDrawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuState(false);
+          });
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+            setMenuState(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      /* 3. Interactive Practice Area Tabs with Keyboard Navigation */
+      const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabPanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(targetBtn, shouldFocus) {
+        tabButtons.forEach(function (btn) {
+          const isTarget = btn === targetBtn;
+          btn.setAttribute('aria-selected', String(isTarget));
+          btn.tabIndex = isTarget ? 0 : -1;
+        });
+
+        tabPanels.forEach(function (panel) {
+          const matches = panel.id === targetBtn.getAttribute('aria-controls');
+          panel.classList.toggle('active', matches);
+          panel.hidden = !matches;
+        });
+
+        if (shouldFocus) {
+          targetBtn.focus();
+        }
+      }
+
+      tabButtons.forEach(function (btn, index) {
+        btn.addEventListener('click', function () {
+          activateTab(btn, false);
+        });
+
+        btn.addEventListener('keydown', function (event) {
+          let nextIndex = null;
+          if (event.key === 'ArrowRight') {
+            nextIndex = (index + 1) % tabButtons.length;
+          } else if (event.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + tabButtons.length) % tabButtons.length;
+          } else if (event.key === 'Home') {
+            nextIndex = 0;
+          } else if (event.key === 'End') {
+            nextIndex = tabButtons.length - 1;
+          }
+
+          if (nextIndex !== null) {
+            event.preventDefault();
+            activateTab(tabButtons[nextIndex], true);
+          }
+        });
+      });
+
+      /* Footer quick-jump links to specific capability tabs */
+      document.querySelectorAll('[data-jump-tab]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const tabId = link.getAttribute('data-jump-tab');
+          const targetTab = document.getElementById(tabId);
+          if (targetTab) {
+            activateTab(targetTab, false);
+          }
+        });
+      });
+
+      /* 4. Accessible FAQ Accordion */
+      const accordionTriggers = Array.from(document.querySelectorAll('.accordion-trigger'));
+
+      accordionTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panelId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+
+          accordionTriggers.forEach(function (otherTrigger) {
+            if (otherTrigger !== trigger) {
+              otherTrigger.setAttribute('aria-expanded', 'false');
+              const otherPanel = document.getElementById(otherTrigger.getAttribute('aria-controls'));
+              if (otherPanel) {
+                otherPanel.classList.remove('open');
+              }
+            }
+          });
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (panel) {
+            panel.classList.toggle('open', !isExpanded);
+          }
+        });
+      });
+
+      /* 5. Consultation Brief Builder (Client-Side Formatter) */
+      const briefForm = document.getElementById('briefForm');
+      const briefOutput = document.getElementById('briefOutput');
+      const briefPreviewText = document.getElementById('briefPreviewText');
+      const formError = document.getElementById('formError');
+      const copyBriefBtn = document.getElementById('copyBriefBtn');
+      const printBriefBtn = document.getElementById('printBriefBtn');
+      const editBriefBtn = document.getElementById('editBriefBtn');
+      const copyStatus = document.getElementById('copyStatus');
+
+      let compiledText = '';
+
+      if (briefForm && briefOutput && briefPreviewText) {
+        briefForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const streamChecked = briefForm.querySelector('input[name="stream"]:checked');
+          const orgName = document.getElementById('orgName').value.trim();
+          const roleTitle = document.getElementById('roleTitle').value.trim();
+          const formatVal = document.getElementById('formatSelect').value;
+          const horizonVal = document.getElementById('horizonSelect').value;
+          const objectiveText = document.getElementById('objectiveText').value.trim();
+
+          if (!orgName || !roleTitle || !objectiveText) {
+            formError.textContent = 'Please complete your organisation name, role, and a brief outline of the commercial context.';
+            formError.style.display = 'block';
+            return;
+          }
+
+          formError.style.display = 'none';
+          const streamVal = streamChecked ? streamChecked.value : 'Strategic Direction';
+          const dateStamp = new Date().toLocaleDateString('en-GB', {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric'
+          });
+
+          compiledText = [
+            'CONSULTATION ENQUIRY BRIEF',
+            'Prepared for: Georgina Lansdale Consulting Limited',
+            'Date prepared: ' + dateStamp,
+            '',
+            'Organisation: ' + orgName,
+            'Role: ' + roleTitle,
+            'Advisory stream: ' + streamVal,
+            'Preferred format: ' + formatVal,
+            'Decision horizon: ' + horizonVal,
+            '',
+            'Commercial context and key question:',
+            objectiveText
+          ].join('\n');
+
+          briefPreviewText.textContent = compiledText;
+          briefForm.style.display = 'none';
+          briefOutput.classList.add('visible');
+          copyStatus.textContent = '';
+          copyBriefBtn.focus();
+        });
+
+        editBriefBtn.addEventListener('click', function () {
+          briefOutput.classList.remove('visible');
+          briefForm.style.display = 'flex';
+          copyStatus.textContent = '';
+          document.getElementById('orgName').focus();
+        });
+
+        printBriefBtn.addEventListener('click', function () {
+          window.print();
+        });
+
+        copyBriefBtn.addEventListener('click', function () {
+          if (!compiledText) return;
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(compiledText).then(function () {
+              copyStatus.textContent = 'Consultation brief copied to clipboard.';
+            }).catch(function () {
+              fallbackCopy(compiledText);
+            });
+          } else {
+            fallbackCopy(compiledText);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'absolute';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        try {
+          document.execCommand('copy');
+          copyStatus.textContent = 'Consultation brief copied to clipboard.';
+        } catch (err) {
+          copyStatus.textContent = 'Select the brief text above to copy manually.';
+        }
+        document.body.removeChild(tempArea);
+      }
+
+      /* 6. Scroll Reveal with Reduced Motion Support */
+      const revealEls = Array.from(document.querySelectorAll('.reveal'));
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -36px 0px'
+        });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      /* 7. Active Section Highlight in Top Nav */
+      const sections = Array.from(document.querySelectorAll('main section[id]'));
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
+
+      if ('IntersectionObserver' in window && sections.length && navLinks.length) {
+        const navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach(function (link) {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+              });
+            }
+          });
+        }, {
+          rootMargin: '-35% 0px -55% 0px'
+        });
+
+        sections.forEach(function (sec) {
+          navObserver.observe(sec);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

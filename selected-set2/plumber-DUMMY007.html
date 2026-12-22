@@ -1,0 +1,2474 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJR Heating &amp; Plumbing | Lancaster Plumbing &amp; Central Heating</title>
+  <meta name="description" content="AJR Heating &amp; Plumbing Ltd provides residential plumbing, central heating pipework, radiator work, and bathroom and kitchen installations in Lancaster.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #1C1917;
+      --charcoal-elevated: #26221F;
+      --saffron: #F59E0B;
+      --saffron-hover: #D97706;
+      --cream: #F5F5F4;
+      --white: #FFFFFF;
+      --ink: #000000;
+      --ink-muted: #3F3A36;
+      --light-muted: #D6D3D1;
+
+      --font-display: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+      --font-body: 'Instrument Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --radius: 12px;
+      --border-width: 1.5px;
+      --divider-width: 3px;
+      --shadow-offset: 4px;
+      --shadow-hover: 7px;
+      --transition-fast: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      --transition-slow: 550ms cubic-bezier(0.16, 1, 0.3, 1);
+      --container-max: 1320px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--charcoal);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--font-body);
+      line-height: 1.6;
+      background-color: var(--charcoal);
+      color: var(--cream);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--saffron);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 9999;
+      background: var(--saffron);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 4vw, 2.75rem);
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.42rem 0.9rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+    }
+
+    .eyebrow--saffron {
+      background-color: var(--saffron);
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .eyebrow--charcoal {
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      border-color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .eyebrow--cream {
+      background-color: var(--cream);
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--saffron);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.1rem, 4.8vw, 4rem);
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
+    }
+
+    .section-lead {
+      font-size: clamp(1.02rem, 1.45vw, 1.2rem);
+      line-height: 1.62;
+      max-width: 60ch;
+    }
+
+    /* Neo-bold buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      padding: 0.95rem 1.55rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn--saffron {
+      background-color: var(--saffron);
+      color: var(--ink);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+    }
+
+    .btn--saffron:hover {
+      background-color: #FBBF24;
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--ink);
+    }
+
+    .btn--saffron:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    .btn--cream {
+      background-color: var(--cream);
+      color: var(--ink);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--saffron);
+    }
+
+    .btn--cream:hover {
+      background-color: var(--white);
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--saffron);
+    }
+
+    .btn--cream:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--saffron);
+    }
+
+    .btn--ink {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+    }
+
+    .btn--ink:hover {
+      background-color: var(--ink);
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--saffron);
+    }
+
+    .btn--ink:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Sticky Minimal Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: var(--charcoal);
+      border-bottom: var(--divider-width) solid var(--ink);
+      transition: background-color var(--transition-fast);
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      color: var(--cream);
+    }
+
+    .brand__mark {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius);
+      background-color: var(--saffron);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.04em;
+      flex-shrink: 0;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .brand:hover .brand__mark {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .brand__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand__name {
+      font-weight: 700;
+      font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+
+    .brand__sub {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-top: 2px;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 1.05rem;
+      background-color: var(--cream);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: 3px 3px 0 var(--saffron);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .menu-toggle:hover {
+      background-color: var(--saffron);
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .menu-toggle__bars {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      width: 20px;
+    }
+
+    .menu-toggle__bars span {
+      display: block;
+      height: 2.5px;
+      width: 100%;
+      background-color: var(--ink);
+      border-radius: 2px;
+    }
+
+    /* Full-screen Overlay Navigation */
+    .overlay-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: var(--charcoal);
+      color: var(--cream);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.25rem clamp(1rem, 4vw, 2.75rem) 2.25rem;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-16px);
+      transition: opacity 260ms ease, transform 260ms ease, visibility 260ms ease;
+      overflow-y: auto;
+    }
+
+    .overlay-menu.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .overlay-menu__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-bottom: 1.25rem;
+      border-bottom: 2px solid rgba(245, 245, 244, 0.16);
+    }
+
+    .overlay-menu__nav {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 2rem auto;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .overlay-menu__link {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 1.25rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid rgba(245, 245, 244, 0.2);
+      background-color: var(--charcoal-elevated);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .overlay-menu__link:hover,
+    .overlay-menu__link:focus-visible {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border-color: var(--ink);
+      transform: translate(-3px, -3px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .overlay-menu__label {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.5rem, 4.5vw, 3.2rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+    }
+
+    .overlay-menu__num {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--saffron);
+      letter-spacing: 0.08em;
+    }
+
+    .overlay-menu__link:hover .overlay-menu__num,
+    .overlay-menu__link:focus-visible .overlay-menu__num {
+      color: var(--ink);
+    }
+
+    .overlay-menu__foot {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-top: 1.25rem;
+      border-top: 2px solid rgba(245, 245, 244, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.9rem;
+      color: var(--light-muted);
+    }
+
+    /* Hero Section: Monumental Centred Display Headline + Generously Padded Rounded Panoramic Showcase Image */
+    .hero {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      padding-top: clamp(2.75rem, 6vw, 5.25rem);
+      padding-bottom: clamp(2.5rem, 6vw, 5rem);
+      border-bottom: var(--divider-width) solid var(--ink);
+    }
+
+    .hero__header {
+      text-align: center;
+      max-width: 1120px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(1.15rem, 2.4vw, 1.85rem);
+    }
+
+    .hero__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.55rem, 7.6vw, 6.6rem);
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-wrap: balance;
+    }
+
+    .hero__title .accent {
+      color: var(--saffron);
+    }
+
+    .hero__lead {
+      font-size: clamp(1.02rem, 1.6vw, 1.25rem);
+      line-height: 1.6;
+      color: var(--light-muted);
+      max-width: 58ch;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 0.35rem;
+    }
+
+    /* Generously padded panoramic showcase frame */
+    .hero__showcase-pad {
+      margin-top: clamp(2.25rem, 5vw, 4rem);
+      padding: clamp(0.85rem, 3vw, 2.75rem);
+      background-color: var(--charcoal-elevated);
+      border: var(--border-width) solid var(--saffron);
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .hero__showcase {
+      position: relative;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background-color: var(--ink);
+    }
+
+    @media (min-width: 768px) {
+      .hero__showcase {
+        aspect-ratio: 21 / 10;
+      }
+    }
+
+    .hero__showcase img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform var(--transition-slow);
+    }
+
+    .hero__showcase:hover img {
+      transform: scale(1.06);
+    }
+
+    .hero__caption {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      right: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      pointer-events: none;
+    }
+
+    .hero__tag {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .hero__tag--gold {
+      background-color: var(--saffron);
+    }
+
+    /* Band 2: Saffron Gold High-Contrast Specification Strip */
+    .poster-strip {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border-bottom: var(--divider-width) solid var(--ink);
+    }
+
+    .poster-strip__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 640px) {
+      .poster-strip__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .poster-strip__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .poster-strip__item {
+      padding: 1.5rem 1.25rem;
+      border-bottom: var(--border-width) solid var(--ink);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .poster-strip__item:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 640px) {
+      .poster-strip__item {
+        border-right: var(--border-width) solid var(--ink);
+      }
+      .poster-strip__item:nth-child(2n) {
+        border-right: none;
+      }
+      .poster-strip__item:nth-last-child(-n+2) {
+        border-bottom: none;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .poster-strip__item {
+        border-bottom: none;
+        border-right: var(--border-width) solid var(--ink);
+      }
+      .poster-strip__item:nth-child(2n) {
+        border-right: var(--border-width) solid var(--ink);
+      }
+      .poster-strip__item:last-child {
+        border-right: none;
+      }
+    }
+
+    .poster-strip__kicker {
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    .poster-strip__value {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .poster-strip__detail {
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    /* Section Spacing */
+    .band {
+      padding-block: clamp(3.5rem, 7.5vw, 6.5rem);
+      border-bottom: var(--divider-width) solid var(--ink);
+    }
+
+    .band--cream {
+      background-color: var(--cream);
+      color: var(--ink);
+    }
+
+    .band--charcoal {
+      background-color: var(--charcoal);
+      color: var(--cream);
+    }
+
+    .band--saffron {
+      background-color: var(--saffron);
+      color: var(--ink);
+    }
+
+    .band__head {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin-bottom: clamp(2rem, 4.5vw, 3.5rem);
+    }
+
+    @media (min-width: 960px) {
+      .band__head--split {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 2.5rem;
+      }
+    }
+
+    /* Band 3: Interactive Scope of Work Tabs */
+    .tabs__list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .tabs__list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .tabs__list {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .tab-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      text-align: left;
+      padding: 1.05rem 1.2rem;
+      background-color: var(--white);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .tab-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--ink);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--saffron);
+    }
+
+    .tab-btn__index {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      border: var(--border-width) solid currentColor;
+    }
+
+    .tab-panel {
+      display: none;
+      background-color: var(--white);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: 6px 6px 0 var(--ink);
+      overflow: hidden;
+    }
+
+    .tab-panel.is-active {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 900px) {
+      .tab-panel.is-active {
+        grid-template-columns: 1.05fr 1fr;
+      }
+    }
+
+    .tab-panel__media {
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border-bottom: var(--border-width) solid var(--ink);
+      background-color: var(--charcoal);
+    }
+
+    @media (min-width: 900px) {
+      .tab-panel__media {
+        aspect-ratio: auto;
+        min-height: 440px;
+        border-bottom: none;
+        border-right: var(--border-width) solid var(--ink);
+      }
+    }
+
+    .tab-panel__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .tab-panel:hover .tab-panel__media img {
+      transform: scale(1.06);
+    }
+
+    .tab-panel__body {
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .tab-panel__title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .tab-panel__desc {
+      color: var(--ink-muted);
+      font-size: 1.02rem;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+      margin-top: 1.25rem;
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      font-weight: 500;
+      padding: 0.65rem 0.85rem;
+      background-color: var(--cream);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+    }
+
+    .spec-list__dot {
+      width: 10px;
+      height: 10px;
+      margin-top: 0.42rem;
+      border-radius: 3px;
+      background-color: var(--saffron);
+      border: 1.5px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    /* Overview Cards Grid below Tabs */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-top: 2.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .neo-card {
+      background-color: var(--white);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .neo-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--ink);
+    }
+
+    .neo-card--dark {
+      background-color: var(--charcoal-elevated);
+      color: var(--cream);
+      border-color: var(--saffron);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--saffron);
+    }
+
+    .neo-card--dark:hover {
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--saffron);
+    }
+
+    .neo-card__num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background-color: var(--saffron);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .neo-card__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .neo-card__text {
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    .neo-card--dark .neo-card__text {
+      color: var(--light-muted);
+    }
+
+    /* Band 4: Lancaster Local Craft Split */
+    .split-feature {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .split-feature {
+        grid-template-columns: 1.05fr 1fr;
+      }
+    }
+
+    .framed-photo {
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--saffron);
+      box-shadow: 6px 6px 0 var(--saffron);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: var(--ink);
+      position: relative;
+    }
+
+    .framed-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .framed-photo:hover img {
+      transform: scale(1.06);
+    }
+
+    .framed-photo__badge {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      border: var(--border-width) solid var(--saffron);
+      border-radius: var(--radius);
+      padding: 0.45rem 0.85rem;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .craft-pillars {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.75rem;
+    }
+
+    .craft-pillar {
+      padding: 1.15rem 1.25rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid rgba(245, 245, 244, 0.25);
+      background-color: var(--charcoal-elevated);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+      align-items: start;
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .craft-pillar:hover {
+      border-color: var(--saffron);
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--saffron);
+    }
+
+    .craft-pillar__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      color: var(--cream);
+      margin-bottom: 0.25rem;
+    }
+
+    .craft-pillar__desc {
+      font-size: 0.94rem;
+      color: var(--light-muted);
+    }
+
+    /* Band 5: Process Steps (Saffron Gold Block) */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .process-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .step-card {
+      background-color: var(--cream);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+      padding: 1.65rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .step-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-hover) var(--shadow-hover) 0 var(--ink);
+    }
+
+    .step-card__big-num {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+      border-bottom: var(--border-width) solid var(--ink);
+      padding-bottom: 0.75rem;
+    }
+
+    .step-card__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      margin-bottom: 0.45rem;
+    }
+
+    .step-card__desc {
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    /* Band 6: Practical Guidance Accordions */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .faq-layout {
+        grid-template-columns: 0.9fr 1.25fr;
+        gap: 3rem;
+      }
+    }
+
+    .faq-aside-img {
+      margin-top: 1.75rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: var(--charcoal);
+    }
+
+    .faq-aside-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .faq-aside-img:hover img {
+      transform: scale(1.06);
+    }
+
+    .accordion {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .accordion__item {
+      background-color: var(--white);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+      overflow: hidden;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .accordion__item:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .accordion__trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.2rem 1.35rem;
+      text-align: left;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.06rem;
+      line-height: 1.25;
+      color: var(--ink);
+      background-color: var(--white);
+    }
+
+    .accordion__trigger[aria-expanded="true"] {
+      background-color: var(--saffron);
+      border-bottom: var(--border-width) solid var(--ink);
+    }
+
+    .accordion__icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: var(--border-width) solid var(--ink);
+      background-color: var(--cream);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform var(--transition-fast);
+    }
+
+    .accordion__trigger[aria-expanded="true"] .accordion__icon {
+      transform: rotate(45deg);
+      background-color: var(--charcoal);
+      color: var(--saffron);
+    }
+
+    .accordion__content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 260ms ease;
+    }
+
+    .accordion__item.is-open .accordion__content {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion__inner {
+      overflow: hidden;
+    }
+
+    .accordion__text {
+      padding: 1.2rem 1.35rem 1.35rem;
+      font-size: 0.97rem;
+      color: var(--ink-muted);
+    }
+
+    /* Band 7: Interactive Job Brief Builder & Office Details */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .contact-grid {
+        grid-template-columns: 1.2fr 0.85fr;
+        gap: 2.25rem;
+      }
+    }
+
+    .builder-card {
+      background-color: var(--cream);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: 6px 6px 0 var(--saffron);
+      padding: clamp(1.4rem, 3.5vw, 2.4rem);
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    .field-group {
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .field-label {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .pill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .choice-pill {
+      padding: 0.58rem 0.95rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      background-color: var(--white);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: 2px 2px 0 var(--ink);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .choice-pill:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .choice-pill.is-selected {
+      background-color: var(--charcoal);
+      color: var(--saffron);
+      box-shadow: 2px 2px 0 var(--saffron);
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 600px) {
+      .field-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .neo-input,
+    .neo-select,
+    .neo-textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--ink);
+      background-color: var(--white);
+      color: var(--ink);
+      font-size: 0.96rem;
+    }
+
+    .neo-textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .brief-preview {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .brief-preview__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1.5px solid rgba(245, 245, 244, 0.2);
+      padding-bottom: 0.65rem;
+    }
+
+    .brief-preview__title {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--saffron);
+    }
+
+    .brief-preview__output {
+      font-family: var(--font-body);
+      font-size: 0.93rem;
+      line-height: 1.55;
+      color: var(--cream);
+      white-space: pre-line;
+    }
+
+    .brief-tip {
+      background-color: var(--charcoal-elevated);
+      border-left: 4px solid var(--saffron);
+      padding: 0.75rem 0.95rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.88rem;
+      color: var(--light-muted);
+    }
+
+    .brief-tip strong {
+      color: var(--saffron);
+    }
+
+    .builder-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+    }
+
+    .status-note {
+      font-family: var(--font-display);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+      min-height: 1.2em;
+    }
+
+    .office-stack {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .office-card {
+      background-color: var(--saffron);
+      color: var(--ink);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: clamp(1.5rem, 3vw, 2rem);
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    .office-card__heading {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.05;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .office-address {
+      font-style: normal;
+      font-size: 1.1rem;
+      font-weight: 600;
+      line-height: 1.5;
+      padding: 1rem;
+      background-color: var(--cream);
+      border: var(--border-width) solid var(--ink);
+      border-radius: var(--radius);
+    }
+
+    .office-meta {
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.93rem;
+      font-weight: 500;
+    }
+
+    .office-photo {
+      border-radius: var(--radius);
+      border: var(--border-width) solid var(--saffron);
+      box-shadow: 5px 5px 0 var(--saffron);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background-color: var(--ink);
+    }
+
+    .office-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .office-photo:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--ink);
+      color: var(--cream);
+      padding-block: clamp(2.75rem, 5vw, 4.25rem) 2rem;
+    }
+
+    .footer__top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1.5px solid rgba(245, 245, 244, 0.16);
+    }
+
+    @media (min-width: 768px) {
+      .footer__top {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    .footer__heading {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 0.9rem;
+    }
+
+    .footer__links {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.94rem;
+      color: var(--light-muted);
+    }
+
+    .footer__links a:hover {
+      color: var(--saffron);
+    }
+
+    .footer__bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      color: #A8A29E;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Print styling for Job Brief */
+    @media print {
+      .topbar,
+      .overlay-menu,
+      .hero,
+      .poster-strip,
+      #scope,
+      #lancaster,
+      #approach,
+      #guidance,
+      .office-photo,
+      .builder-actions,
+      .footer {
+        display: none !important;
+      }
+
+      body,
+      #enquiry {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        padding: 0 !important;
+      }
+
+      .builder-card,
+      .brief-preview,
+      .office-card {
+        box-shadow: none !important;
+        border: 1.5px solid #000000 !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+      }
+
+      .brief-preview__output,
+      .brief-tip {
+        color: #000000 !important;
+        background: #FFFFFF !important;
+      }
+    }
+
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Sticky Top Bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="AJR Heating and Plumbing home">
+        <span class="brand__mark" aria-hidden="true">AJR</span>
+        <span class="brand__text">
+          <span class="brand__name">AJR Heating &amp; Plumbing</span>
+          <span class="brand__sub">Lancaster</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-open-btn"
+        aria-expanded="false"
+        aria-controls="fullscreen-menu"
+        aria-label="Open navigation menu"
+      >
+        <span>Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Overlay Menu -->
+  <div class="overlay-menu" id="fullscreen-menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation">
+    <div class="overlay-menu__head">
+      <span class="brand">
+        <span class="brand__mark" aria-hidden="true">AJR</span>
+        <span class="brand__text">
+          <span class="brand__name">AJR Heating &amp; Plumbing</span>
+          <span class="brand__sub">Lancaster</span>
+        </span>
+      </span>
+
+      <button type="button" class="menu-toggle" id="menu-close-btn" aria-label="Close navigation menu">
+        <span>Close</span>
+        <span aria-hidden="true">&#10005;</span>
+      </button>
+    </div>
+
+    <nav class="overlay-menu__nav" aria-label="Primary navigation">
+      <a class="overlay-menu__link" href="#scope">
+        <span class="overlay-menu__label">Scope of Work</span>
+        <span class="overlay-menu__num">01</span>
+      </a>
+      <a class="overlay-menu__link" href="#lancaster">
+        <span class="overlay-menu__label">Lancaster Homes</span>
+        <span class="overlay-menu__num">02</span>
+      </a>
+      <a class="overlay-menu__link" href="#approach">
+        <span class="overlay-menu__label">How We Work</span>
+        <span class="overlay-menu__num">03</span>
+      </a>
+      <a class="overlay-menu__link" href="#guidance">
+        <span class="overlay-menu__label">Practical Guidance</span>
+        <span class="overlay-menu__num">04</span>
+      </a>
+      <a class="overlay-menu__link" href="#enquiry">
+        <span class="overlay-menu__label">Job Brief &amp; Office</span>
+        <span class="overlay-menu__num">05</span>
+      </a>
+    </nav>
+
+    <div class="overlay-menu__foot">
+      <span>4 Example Street, Lancaster, ZZ1 4AB</span>
+      <span>AJR HEATING &amp; PLUMBING LTD</span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero: Monumental Centred Display Headline + Generously Padded Rounded Panoramic Showcase Image -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero__header">
+          <span class="eyebrow eyebrow--saffron">Lancaster &middot; Plumbing &amp; Heating</span>
+          <h1 class="hero__title">
+            Warmth, Flow &amp; <span class="accent">Solid Pipework</span> for Lancaster Homes.
+          </h1>
+          <p class="hero__lead">
+            AJR Heating &amp; Plumbing handles residential heating systems, radiators, water supply pipework, and bathroom and kitchen plumbing with tidy workmanship suited to Lancaster's varied housing stock.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--saffron" href="#scope">Explore Scope of Work</a>
+            <a class="btn btn--cream" href="#enquiry">Prepare a Job Brief</a>
+          </div>
+        </div>
+
+        <div class="hero__showcase-pad reveal">
+          <figure class="hero__showcase">
+            <img
+              src="https://images.unsplash.com/photo-1771681744660-d3ff70bc24a2?auto=format&fit=crop&w=1800&q=85"
+              alt="Modern residential basin with brushed brass mixer tap and clean interior pipework finish"
+              width="1800"
+              height="900"
+              loading="eager"
+              fetchpriority="high"
+            >
+            <figcaption class="hero__caption">
+              <span class="hero__tag hero__tag--gold">Central Heating &amp; Domestic Plumbing</span>
+              <span class="hero__tag">4 Example Street, Lancaster</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- High-Contrast Saffron Gold Specification Strip -->
+    <section class="poster-strip" aria-label="Company overview">
+      <div class="container">
+        <div class="poster-strip__grid">
+          <div class="poster-strip__item">
+            <span class="poster-strip__kicker">Location</span>
+            <span class="poster-strip__value">Lancaster Office</span>
+            <span class="poster-strip__detail">Based at 4 Example Street, ZZ1 4AB.</span>
+          </div>
+          <div class="poster-strip__item">
+            <span class="poster-strip__kicker">Heating Systems</span>
+            <span class="poster-strip__value">Radiators &amp; Circulation</span>
+            <span class="poster-strip__detail">Sizing, balancing, valves, and neat copper runs.</span>
+          </div>
+          <div class="poster-strip__item">
+            <span class="poster-strip__kicker">Core Plumbing</span>
+            <span class="poster-strip__value">Supply, Waste &amp; Fixtures</span>
+            <span class="poster-strip__detail">Stopcocks, taps, traps, basins, baths, and showers.</span>
+          </div>
+          <div class="poster-strip__item">
+            <span class="poster-strip__kicker">Structure</span>
+            <span class="poster-strip__value">Established 2014</span>
+            <span class="poster-strip__detail">Private limited company led by Oliver Sample.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Interactive Scope of Work (Stone Cream) -->
+    <section class="band band--cream" id="scope">
+      <div class="container">
+        <div class="band__head band__head--split reveal">
+          <div>
+            <span class="eyebrow eyebrow--charcoal">01 / Core Disciplines</span>
+            <h2 class="section-title" style="margin-top: 0.9rem;">Built to Run Quietly &amp; Last.</h2>
+          </div>
+          <p class="section-lead" style="color: var(--ink-muted);">
+            Select a category below to see how we approach everyday plumbing repairs, heating circuits, and room refurbishments without shortcuts or untidy boxing-in.
+          </p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Plumbing and heating disciplines">
+            <button type="button" class="tab-btn" role="tab" id="tab-heating" aria-selected="true" aria-controls="panel-heating">
+              <span>Heating &amp; Radiators</span>
+              <span class="tab-btn__index">01</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-plumbing" aria-selected="false" aria-controls="panel-plumbing">
+              <span>General Plumbing</span>
+              <span class="tab-btn__index">02</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-rooms" aria-selected="false" aria-controls="panel-rooms">
+              <span>Bathrooms &amp; Kitchens</span>
+              <span class="tab-btn__index">03</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-firstfix" aria-selected="false" aria-controls="panel-firstfix">
+              <span>Refurbishment Pipework</span>
+              <span class="tab-btn__index">04</span>
+            </button>
+          </div>
+
+          <article class="tab-panel is-active" role="tabpanel" id="panel-heating" aria-labelledby="tab-heating">
+            <div class="tab-panel__media">
+              <img
+                src="https://images.unsplash.com/photo-1792000948839-9139db5a77cd?auto=format&fit=crop&w=1200&q=80"
+                alt="Clean white residential panel radiator mounted on a sunlit interior wall"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="tab-panel__body">
+              <div>
+                <h3 class="tab-panel__title">Central Heating &amp; Radiator Circuits</h3>
+                <p class="tab-panel__desc">
+                  Even warmth across every room starts with properly sized emitters, clean circulation, and well-regulated flow rates. We upgrade ageing radiators, replace seized valves, and correct cold spots in wet central heating circuits.
+                </p>
+                <ul class="spec-list">
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Radiator replacement, relocation, and vertical designer radiator installations.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Thermostatic radiator valves (TRVs), lockshield fitting, and full circuit balancing.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Circulation pipework repairs, airlock clearance, and radiator bleeding.</span></li>
+                </ul>
+              </div>
+              <div>
+                <a class="btn btn--saffron" href="#enquiry" data-prefill-category="Heating &amp; Radiators">Outline a Heating Job</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-plumbing" aria-labelledby="tab-plumbing">
+            <div class="tab-panel__media">
+              <img
+                src="https://images.unsplash.com/photo-1521207418485-99c705420785?auto=format&fit=crop&w=1200&q=80"
+                alt="Close-up of a stainless steel kitchen tap running hot water with rising steam"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="tab-panel__body">
+              <div>
+                <h3 class="tab-panel__title">General Domestic Plumbing &amp; Leaks</h3>
+                <p class="tab-panel__desc">
+                  Small drips behind cupboards and stiff stopcocks quickly turn into costly water damage if left unchecked. We trace and repair leaks methodically, restoring dependable water flow and clean isolation points.
+                </p>
+                <ul class="spec-list">
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Internal stopcock replacements, full-bore lever valves, and outdoor garden taps.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Repairing weeping compression joints, burst pipes, and noisy water hammer.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Toilet cistern internals, syphons, fill valves, bottle traps, and kitchen mixer taps.</span></li>
+                </ul>
+              </div>
+              <div>
+                <a class="btn btn--saffron" href="#enquiry" data-prefill-category="Leaks &amp; Pipework">Outline a Plumbing Job</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-rooms" aria-labelledby="tab-rooms">
+            <div class="tab-panel__media">
+              <img
+                src="https://images.unsplash.com/photo-1630699376443-a79cea41ed80?auto=format&fit=crop&w=1200&q=80"
+                alt="Modern residential bathroom fitted with white ceramic basin, WC, and clean chrome fixtures"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="tab-panel__body">
+              <div>
+                <h3 class="tab-panel__title">Bathroom &amp; Kitchen Fixture Installations</h3>
+                <p class="tab-panel__desc">
+                  When upgrading a bathroom, cloakroom, or utility space, accurate first-fix alignment and tidy waste gradients make the finished room effortless to live with and easy to service later.
+                </p>
+                <ul class="spec-list">
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Basins, vanity units, baths, close-coupled WCs, and heated towel rails.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Mixer showers, bar valves, wastes, and concealed traps with accessible service joints.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Kitchen sinks, boiling-water tap prep, washing machine, and dishwasher plumbing.</span></li>
+                </ul>
+              </div>
+              <div>
+                <a class="btn btn--saffron" href="#enquiry" data-prefill-category="Kitchen &amp; Bathroom">Outline a Room Upgrade</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-firstfix" aria-labelledby="tab-firstfix">
+            <div class="tab-panel__media">
+              <img
+                src="https://images.unsplash.com/photo-1650551182956-47efa0f90b64?auto=format&fit=crop&w=1200&q=80"
+                alt="Structured heating manifold pipes, isolation valves, and pressure gauges in a plant room"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="tab-panel__body">
+              <div>
+                <h3 class="tab-panel__title">Renovation &amp; Plant Room Pipework</h3>
+                <p class="tab-panel__desc">
+                  Stripping back an older Lancaster property offers a rare chance to replace tired legacy pipework with logically routed, clipped, and insulated hot, cold, and heating runs before plasterboard closes up.
+                </p>
+                <ul class="spec-list">
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>First-fix hot, cold, and central heating distribution for extensions and conversions.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Airing cupboard tidying, labelled isolation valves, and lagged loft pipework.</span></li>
+                  <li><span class="spec-list__dot" aria-hidden="true"></span><span>Pressure testing of new circuits before floors and walls are reinstated.</span></li>
+                </ul>
+              </div>
+              <div>
+                <a class="btn btn--saffron" href="#enquiry" data-prefill-category="Valves &amp; Pipework Upgrade">Outline a Renovation Job</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cards-grid reveal">
+          <div class="neo-card">
+            <span class="neo-card__num">A</span>
+            <h3 class="neo-card__title">Straightforward Diagnosis</h3>
+            <p class="neo-card__text">We inspect the cause of pressure drops, weeping joints, or cold radiators rather than masking symptoms with quick patches.</p>
+          </div>
+          <div class="neo-card">
+            <span class="neo-card__num">B</span>
+            <h3 class="neo-card__title">Respect for Your Home</h3>
+            <p class="neo-card__text">Floor coverings go down before tools come out, old fittings are removed cleanly, and work areas are left swept at the end of the day.</p>
+          </div>
+          <div class="neo-card">
+            <span class="neo-card__num">C</span>
+            <h3 class="neo-card__title">Serviceable Layouts</h3>
+            <p class="neo-card__text">Isolation valves are fitted where they can actually be reached, making future tap changes or maintenance simple and stress-free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: Lancaster Local Craft Block (Warm Charcoal) -->
+    <section class="band band--charcoal" id="lancaster">
+      <div class="container">
+        <div class="split-feature">
+          <div class="framed-photo reveal">
+            <img
+              src="https://images.unsplash.com/photo-1666801360504-85fbed237f11?auto=format&fit=crop&w=1400&q=80"
+              alt="Historic stone and brick architecture along a walkway in Lancaster"
+              width="1400"
+              height="1050"
+              loading="lazy"
+            >
+            <span class="framed-photo__badge">Lancaster &middot; Lancashire</span>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow eyebrow--saffron">02 / Local Knowledge</span>
+            <h2 class="section-title" style="margin-top: 0.9rem; color: var(--cream);">
+              Practical Plumbing for <span style="color: var(--saffron);">Lancaster</span> Property Stock.
+            </h2>
+            <p class="section-lead" style="color: var(--light-muted); margin-top: 1.1rem;">
+              Homes around Lancaster rarely follow a single template. Solid stone walls, suspended timber floors, narrow cellar voids, and loft conversions each demand thoughtful pipe routing and realistic thermal sizing.
+            </p>
+
+            <div class="craft-pillars">
+              <div class="craft-pillar">
+                <span class="neo-card__num">01</span>
+                <div>
+                  <h3 class="craft-pillar__title">Period Stone &amp; Terraced Homes</h3>
+                  <p class="craft-pillar__desc">Careful lifting of floorboards, neat surface-clipped copper where walls are solid stone, and properly sized radiators for high-ceilinged rooms.</p>
+                </div>
+              </div>
+              <div class="craft-pillar">
+                <span class="neo-card__num">02</span>
+                <div>
+                  <h3 class="craft-pillar__title">Family Semis &amp; Extensions</h3>
+                  <p class="craft-pillar__desc">Extending heating circuits cleanly into kitchen-diners and loft rooms while keeping existing downstairs radiators evenly balanced.</p>
+                </div>
+              </div>
+              <div class="craft-pillar">
+                <span class="neo-card__num">03</span>
+                <div>
+                  <h3 class="craft-pillar__title">Flats &amp; Rental Properties</h3>
+                  <p class="craft-pillar__desc">Reliable tap, trap, cistern, and radiator repairs designed around durable fittings that handle heavy day-to-day use.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Working Method (Saffron Gold Colour Block) -->
+    <section class="band band--saffron" id="approach">
+      <div class="container">
+        <div class="band__head band__head--split reveal">
+          <div>
+            <span class="eyebrow eyebrow--charcoal">03 / How We Work</span>
+            <h2 class="section-title" style="margin-top: 0.9rem;">Four Clear Steps From First Look to Sign-Off.</h2>
+          </div>
+          <p class="section-lead" style="color: var(--ink);">
+            Good plumbing work should feel calm and predictable. Every job follows a disciplined sequence so you know what is happening before pipes are cut.
+          </p>
+        </div>
+
+        <div class="process-grid reveal">
+          <article class="step-card">
+            <span class="step-card__big-num">01</span>
+            <div>
+              <h3 class="step-card__title">Site Assessment</h3>
+              <p class="step-card__desc">We check existing pipe sizes, stopcock locations, water pressure, and access routes before recommending materials or fittings.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__big-num">02</span>
+            <div>
+              <h3 class="step-card__title">Clear Scope</h3>
+              <p class="step-card__desc">You receive a plain-English outline of the required parts, pipework changes, and likely disruption so there are no surprises.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__big-num">03</span>
+            <div>
+              <h3 class="step-card__title">Tidy Installation</h3>
+              <p class="step-card__desc">Pipes are clipped level, joints are made cleanly, and protective sheeting keeps surrounding rooms tidy throughout the work.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__big-num">04</span>
+            <div>
+              <h3 class="step-card__title">Testing &amp; Handover</h3>
+              <p class="step-card__desc">Every altered joint is checked under working pressure, radiators are bled and balanced, and new isolation valves are pointed out clearly.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Practical Homeowner Guidance & Accordions (Stone Cream) -->
+    <section class="band band--cream" id="guidance">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="reveal">
+            <span class="eyebrow eyebrow--saffron">04 / Practical Guidance</span>
+            <h2 class="section-title" style="margin-top: 0.9rem;">Useful Answers Before Work Begins.</h2>
+            <p class="section-lead" style="color: var(--ink-muted); margin-top: 1rem;">
+              Knowing where your stopcock sits or how to describe a radiator fault saves time and helps us bring the right components on the first visit.
+            </p>
+            <div class="faq-aside-img">
+              <img
+                src="https://images.unsplash.com/photo-1778514825784-0659eaf8e7a2?auto=format&fit=crop&w=1200&q=80"
+                alt="First-fix plumbing and building services pipework neatly arranged during an interior renovation"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <div class="accordion reveal" data-accordion>
+            <div class="accordion__item is-open">
+              <button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                <span>What should I do first if a pipe or tap joint starts leaking?</span>
+                <span class="accordion__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="accordion__inner">
+                  <p class="accordion__text">
+                    Turn off the main internal stopcock (usually under the kitchen sink, in a downstairs cupboard, or near the front door) clockwise until flow stops. Open the lowest cold tap to relieve residual pressure, place a towel or bowl beneath the drip, and note whether the leak slows immediately or continues from a heating pipe.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>Why is my radiator warm at the bottom but cold along the top?</span>
+                <span class="accordion__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="accordion__inner">
+                  <p class="accordion__text">
+                    A cool top edge usually indicates trapped air inside the radiator, which can often be released with a bleed key while the heating is switched off. If the radiator is hot at the top and cold across the lower centre instead, magnetite sludge or an unbalanced circuit is more likely and warrants a proper heating check.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>How should I prepare a bathroom or kitchen ahead of pipework?</span>
+                <span class="accordion__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="accordion__inner">
+                  <p class="accordion__text">
+                    Clearing items from under-sink cupboards and around radiator valves speeds up access straight away. For full room refits, having final dimensions or technical sheets for vanity units, baths, and taps ready before first-fix ensures every supply and waste stub lands in the exact spot.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>What details help when describing a plumbing or heating job?</span>
+                <span class="accordion__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="accordion__inner">
+                  <p class="accordion__text">
+                    Share the property style (for example, stone terrace, semi-detached, or flat), which room is affected, whether the water is mains cold, domestic hot, or radiator heating, and your preferred timeframe. You can assemble a tidy summary using the Job Brief Builder below.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                <span>Where is AJR Heating &amp; Plumbing based?</span>
+                <span class="accordion__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content" id="faq-5" role="region" aria-labelledby="faq-btn-5">
+                <div class="accordion__inner">
+                  <p class="accordion__text">
+                    AJR Heating &amp; Plumbing Ltd is based in Lancaster at 4 Example Street, Lancaster, ZZ1 4AB.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 7: Interactive Job Brief Builder & Lancaster Office Details (Warm Charcoal) -->
+    <section class="band band--charcoal" id="enquiry">
+      <div class="container">
+        <div class="band__head band__head--split reveal">
+          <div>
+            <span class="eyebrow eyebrow--saffron">05 / Prepare Your Brief</span>
+            <h2 class="section-title" style="margin-top: 0.9rem; color: var(--cream);">
+              Organise Your Job Details in Under a Minute.
+            </h2>
+          </div>
+          <p class="section-lead" style="color: var(--light-muted);">
+            Use the builder below to structure your plumbing or heating requirements, get a tailored preparation note, and copy or print a clean summary ready for correspondence with our Lancaster office.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="builder-card reveal">
+            <div class="field-group">
+              <span class="field-label" id="category-label">1. Type of Work</span>
+              <div class="pill-grid" role="group" aria-labelledby="category-label" id="category-pills">
+                <button type="button" class="choice-pill is-selected" data-category="Heating &amp; Radiators">Heating &amp; Radiators</button>
+                <button type="button" class="choice-pill" data-category="Leaks &amp; Pipework">Leaks &amp; Pipework</button>
+                <button type="button" class="choice-pill" data-category="Kitchen &amp; Bathroom">Kitchen &amp; Bathroom</button>
+                <button type="button" class="choice-pill" data-category="Valves &amp; Pipework Upgrade">Valves &amp; Pipework Upgrade</button>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label class="field-label" for="property-type">2. Property Type</label>
+                <select class="neo-select" id="property-type">
+                  <option value="Victorian or stone terrace">Victorian or stone terrace</option>
+                  <option value="Semi-detached or detached house">Semi-detached or detached house</option>
+                  <option value="Modern build or townhouse">Modern build or townhouse</option>
+                  <option value="Flat or apartment">Flat or apartment</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="timescale">3. Preferred Timescale</label>
+                <select class="neo-select" id="timescale">
+                  <option value="As soon as practicable">As soon as practicable</option>
+                  <option value="Within the next two weeks">Within the next two weeks</option>
+                  <option value="Planned renovation (next 1 to 3 months)">Planned renovation (next 1 to 3 months)</option>
+                  <option value="Flexible / general quote">Flexible / general quote</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="job-notes">4. Room &amp; Issue Notes (Optional)</label>
+              <textarea
+                class="neo-textarea"
+                id="job-notes"
+                placeholder="For example: Two downstairs radiators staying lukewarm, plus kitchen cold tap dripping slowly."
+              ></textarea>
+            </div>
+
+            <div class="brief-preview" aria-live="polite">
+              <div class="brief-preview__head">
+                <span class="brief-preview__title">Formatted Job Brief</span>
+                <span class="eyebrow eyebrow--saffron" style="font-size: 0.68rem; padding: 0.25rem 0.6rem;">Ready to Copy</span>
+              </div>
+              <div class="brief-preview__output" id="brief-output"></div>
+              <div class="brief-tip" id="brief-tip"></div>
+            </div>
+
+            <div class="builder-actions">
+              <button type="button" class="btn btn--saffron" id="copy-brief-btn">Copy Job Brief</button>
+              <button type="button" class="btn btn--ink" id="print-brief-btn">Print Summary</button>
+              <span class="status-note" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <aside class="office-stack reveal">
+            <div class="office-card">
+              <span class="eyebrow eyebrow--charcoal">Lancaster Office</span>
+              <h3 class="office-card__heading">AJR Heating &amp; Plumbing Ltd</h3>
+              <address class="office-address" id="office-address-text">
+                4 Example Street<br>
+                Lancaster<br>
+                ZZ1 4AB
+              </address>
+              <div class="office-meta">
+                <span><strong>Director:</strong> Oliver Sample</span>
+                <span><strong>Service Focus:</strong> Residential Plumbing &amp; Heating</span>
+                <span><strong>Area:</strong> Lancaster</span>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                <button type="button" class="btn btn--ink" id="copy-address-btn">Copy Office Address</button>
+                <span class="status-note" id="address-status" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <figure class="office-photo">
+              <img
+                src="https://images.unsplash.com/photo-1650551182956-47efa0f90b64?auto=format&fit=crop&w=1200&q=80"
+                alt="Precision domestic heating system valves, copper pipework, and gauges"
+                width="1200"
+                height="750"
+                loading="lazy"
+              >
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Discreet Footer with Statutory Registration Details -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a class="brand" href="#top">
+            <span class="brand__mark" aria-hidden="true">AJR</span>
+            <span class="brand__text">
+              <span class="brand__name">AJR Heating &amp; Plumbing</span>
+              <span class="brand__sub">Lancaster</span>
+            </span>
+          </a>
+          <p style="margin-top: 1rem; max-width: 38ch; font-size: 0.92rem; color: var(--light-muted);">
+            Domestic plumbing, central heating pipework, radiator maintenance, and kitchen and bathroom installations in Lancaster.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Navigation</h2>
+          <ul class="footer__links">
+            <li><a href="#scope">Scope of Work</a></li>
+            <li><a href="#lancaster">Lancaster Homes</a></li>
+            <li><a href="#approach">How We Work</a></li>
+            <li><a href="#guidance">Practical Guidance</a></li>
+            <li><a href="#enquiry">Job Brief &amp; Office</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Office Address</h2>
+          <address style="font-style: normal; font-size: 0.94rem; color: var(--light-muted); line-height: 1.65;">
+            4 Example Street<br>
+            Lancaster<br>
+            ZZ1 4AB
+          </address>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>
+          &copy; <span id="current-year"></span> AJR HEATING &amp; PLUMBING LTD. Private limited company registered in England and Wales (Company No. DUMMY007). Incorporated 17 February 2014.
+        </p>
+        <p>
+          Registered Office: 4 Example Street, Lancaster, ZZ1 4AB. Director: Oliver Sample.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Set current year cleanly
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Full-screen overlay menu logic
+      const menuOpenBtn = document.getElementById('menu-open-btn');
+      const menuCloseBtn = document.getElementById('menu-close-btn');
+      const overlayMenu = document.getElementById('fullscreen-menu');
+      const overlayLinks = overlayMenu ? overlayMenu.querySelectorAll('a[href^="#"]') : [];
+
+      function openMenu() {
+        if (!overlayMenu || !menuOpenBtn) return;
+        overlayMenu.classList.add('is-open');
+        overlayMenu.setAttribute('aria-hidden', 'false');
+        menuOpenBtn.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('menu-open');
+        if (menuCloseBtn) menuCloseBtn.focus();
+      }
+
+      function closeMenu(returnFocus) {
+        if (!overlayMenu || !menuOpenBtn) return;
+        overlayMenu.classList.remove('is-open');
+        overlayMenu.setAttribute('aria-hidden', 'true');
+        menuOpenBtn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
+        if (returnFocus) menuOpenBtn.focus();
+      }
+
+      if (menuOpenBtn) {
+        menuOpenBtn.addEventListener('click', openMenu);
+      }
+
+      if (menuCloseBtn) {
+        menuCloseBtn.addEventListener('click', function () {
+          closeMenu(true);
+        });
+      }
+
+      overlayLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          closeMenu(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && overlayMenu && overlayMenu.classList.contains('is-open')) {
+          closeMenu(true);
+        }
+      });
+
+      // Scope of Work interactive tabs
+      const tabContainers = document.querySelectorAll('[data-tabs]');
+      tabContainers.forEach(function (container) {
+        const tabs = Array.from(container.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(container.querySelectorAll('[role="tabpanel"]'));
+
+        function activateTab(selectedTab) {
+          tabs.forEach(function (tab) {
+            const isTarget = tab === selectedTab;
+            tab.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+          });
+          panels.forEach(function (panel) {
+            const isTarget = panel.id === selectedTab.getAttribute('aria-controls');
+            panel.classList.toggle('is-active', isTarget);
+          });
+        }
+
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener('click', function () {
+            activateTab(tab);
+          });
+
+          tab.addEventListener('keydown', function (event) {
+            let nextIndex = null;
+            if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+            if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+            if (nextIndex !== null) {
+              event.preventDefault();
+              tabs[nextIndex].focus();
+              activateTab(tabs[nextIndex]);
+            }
+          });
+        });
+      });
+
+      // Accordion logic
+      const accordionRoots = document.querySelectorAll('[data-accordion]');
+      accordionRoots.forEach(function (root) {
+        const items = Array.from(root.querySelectorAll('.accordion__item'));
+        items.forEach(function (item) {
+          const trigger = item.querySelector('.accordion__trigger');
+          if (!trigger) return;
+
+          trigger.addEventListener('click', function () {
+            const willOpen = !item.classList.contains('is-open');
+            items.forEach(function (other) {
+              other.classList.remove('is-open');
+              const otherTrigger = other.querySelector('.accordion__trigger');
+              if (otherTrigger) otherTrigger.setAttribute('aria-expanded', 'false');
+            });
+
+            if (willOpen) {
+              item.classList.add('is-open');
+              trigger.setAttribute('aria-expanded', 'true');
+            }
+          });
+        });
+      });
+
+      // Interactive Job Brief Builder
+      const categoryPills = Array.from(document.querySelectorAll('#category-pills .choice-pill'));
+      const propertySelect = document.getElementById('property-type');
+      const timescaleSelect = document.getElementById('timescale');
+      const notesInput = document.getElementById('job-notes');
+      const briefOutput = document.getElementById('brief-output');
+      const briefTip = document.getElementById('brief-tip');
+      const copyBriefBtn = document.getElementById('copy-brief-btn');
+      const printBriefBtn = document.getElementById('print-brief-btn');
+      const copyStatus = document.getElementById('copy-status');
+      const copyAddressBtn = document.getElementById('copy-address-btn');
+      const addressStatus = document.getElementById('address-status');
+
+      const preparationTips = {
+        'Heating & Radiators': 'Helpful check: Note which radiators feel cooler than others and whether the cold patch sits along the top edge or near the bottom.',
+        'Leaks & Pipework': 'Helpful check: Locate your main internal stopcock in advance and note whether the drip stops when the cold supply is shut off.',
+        'Kitchen & Bathroom': 'Helpful check: Keep any product spec sheets or rough room measurements handy so pipe centres and waste heights can be checked accurately.',
+        'Valves & Pipework Upgrade': 'Helpful check: Clear access around airing cupboards, loft hatches, or under-sink boxing so existing pipe diameters can be inspected quickly.'
+      };
+
+      let selectedCategory = 'Heating & Radiators';
+
+      function getBriefText() {
+        const property = propertySelect ? propertySelect.value : 'Residential property';
+        const timescale = timescaleSelect ? timescaleSelect.value : 'Flexible';
+        const rawNotes = notesInput ? notesInput.value.trim() : '';
+        const notesLine = rawNotes ? rawNotes : 'No additional notes added yet.';
+
+        return [
+          'Enquiry for: AJR HEATING & PLUMBING LTD (Lancaster)',
+          'Work Category: ' + selectedCategory,
+          'Property Type: ' + property,
+          'Preferred Timescale: ' + timescale,
+          'Notes: ' + notesLine
+        ].join('\n');
+      }
+
+      function renderBrief() {
+        if (briefOutput) {
+          briefOutput.textContent = getBriefText();
+        }
+        if (briefTip) {
+          const tipText = preparationTips[selectedCategory] || preparationTips['Heating & Radiators'];
+          briefTip.innerHTML = '<strong>Preparation note:</strong> ' + tipText.replace('Helpful check: ', '');
+        }
+      }
+
+      function setCategory(catName) {
+        selectedCategory = catName;
+        categoryPills.forEach(function (pill) {
+          const isMatch = pill.getAttribute('data-category') === catName;
+          pill.classList.toggle('is-selected', isMatch);
+        });
+        renderBrief();
+      }
+
+      categoryPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          setCategory(pill.getAttribute('data-category') || 'Heating & Radiators');
+        });
+      });
+
+      // Prefill buttons inside Scope of Work tabs
+      document.querySelectorAll('[data-prefill-category]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetCat = btn.getAttribute('data-prefill-category');
+          if (targetCat) setCategory(targetCat);
+        });
+      });
+
+      if (propertySelect) propertySelect.addEventListener('change', renderBrief);
+      if (timescaleSelect) timescaleSelect.addEventListener('change', renderBrief);
+      if (notesInput) notesInput.addEventListener('input', renderBrief);
+
+      renderBrief();
+
+      function copyToClipboard(text, statusTarget, successLabel) {
+        if (!statusTarget) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            statusTarget.textContent = successLabel;
+            window.setTimeout(function () {
+              statusTarget.textContent = '';
+            }, 3000);
+          }).catch(function () {
+            fallbackCopy(text, statusTarget, successLabel);
+          });
+        } else {
+          fallbackCopy(text, statusTarget, successLabel);
+        }
+      }
+
+      function fallbackCopy(text, statusTarget, successLabel) {
+        const helper = document.createElement('textarea');
+        helper.value = text;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'absolute';
+        helper.style.left = '-9999px';
+        document.body.appendChild(helper);
+        helper.select();
+        try {
+          document.execCommand('copy');
+          statusTarget.textContent = successLabel;
+        } catch (err) {
+          statusTarget.textContent = 'Select and copy the text manually.';
+        }
+        document.body.removeChild(helper);
+        window.setTimeout(function () {
+          statusTarget.textContent = '';
+        }, 3000);
+      }
+
+      if (copyBriefBtn) {
+        copyBriefBtn.addEventListener('click', function () {
+          copyToClipboard(getBriefText(), copyStatus, 'Job brief copied to clipboard.');
+        });
+      }
+
+      if (printBriefBtn) {
+        printBriefBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      if (copyAddressBtn) {
+        copyAddressBtn.addEventListener('click', function () {
+          copyToClipboard(
+            'AJR HEATING & PLUMBING LTD\n4 Example Street, Lancaster, ZZ1 4AB',
+            addressStatus,
+            'Address copied.'
+          );
+        });
+      }
+
+      // Smooth scroll reveal with prefers-reduced-motion support
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll('.reveal');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
